@@ -1,0 +1,72 @@
+name: Aplicar atualização
+
+# Como usar (funciona só com o celular):
+# 1. No repositório, abra Add file > Upload files e envie um ou mais arquivos .zip para a pasta "atualizar".
+#    O nome da pasta precisa ser exatamente "atualizar" (digite atualizar/ antes do nome do arquivo se o GitHub pedir).
+# 2. Este fluxo extrai os zips por cima do repositório, apaga os zips e faz o commit.
+# 3. Em seguida ele dispara "Publicar site" e "Gerar APK" sozinho.
+# Nunca altera a pasta .github (o token do Actions não pode mexer em fluxos).
+
+on:
+  push:
+    branches: [main]
+    paths: ["atualizar/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: aplicar
+  cancel-in-progress: false
+
+jobs:
+  aplicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Aplicar os zips da pasta atualizar
+        run: |
+          # Aplica cada .zip da pasta atualizar/ sobre o repositório e apaga o zip. Roda na raiz do repositório.
+          set -euo pipefail
+          shopt -s nullglob
+          zips=(atualizar/*.zip)
+          if [ ${#zips[@]} -eq 0 ]; then echo "Nenhum zip em atualizar/. Nada a fazer."; exit 0; fi
+          for z in "${zips[@]}"; do
+            echo "Aplicando $z"
+            tmp="$(mktemp -d)"
+            unzip -q -o "$z" -d "$tmp"
+            # zip baixado do GitHub tem uma pasta única na raiz (ex.: dark_stories_game-main/): entra nela.
+            # Pastas do projeto (content, app, tests...) NÃO são achatadas.
+            itens=("$tmp"/* "$tmp"/.[!.]*)
+            if [ ${#itens[@]} -eq 1 ] && [ -d "${itens[0]}" ]; then
+              nome="$(basename "${itens[0]}")"
+              case "$nome" in *-main|*-master) tmp="${itens[0]}";; esac
+            fi
+            # nunca mexe em .git nem em .github (o token do Actions não pode alterar fluxos)
+            (cd "$tmp" && tar cf - --exclude='./.git' --exclude='./.github' --exclude='./atualizar' .) | tar xf -
+            git rm -q -f "$z"
+          done
+          git add -A
+          echo "Arquivos alterados:"; git status --short | wc -l
+
+      - name: Salvar no repositório
+        run: |
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Aplicar atualização enviada pelo celular"
+          git push
+
+      # Commits feitos pelo Actions não disparam outros fluxos sozinhos, então chamamos os dois à mão.
+      - name: Publicar o site e gerar o APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run pages.yml --ref main
+          gh workflow run apk.yml --ref main
