@@ -1,0 +1,24 @@
+{
+  "name": "dark-stories",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validar": "node scripts/validate-content.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "build": "node scripts/build-site.mjs",
+    "build:teste": "node scripts/build-site.mjs --rascunhos",
+    "start": "node scripts/serve.mjs dist 8080",
+    "check": "npm run validar && npm test && npm run build:teste",
+    "android:sync": "npm run build:teste && cap sync android",
+    "android:abrir": "cap open android"
+  },
+  "devDependencies": {
+    "@capacitor/android": "8.4.3",
+    "@capacitor/cli": "8.4.3",
+    "@capacitor/core": "8.4.3"
+  }
+}
