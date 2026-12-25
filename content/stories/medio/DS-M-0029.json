@@ -1,0 +1,249 @@
+{
+  "id": "DS-M-0029",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Sábado às cinco",
+  "enigma": "Num sábado de março de 1911, perto do fim do expediente, cerca de quinhentas costureiras, a maioria jovens imigrantes, trabalhavam nos três últimos andares de um prédio de dez andares em Nova York. Um fogo começou num cesto de retalhos. Em menos de meia hora, cento e quarenta e seis estavam mortas. Os bombeiros chegaram a tempo, mas as saídas não funcionavam. Foi um dos piores desastres de trabalho do país, e quase todos concordaram que ele podia ter sido evitado.",
+  "solucao": "O fogo começou num cesto de retalhos no oitavo andar e se espalhou muito rápido, entre tecidos e mesas apertadas. As saídas falharam: uma das escadas estava trancada por fora, a outra abria para dentro, e os gerentes mantinham portas trancadas para que o trabalho não fosse interrompido. A única escada de incêndio era frágil e desabou. Os bombeiros chegaram, mas as escadas deles não alcançavam os andares altos e as redes se rasgaram. Morreram 146 pessoas, e a indignação levou a leis e regras de segurança do trabalho em Nova York e no país.",
+  "solucao_resumo": "Saídas trancadas, uma escada de incêndio frágil e redes inúteis transformaram um fogo de retalhos num desastre de 146 mortos.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O fogo começou num cesto de retalhos e tomou o andar em poucos minutos."
+    },
+    {
+      "id": "f2",
+      "texto": "Uma escada estava trancada por fora, a outra abria só para dentro."
+    },
+    {
+      "id": "f3",
+      "texto": "A única escada de incêndio era frágil e desabou."
+    },
+    {
+      "id": "f4",
+      "texto": "As escadas dos bombeiros eram curtas, e as redes de segurança se rasgaram."
+    },
+    {
+      "id": "f5",
+      "texto": "A indignação levou a leis de segurança do trabalho."
+    }
+  ],
+  "dicas": [
+    "O que matou foi o que impedia a saída, e não só o fogo.",
+    "Portas trancadas para controlar quem saía valeram mais que a vida.",
+    "Os bombeiros chegaram, mas o que tinham não alcançava."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O incêndio foi causado por uma explosão de gás?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O fogo começou num cesto de retalhos?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O fogo tomou o andar em poucos minutos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Havia portas trancadas?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Uma escada abria só para dentro?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Havia uma escada de incêndio?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A escada de incêndio aguentou o peso das pessoas?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "As escadas dos bombeiros alcançavam os andares mais altos?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "As redes de segurança funcionaram?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Depois do desastre houve novas leis de segurança?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A fábrica ficava nos últimos andares de um prédio?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os trabalhadores eram em sua maioria jovens mulheres imigrantes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os trabalhadores estavam em greve naquele dia?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A falta de saídas foi o único fator da tragédia?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da rua é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Aconteceu num dia de semana, de manhã?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Muitos mortos num incêndio sugerem uma explosão.",
+    "Os bombeiros chegando sugere que a ajuda foi suficiente."
+  ],
+  "tags": [
+    "cidade",
+    "trabalho",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no incêndio real da fábrica Triangle Shirtwaist (Nova York, 25 de março de 1911), descrito pela Britannica, pela HISTORY, pelo AFL-CIO, pela Smithsonian Magazine e pela OSHA. Sem nomes de vítimas nem de donos."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 25 de março de 1911, num sábado, um incêndio na fábrica Triangle Shirtwaist, nos três últimos andares de um prédio de 10 andares em Nova York, matou 146 trabalhadores, na maioria jovens imigrantes.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Triangle Shirtwaist Factory fire",
+            "url": "https://www.britannica.com/event/Triangle-shirtwaist-factory-fire"
+          },
+          {
+            "titulo": "HISTORY: Triangle Shirtwaist fire kills 146 in New York City",
+            "url": "https://www.history.com/this-day-in-history/march-25/triangle-shirtwaist-fire-in-new-york-city"
+          },
+          {
+            "titulo": "OSHA: The Triangle Shirtwaist Factory Fire Account",
+            "url": "https://www.osha.gov/aboutosha/40-years/trianglefactoryfireaccount"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O fogo começou em um cesto de retalhos no oitavo andar e tomou o andar inteiro em poucos minutos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HISTORY: Triangle Shirtwaist fire kills 146 in New York City",
+            "url": "https://www.history.com/this-day-in-history/march-25/triangle-shirtwaist-fire-in-new-york-city"
+          },
+          {
+            "titulo": "Smithsonian Magazine: Uncovering the History of the Triangle Shirtwaist Fire",
+            "url": "https://www.smithsonianmag.com/history/uncovering-the-history-of-the-triangle-shirtwaist-fire-124701842/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Uma das duas escadas estava trancada por fora, para evitar furtos, e a outra abria só para dentro; gerentes trancavam portas para não interromper o trabalho.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HISTORY: Triangle Shirtwaist Factory Fire, Significance, Causes",
+            "url": "https://www.history.com/articles/triangle-shirtwaist-fire"
+          },
+          {
+            "titulo": "HISTORY: Triangle Shirtwaist fire kills 146 in New York City",
+            "url": "https://www.history.com/this-day-in-history/march-25/triangle-shirtwaist-fire-in-new-york-city"
+          },
+          {
+            "titulo": "AFL-CIO: Triangle Shirtwaist Fire",
+            "url": "https://aflcio.org/about/history/labor-history-events/triangle-shirtwaist-fire"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A única escada de incêndio era frágil e desabou durante o incêndio.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Triangle Shirtwaist Factory fire",
+            "url": "https://www.britannica.com/event/Triangle-shirtwaist-factory-fire"
+          },
+          {
+            "titulo": "OSHA: The Triangle Shirtwaist Factory Fire Account",
+            "url": "https://www.osha.gov/aboutosha/40-years/trianglefactoryfireaccount"
+          },
+          {
+            "titulo": "HISTORY: Triangle Shirtwaist Factory Fire, Significance, Causes",
+            "url": "https://www.history.com/articles/triangle-shirtwaist-fire"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As escadas dos bombeiros não alcançavam os andares mais altos, e as redes de segurança se rasgaram.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "OSHA: The Triangle Shirtwaist Factory Fire Account",
+            "url": "https://www.osha.gov/aboutosha/40-years/trianglefactoryfireaccount"
+          },
+          {
+            "titulo": "AFL-CIO: Triangle Shirtwaist Fire",
+            "url": "https://aflcio.org/about/history/labor-history-events/triangle-shirtwaist-fire"
+          },
+          {
+            "titulo": "Smithsonian Magazine: Uncovering the History of the Triangle Shirtwaist Fire",
+            "url": "https://www.smithsonianmag.com/history/uncovering-the-history-of-the-triangle-shirtwaist-fire-124701842/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A comoção levou a leis e regras de segurança do trabalho em Nova York e no país, com figuras como a futura secretária do Trabalho dos EUA presentes à cena.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "OSHA: The Triangle Shirtwaist Factory Fire Account",
+            "url": "https://www.osha.gov/aboutosha/40-years/trianglefactoryfireaccount"
+          },
+          {
+            "titulo": "AFL-CIO: Triangle Shirtwaist Fire",
+            "url": "https://aflcio.org/about/history/labor-history-events/triangle-shirtwaist-fire"
+          },
+          {
+            "titulo": "Britannica: Triangle Shirtwaist Factory fire",
+            "url": "https://www.britannica.com/event/Triangle-shirtwaist-factory-fire"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

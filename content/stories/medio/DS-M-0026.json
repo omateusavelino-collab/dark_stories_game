@@ -1,0 +1,265 @@
+{
+  "id": "DS-M-0026",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Janela quadrada",
+  "enigma": "No início dos anos 1950, o primeiro avião a jato de passageiros, belo e rápido, entrou em serviço. Em 1954, dois deles se partiram no ar sobre o Mediterrâneo, sem pedido de socorro, e a frota inteira foi retirada. Os engenheiros tinham calculado a resistência do avião e ele passava em todos os testes. A solução veio de um tanque de água e de uma ideia nova: um avião pode ser forte uma vez e falhar na milésima.",
+  "solucao": "O avião era o Comet 1, com cabine pressurizada. A cada voo, a fuselagem inflava na subida e relaxava na descida, e as janelas quase quadradas e os recortes retangulares concentravam muita tensão nos cantos, mais do que se previa. Ao longo de muitos ciclos, o metal desses cantos desenvolveu trincas por fadiga, e a fuselagem se rompeu no ar, como no voo perto de Elba (35 mortos) e no voo perto de Nápoles (21 mortos). Os engenheiros do Royal Aircraft Establishment recuperaram destroços do mar e testaram uma fuselagem num tanque de água, repetindo os ciclos. Os aviões seguintes receberam janelas ovais e estrutura reforçada, e a fadiga passou a fazer parte do projeto.",
+  "solucao_resumo": "Janelas quase quadradas concentravam tensão e, a cada pressurização, o metal fatigava até a fuselagem se partir.",
+  "dificuldade": {
+    "nota": 7,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 22
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O avião era o primeiro jato comercial, com cabine pressurizada."
+    },
+    {
+      "id": "f2",
+      "texto": "Dois aviões se partiram no ar em 1954, e a frota foi retirada."
+    },
+    {
+      "id": "f3",
+      "texto": "A investigação concluiu que a causa foi a fadiga do metal da cabine."
+    },
+    {
+      "id": "f4",
+      "texto": "Janelas quase quadradas e recortes retangulares concentravam tensão nos cantos."
+    },
+    {
+      "id": "f5",
+      "texto": "A cada voo a cabine inflava e relaxava, e a fadiga vem de repetições."
+    },
+    {
+      "id": "f6",
+      "texto": "Os aviões seguintes receberam janelas ovais e reforço."
+    }
+  ],
+  "dicas": [
+    "Passar nos testes de resistência não era o mesmo que durar.",
+    "O formato de uma abertura pesava mais do que o tamanho.",
+    "O que quebra metal é a repetição, e não um único esforço."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Um motor explodiu?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O avião foi o primeiro jato comercial?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A cabine do avião era pressurizada?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Dois aviões se partiram no ar em 1954?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A frota foi retirada de serviço?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A investigação concluiu que foi fadiga do metal?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Uma tempestade foi a causa dos dois acidentes de 1954?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O formato das janelas teve papel?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "As janelas eram quase quadradas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A cabine inflava e relaxava a cada voo?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Um único esforço forte explica a falha?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O avião ganhou janelas ovais depois?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "Um engenheiro foi para um tanque de água fazer testes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os destroços foram recuperados do mar?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve um primeiro acidente em 1953, na Índia, por tempestade?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O nome da companhia aérea é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O desenho das janelas foi a única causa?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Um avião que se parte no ar sugere sabotagem.",
+    "Um avião novo e testado sugere erro de pilotagem."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada nos acidentes reais do de Havilland Comet 1 (1954), descritos pela FAA, pela MiGFlug, pela Radio Hangar, por Peter Stasko e por um estudo de análise de falhas (Withey, 1997). Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O Comet entrou em serviço na BOAC em 2 de maio de 1952, como o primeiro avião a jato comercial, e a cabine era pressurizada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "MiGFlug: De Havilland Comet, How Square Windows Killed the First Jet Airliner",
+            "url": "https://migflug.com/afterburner/de-havilland-comet-metal-fatigue-square-windows-investigation-1954/"
+          },
+          {
+            "titulo": "Radio Hangar: The de Havilland Comet, the Square Windows, and the Metal Fatigue Investigation",
+            "url": "https://radiohangar.com/blog/posts/the-de-havilland-comet-the-square-windows-and-the-metal-fatigue-investigation-that-changed-how/"
+          },
+          {
+            "titulo": "Withey (1997), Engineering Failure Analysis: Fatigue Failure of the de Havilland Comet I",
+            "url": "https://ae.iitm.ac.in/~nidish/courses/as3020/files/mod2/dehavcomet.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 10 de janeiro de 1954, o voo 781 da BOAC se desintegrou subindo por 27.000 pés, perto da ilha de Elba, e matou 35 pessoas; os Comets foram retirados de serviço e voltaram no fim de março.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: De Havilland DH-106 Comet 1",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV"
+          },
+          {
+            "titulo": "MiGFlug: De Havilland Comet, How Square Windows Killed the First Jet Airliner",
+            "url": "https://migflug.com/afterburner/de-havilland-comet-metal-fatigue-square-windows-investigation-1954/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 8 de abril de 1954, o voo 201 da South African Airways se partiu perto de Nápoles, matando 21, e a frota foi retirada por tempo indeterminado.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: De Havilland DH-106 Comet 1",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV"
+          },
+          {
+            "titulo": "MiGFlug: De Havilland Comet, How Square Windows Killed the First Jet Airliner",
+            "url": "https://migflug.com/afterburner/de-havilland-comet-metal-fatigue-square-windows-investigation-1954/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O Royal Aircraft Establishment, em Farnborough, investigou, e concluiu que a causa foi a falha estrutural da cabine pressurizada por fadiga do metal.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Withey (1997), Engineering Failure Analysis: Fatigue Failure of the de Havilland Comet I",
+            "url": "https://ae.iitm.ac.in/~nidish/courses/as3020/files/mod2/dehavcomet.pdf"
+          },
+          {
+            "titulo": "FAA Lessons Learned: De Havilland DH-106 Comet 1",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV"
+          },
+          {
+            "titulo": "MiGFlug: De Havilland Comet, How Square Windows Killed the First Jet Airliner",
+            "url": "https://migflug.com/afterburner/de-havilland-comet-metal-fatigue-square-windows-investigation-1954/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As janelas quase quadradas e os recortes retangulares geravam concentrações de tensão muito maiores do que as previstas, que fatigavam o material nos cantos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: De Havilland DH-106 Comet 1",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-ALYV"
+          },
+          {
+            "titulo": "Radio Hangar (ATIS): The Square Windows That Failed at Altitude",
+            "url": "https://radiohangar.com/blog/posts/the-de-havilland-comet-the-square-windows-that-failed-at-altitude-and-the-metal-fatigue/"
+          },
+          {
+            "titulo": "Peter Stasko: De Havilland Comet, how a window shape dictated aerospace fatigue testing",
+            "url": "https://peterstasko.online/case-studies/de-havilland-comet-how-a-window-shape.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A cabine passava por um ciclo de pressurização e despressurização a cada voo, e a fadiga vem de repetições, e não de um único esforço.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Radio Hangar (ATIS): The Square Windows That Failed at Altitude",
+            "url": "https://radiohangar.com/blog/posts/the-de-havilland-comet-the-square-windows-that-failed-at-altitude-and-the-metal-fatigue/"
+          },
+          {
+            "titulo": "Peter Stasko: De Havilland Comet, how a window shape dictated aerospace fatigue testing",
+            "url": "https://peterstasko.online/case-studies/de-havilland-comet-how-a-window-shape.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As versões redesenhadas, com janelas ovais e fuselagem reforçada, só voltaram a servir em 1958.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Peter Stasko: De Havilland Comet, how a window shape dictated aerospace fatigue testing",
+            "url": "https://peterstasko.online/case-studies/de-havilland-comet-how-a-window-shape.html"
+          },
+          {
+            "titulo": "Radio Hangar: The de Havilland Comet, the Square Windows, and the Metal Fatigue Investigation",
+            "url": "https://radiohangar.com/blog/posts/the-de-havilland-comet-the-square-windows-and-the-metal-fatigue-investigation-that-changed-how/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "id": "DS-M-0017",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Botes a mais",
+  "enigma": "Numa manhã chuvosa de 1915, mais de dois mil funcionários de uma fábrica e suas famílias embarcaram para um piquenique num navio ainda amarrado ao cais, no centro de uma grande cidade. O navio nunca saiu. Em minutos, ele rolou de lado dentro do rio, a poucos metros da margem, e mais de oitocentas pessoas morreram. Naquele ano, por lei, o navio tinha ganhado mais equipamentos de salvamento do que antes.",
+  "solucao": "O Eastland já era instável e quase virou antes. Depois do Titanic, a Seamen's Act exigiu mais botes salva-vidas e o peso extra provavelmente agravou o problema de ele ser pesado no alto. O navio estava lotado, com cerca de 2.500 pessoas, e pendeu de um lado e depois do outro. A tripulação tentou corrigir com água de lastro, mas os acessos laterais afundaram e entrou água. O navio rolou de lado a poucos metros do cais, prendendo gente lá dentro. Morreram 844 pessoas. Nenhum bote chegou a ser lançado, pois o navio virou preso ao cais, e não em mar aberto.",
+  "solucao_resumo": "Um navio já instável ganhou mais botes por lei, ficou ainda mais pesado no alto e rolou ainda preso ao cais com a lotação.",
+  "dificuldade": {
+    "nota": 7,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O navio virou ainda preso ao cais, no rio, e não em mar aberto."
+    },
+    {
+      "id": "f2",
+      "texto": "Ele já tinha fama de instável."
+    },
+    {
+      "id": "f3",
+      "texto": "Uma nova lei exigiu mais botes salva-vidas, e o peso extra provavelmente piorou a estabilidade."
+    },
+    {
+      "id": "f4",
+      "texto": "Estava lotado, e a tripulação tentou corrigir o balanço com água de lastro."
+    },
+    {
+      "id": "f5",
+      "texto": "Nenhum bote foi lançado, e 844 pessoas morreram."
+    }
+  ],
+  "dicas": [
+    "O perigo não estava no mar, mas junto ao cais.",
+    "O que foi pensado para salvar acabou pesando em cima.",
+    "Os botes nunca foram usados."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O navio já estava em mar aberto?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ele virou no rio, perto de uma margem?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O navio era conhecido por ser instável?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Já tinha quase virado antes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma lei nova tinha exigido mais equipamento de salvamento?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Esse equipamento extra aumentou o peso do navio?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O navio estava com muita gente a bordo?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A tripulação tentou corrigir o balanço do navio?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Algum bote salva-vidas chegou a ser lançado?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Morreram mais de oitocentas pessoas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma tempestade em alto-mar causou o naufrágio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve colisão com outro navio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os passageiros eram funcionários de uma empresa e suas famílias?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A culpa foi apenas do peso dos botes?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da empresa é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um naufrágio sugere uma colisão ou uma tempestade.",
+    "Mais equipamento de salvamento sugere mais segurança."
+  ],
+  "tags": [
+    "mar",
+    "cidade",
+    "historia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no naufrágio real do SS Eastland (Chicago, 24 de julho de 1915), descrito pela Britannica, pelos Arquivos Nacionais dos EUA, pela Guarda Costeira, pelo Final Vestige e pelo Chicago Tribune. Sem nomes de vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 24 de julho de 1915, o SS Eastland virou no rio Chicago, ainda preso ao cais, e matou 844 pessoas, funcionários da Western Electric e familiares a caminho de um piquenique.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Eastland disaster",
+            "url": "https://www.britannica.com/event/Eastland-disaster"
+          },
+          {
+            "titulo": "USCG, Trident History: 1915 S.S. Eastland Capsizing",
+            "url": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/MIR/Readings/Trident-History-1915-EASTLAND.pdf?ver=2020-06-30-195529-750"
+          },
+          {
+            "titulo": "Chicago Tribune: 100 years since the Eastland Disaster",
+            "url": "https://graphics.chicagotribune.com/news/local/eastland/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O navio tinha fama de instável e quase virou em ocasiões anteriores, e em 1904 e em 1913 houve avisos de risco.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Eastland disaster",
+            "url": "https://www.britannica.com/event/Eastland-disaster"
+          },
+          {
+            "titulo": "Final Vestige: SS Eastland Disaster of 1915 and the Lifeboats",
+            "url": "https://finalvestige.com/2026/08/18/the-lifeboats-never-left-the-deck/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Depois do Titanic, uma nova lei federal (a Seamen's Act) exigiu mais botes salva-vidas, e o peso extra provavelmente agravou o problema de o navio ser pesado no alto.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "USCG, Trident History: 1915 S.S. Eastland Capsizing",
+            "url": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/MIR/Readings/Trident-History-1915-EASTLAND.pdf?ver=2020-06-30-195529-750"
+          },
+          {
+            "titulo": "Final Vestige: SS Eastland Disaster of 1915 and the Lifeboats",
+            "url": "https://finalvestige.com/2026/08/18/the-lifeboats-never-left-the-deck/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O navio estava lotado, com cerca de 2.500 pessoas, e pendeu de um lado e depois do outro, e a tripulação tentou corrigir o balanço com água de lastro.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Eastland disaster",
+            "url": "https://www.britannica.com/event/Eastland-disaster"
+          },
+          {
+            "titulo": "Chicago Tribune: 100 years since the Eastland Disaster",
+            "url": "https://graphics.chicagotribune.com/news/local/eastland/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os acessos laterais afundaram, entrou água, e o navio rolou de lado a poucos metros do cais, prendendo muita gente lá dentro.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "USCG, Trident History: 1915 S.S. Eastland Capsizing",
+            "url": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/MIR/Readings/Trident-History-1915-EASTLAND.pdf?ver=2020-06-30-195529-750"
+          },
+          {
+            "titulo": "Chicago Tribune: 100 years since the Eastland Disaster",
+            "url": "https://graphics.chicagotribune.com/news/local/eastland/"
+          },
+          {
+            "titulo": "Britannica: Eastland disaster",
+            "url": "https://www.britannica.com/event/Eastland-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Nenhum bote salva-vidas chegou a ser lançado, porque o navio virou no cais, sem abandono em águas abertas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Final Vestige: SS Eastland Disaster of 1915 and the Lifeboats",
+            "url": "https://finalvestige.com/2026/08/18/the-lifeboats-never-left-the-deck/"
+          },
+          {
+            "titulo": "USCG, Trident History: 1915 S.S. Eastland Capsizing",
+            "url": "https://www.dco.uscg.mil/Portals/9/DCO%20Documents/5p/CG-5PC/CG-CVC/MIR/Readings/Trident-History-1915-EASTLAND.pdf?ver=2020-06-30-195529-750"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

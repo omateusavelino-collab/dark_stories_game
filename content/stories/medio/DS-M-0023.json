@@ -1,0 +1,227 @@
+{
+  "id": "DS-M-0023",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "A cozinheira saudável",
+  "enigma": "Entre 1900 e 1907, em várias casas ricas de Nova York, pessoas adoeciam de uma febre grave poucas semanas depois da chegada de uma nova cozinheira, que sempre ia embora sem deixar endereço. Nenhuma água, leite ou alimento contaminado foi achado. A cozinheira nunca ficou doente e jurava, com raiva, que era saudável. Quando um engenheiro pediu amostras, ela o expulsou com um garfo de trinchar. Ela se tornou a primeira pessoa da América do Norte assim identificada.",
+  "solucao": "A cozinheira era portadora saudável de tifo: a bactéria Salmonella typhi vivia no corpo dela sem causar sintomas, e as fezes dela contaminavam a comida que preparava, quando as mãos não eram lavadas bem. O engenheiro sanitário não achou água nem leite contaminados e descobriu que em sete das oito famílias para as quais ela cozinhara houve casos logo depois de sua chegada. Como ela nunca adoecera, não acreditou no engenheiro e foi levada à força a uma ilha de quarentena em 1907. Foi solta cerca de três anos depois, sob a promessa de não voltar a cozinhar.",
+  "solucao_resumo": "Uma cozinheira portadora saudável de tifo contaminava a comida sem adoecer, e foi a primeira identificada na América do Norte.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Casos de tifo apareciam nas casas logo depois da chegada de uma mesma cozinheira."
+    },
+    {
+      "id": "f2",
+      "texto": "Água, leite e outros alimentos não estavam contaminados."
+    },
+    {
+      "id": "f3",
+      "texto": "Ela era portadora saudável: tinha a bactéria e nunca teve sintomas."
+    },
+    {
+      "id": "f4",
+      "texto": "A bactéria passava pelas mãos, que contaminavam a comida."
+    },
+    {
+      "id": "f5",
+      "texto": "Ela foi levada à força para uma ilha de quarentena e só saiu cerca de três anos depois."
+    }
+  ],
+  "dicas": [
+    "A fonte da doença não estava na água, e sim em quem preparava a comida.",
+    "Ela nunca adoeceu, e por isso não acreditava.",
+    "Ela não aceitou o diagnóstico e foi levada à força."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A água das casas estava contaminada?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Os casos apareciam logo depois da chegada de uma mesma cozinheira?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A cozinheira também ficava doente?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Ela tinha a bactéria no corpo sem ter sintomas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A comida preparada por ela podia ficar contaminada?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "As mãos tiveram papel na transmissão?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Ela foi levada à força para uma quarentena?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Ela ficou presa por apenas alguns dias?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A doença era o tifo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Ela aceitou dar amostras de sangue e fezes?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela foi solta mediante a promessa de não cozinhar mais?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Foi um engenheiro sanitário que investigou o caso?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A cozinheira queria contaminar as famílias de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Cozinhar a comida bem sempre eliminava o risco?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do bairro onde ela trabalhou é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A cozinheira era de origem irlandesa?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Várias casas com doentes sugerem água ou leite contaminados.",
+    "Uma mulher que nunca adoece sugere que ela não podia ser a fonte."
+  ],
+  "tags": [
+    "casa",
+    "cidade",
+    "historia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no caso real da primeira portadora saudável de tifo identificada na América do Norte (Nova York, 1900 a 1915), descrito pela Britannica, pelo National Museum of Health and Medicine, pela Smithsonian Magazine, pela Origins, pela Cambridge e pelo Women's Museum of Ireland. O nome da mulher não aparece no jogo."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Entre 1900 e 1907, quase duas dúzias de pessoas adoeceram de febre tifoide em casas de Nova York e Long Island onde uma mesma cozinheira trabalhava, quase sempre logo depois de ela começar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Typhoid Mary",
+            "url": "https://www.britannica.com/biography/Typhoid-Mary"
+          },
+          {
+            "titulo": "Origins (Ohio State): Who Was Typhoid Mary?",
+            "url": "https://origins.osu.edu/read/who-was-typhoid-mary"
+          },
+          {
+            "titulo": "Women's Museum of Ireland: Typhoid Mary",
+            "url": "https://www.womensmuseumofireland.ie/exhibits/typhoid-mary"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Um engenheiro sanitário não achou água nem leite contaminados e descobriu que, em sete de oito famílias para as quais ela cozinhara, houve casos de tifo logo após sua chegada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Origins (Ohio State): Who Was Typhoid Mary?",
+            "url": "https://origins.osu.edu/read/who-was-typhoid-mary"
+          },
+          {
+            "titulo": "Britannica: Typhoid Mary",
+            "url": "https://www.britannica.com/biography/Typhoid-Mary"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ela se tornou a primeira pessoa na América do Norte identificada como portadora saudável de tifo, sem nunca ter tido sintomas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "National Museum of Health and Medicine: Typhoid Mary, an Asymptomatic Carrier of Salmonella typhi",
+            "url": "https://medicalmuseum.health.mil/micrograph/index.cfm/posts/2020/typhoid_mary_mary_mallon_salmonella"
+          },
+          {
+            "titulo": "Origins (Ohio State): Who Was Typhoid Mary?",
+            "url": "https://origins.osu.edu/read/who-was-typhoid-mary"
+          },
+          {
+            "titulo": "Cambridge Core Blog: Asymptomatic Transmission and the Case of Typhoid Mary",
+            "url": "https://www.cambridge.org/core/blog/2020/06/24/asymptomatic-transmission-and-the-case-of-typhoid-mary/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A bactéria Salmonella typhi se espalha pelas fezes e chega à comida pelas mãos de quem não lava bem as mãos depois de usar o banheiro.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Origins (Ohio State): Who Was Typhoid Mary?",
+            "url": "https://origins.osu.edu/read/who-was-typhoid-mary"
+          },
+          {
+            "titulo": "Women's Museum of Ireland: Typhoid Mary",
+            "url": "https://www.womensmuseumofireland.ie/exhibits/typhoid-mary"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ela se recusou a dar amostras e foi levada à força, em 1907, a uma ilha de quarentena, de onde saiu cerca de três anos depois, sob a promessa de não voltar a cozinhar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Smithsonian Magazine: The Frightening Legacy of Typhoid Mary",
+            "url": "https://www.smithsonianmag.com/history/the-frightening-legacy-of-typhoid-mary-180954324/"
+          },
+          {
+            "titulo": "Cambridge Core Blog: Asymptomatic Transmission and the Case of Typhoid Mary",
+            "url": "https://www.cambridge.org/core/blog/2020/06/24/asymptomatic-transmission-and-the-case-of-typhoid-mary/"
+          },
+          {
+            "titulo": "Women's Museum of Ireland: Typhoid Mary",
+            "url": "https://www.womensmuseumofireland.ie/exhibits/typhoid-mary"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "id": "DS-M-0025",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "A brisa do domingo",
+  "enigma": "Num domingo de 1628, a maior atração de Estocolmo, um navio de guerra novíssimo, coberto de esculturas douradas, saiu do cais sob os olhos de uma multidão. Vinte minutos depois, com uma simples rajada de vento, e a menos de um quilômetro e meio de distância, ele estava no fundo do porto. Dias antes, um teste feito por trinta homens correndo pelo convés tinha parado por medo de ele virar. Ninguém disse não.",
+  "solucao": "O Vasa tinha 64 canhões em dois conveses fechados e cerca de 700 esculturas, e a parte alta do navio era pesada demais para o casco abaixo da água, com o centro de gravidade alto demais. Navios da época eram construídos por proporções e experiência, sem plantas nem cálculo de estabilidade, e o teste de trinta homens correndo mostrou o problema. Mesmo assim, houve pressão do rei para zarpar, e ninguém quis contrariá-lo. Ele saiu com as portinholas inferiores abertas para uma salva, uma rajada o inclinou, a água entrou e ele afundou a cerca de 1.300 metros do cais. O casco foi içado quase inteiro em 1961.",
+  "solucao_resumo": "Um navio pesado demais no alto, com portinholas abertas, inclinou com uma rajada e afundou, depois de um teste de estabilidade ignorado.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O navio levava muita artilharia em dois conveses e centenas de esculturas."
+    },
+    {
+      "id": "f2",
+      "texto": "A parte alta era pesada demais para o casco abaixo da água."
+    },
+    {
+      "id": "f3",
+      "texto": "Um teste com trinta homens correndo o fez balançar perigosamente antes da partida."
+    },
+    {
+      "id": "f4",
+      "texto": "Havia pressão do rei, e ninguém quis dizer que o navio era instável."
+    },
+    {
+      "id": "f5",
+      "texto": "Uma rajada o inclinou, a água entrou pelas portinholas abertas e ele afundou."
+    }
+  ],
+  "dicas": [
+    "O que parecia poder, na verdade, era peso em lugar errado.",
+    "O aviso veio antes, e foi ignorado.",
+    "Uma salva de tiros deixou abertas as portas por onde o mar entrou."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Um inimigo atacou o navio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O navio estava carregado de canhões e esculturas?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Os canhões estavam em dois conveses?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A parte alta do navio era pesada demais para o casco?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O centro de gravidade era alto?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve um teste antes da partida?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Cerca de trinta homens correram pelo convés no teste?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O teste foi um sucesso?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O rei pressionava para o navio zarpar?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Alguém contrariou o rei?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma rajada de vento inclinou o navio?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A água entrou por portinholas abertas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma tempestade violenta derrubou o navio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O navio foi içado do fundo séculos depois?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O navio afundou longe da costa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O nome do mestre construtor é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Havia como calcular a estabilidade na época?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Um navio de guerra que afunda sugere batalha ou tempestade.",
+    "A multidão no cais sugere uma festa, e não um aviso."
+  ],
+  "tags": [
+    "mar",
+    "cidade",
+    "historia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no naufrágio real do navio de guerra Vasa (Estocolmo, 10 de agosto de 1628), descrito pelo Final Vestige, pelo The Universal Record, pelo Pebble & Avalanche, pelo Useful History e pelo Hand, Reef & Steer."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 10 de agosto de 1628, o navio Vasa, na viagem inaugural, adernou por uma rajada de vento cerca de 20 minutos depois de partir e afundou a cerca de 1.300 metros do cais, em Estocolmo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Universal Record: 1628, Vasa Sinks on Its Maiden Voyage",
+            "url": "https://universalrecord.org/2026/08/10/1628-vasa-sinks-maiden-voyage/"
+          },
+          {
+            "titulo": "Hand, Reef & Steer: Why did the Vasa sink?",
+            "url": "https://handreefandsteer.com/guides/why-did-the-vasa-sink/"
+          },
+          {
+            "titulo": "Pebble & Avalanche: The Vasa, 1628",
+            "url": "https://pebble-and-avalanche.com/episodes/vasa-warship-1628/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ele levava 64 canhões, 48 deles de bronze de 24 libras, distribuídos em dois conveses fechados, e cerca de 700 esculturas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Final Vestige: Why the Warship Vasa Sank on Its Maiden Voyage",
+            "url": "https://finalvestige.com/2026/08/19/thirty-men-were-enough-vasa/"
+          },
+          {
+            "titulo": "The Universal Record: 1628, Vasa Sinks on Its Maiden Voyage",
+            "url": "https://universalrecord.org/2026/08/10/1628-vasa-sinks-maiden-voyage/"
+          },
+          {
+            "titulo": "Hand, Reef & Steer: Why did the Vasa sink?",
+            "url": "https://handreefandsteer.com/guides/why-did-the-vasa-sink/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A parte alta do navio era pesada demais em relação ao casco abaixo da água, e o centro de gravidade era alto demais.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Universal Record: 1628, Vasa Sinks on Its Maiden Voyage",
+            "url": "https://universalrecord.org/2026/08/10/1628-vasa-sinks-maiden-voyage/"
+          },
+          {
+            "titulo": "Pebble & Avalanche: The Vasa, 1628",
+            "url": "https://pebble-and-avalanche.com/episodes/vasa-warship-1628/"
+          },
+          {
+            "titulo": "Useful History: Why the Vasa warship sank on its maiden voyage",
+            "url": "https://www.usefulhistory.com/famous-mistakes/why-the-vasa-warship-sank-on-its-maiden-voyage"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Antes da partida, cerca de 30 homens correram de um lado a outro do convés e o teste foi interrompido porque o navio balançou a ponto de parecer que viraria no cais.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Final Vestige: Why the Warship Vasa Sank on Its Maiden Voyage",
+            "url": "https://finalvestige.com/2026/08/19/thirty-men-were-enough-vasa/"
+          },
+          {
+            "titulo": "The Universal Record: 1628, Vasa Sinks on Its Maiden Voyage",
+            "url": "https://universalrecord.org/2026/08/10/1628-vasa-sinks-maiden-voyage/"
+          },
+          {
+            "titulo": "Useful History: Why the Vasa warship sank on its maiden voyage",
+            "url": "https://www.usefulhistory.com/famous-mistakes/why-the-vasa-warship-sank-on-its-maiden-voyage"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Na época, os navios eram construídos sem plantas e sem como calcular a estabilidade, usando proporções e experiência.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Final Vestige: Why the Warship Vasa Sank on Its Maiden Voyage",
+            "url": "https://finalvestige.com/2026/08/19/thirty-men-were-enough-vasa/"
+          },
+          {
+            "titulo": "Hand, Reef & Steer: Why did the Vasa sink?",
+            "url": "https://handreefandsteer.com/guides/why-did-the-vasa-sink/"
+          },
+          {
+            "titulo": "Useful History: Why the Vasa warship sank on its maiden voyage",
+            "url": "https://www.usefulhistory.com/famous-mistakes/why-the-vasa-warship-sank-on-its-maiden-voyage"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O navio saiu com as portinholas inferiores abertas para uma salva de tiros, e a água entrou por elas quando uma rajada o inclinou.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Hand, Reef & Steer: Why did the Vasa sink?",
+            "url": "https://handreefandsteer.com/guides/why-did-the-vasa-sink/"
+          },
+          {
+            "titulo": "The Universal Record: 1628, Vasa Sinks on Its Maiden Voyage",
+            "url": "https://universalrecord.org/2026/08/10/1628-vasa-sinks-maiden-voyage/"
+          },
+          {
+            "titulo": "Useful History: Why the Vasa warship sank on its maiden voyage",
+            "url": "https://www.usefulhistory.com/famous-mistakes/why-the-vasa-warship-sank-on-its-maiden-voyage"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A pressão para que o navio zarpasse vinha do rei, e ninguém quis dizer a ele que o navio era instável.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Useful History: Why the Vasa warship sank on its maiden voyage",
+            "url": "https://www.usefulhistory.com/famous-mistakes/why-the-vasa-warship-sank-on-its-maiden-voyage"
+          },
+          {
+            "titulo": "Pebble & Avalanche: The Vasa, 1628",
+            "url": "https://pebble-and-avalanche.com/episodes/vasa-warship-1628/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O casco foi içado quase inteiro em 1961 e hoje está num museu em Estocolmo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Useful History: Why the Vasa warship sank on its maiden voyage",
+            "url": "https://www.usefulhistory.com/famous-mistakes/why-the-vasa-warship-sank-on-its-maiden-voyage"
+          },
+          {
+            "titulo": "Hand, Reef & Steer: Why did the Vasa sink?",
+            "url": "https://handreefandsteer.com/guides/why-did-the-vasa-sink/"
+          },
+          {
+            "titulo": "The Universal Record: 1628, Vasa Sinks on Its Maiden Voyage",
+            "url": "https://universalrecord.org/2026/08/10/1628-vasa-sinks-maiden-voyage/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

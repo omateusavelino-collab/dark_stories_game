@@ -1,0 +1,273 @@
+{
+  "id": "DS-M-0018",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "A marcha da banda",
+  "enigma": "Numa tarde quente de quinta-feira de 1944, seis a oito mil pessoas, quase todas mulheres e crianças, assistiam a um circo sob uma enorme lona. Alguém viu fogo numa parede lateral. A banda emendou uma marcha famosa e continuou tocando. Em menos de dez minutos a lona desabou inteira. Quase cento e setenta pessoas morreram. A causa do fogo, ainda hoje, não é conhecida, mas o motivo de a lona queimar tão depressa é.",
+  "solucao": "A lona fora impermeabilizada com parafina diluída em gasolina, o que a tornou um combustível. O fogo subiu pela parede lateral, atingiu o teto e se espalhou pela lona com velocidade extraordinária, e a lona caiu em cerca de dez minutos. A marcha que a banda tocou era um sinal combinado do circo de que algo estava muito errado, e o público não sabia disso. As saídas congestionaram e algumas ficaram bloqueadas por corredores e gaiolas de animais, e muita gente cortou a lona para escapar. Morreram 167 a 168 pessoas, muitas delas crianças, porque na guerra a plateia era de mulheres e crianças. Diretores do circo foram condenados por negligência, e a origem do fogo nunca foi esclarecida.",
+  "solucao_resumo": "A lona impermeabilizada com parafina e gasolina queimou em dez minutos, com saídas bloqueadas, e a causa do fogo nunca foi provada.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A lona tinha sido impermeabilizada com parafina diluída em gasolina."
+    },
+    {
+      "id": "f2",
+      "texto": "A marcha da banda era um sinal combinado entre os funcionários, e o público não sabia."
+    },
+    {
+      "id": "f3",
+      "texto": "A maioria da plateia era de mulheres e crianças."
+    },
+    {
+      "id": "f4",
+      "texto": "As saídas estavam congestionadas ou bloqueadas por corredores de animais."
+    },
+    {
+      "id": "f5",
+      "texto": "A lona queimou e caiu em cerca de dez minutos, e a causa do fogo nunca foi provada."
+    }
+  ],
+  "dicas": [
+    "O material da própria lona alimentou o fogo.",
+    "A música que tocava não era para o público.",
+    "Para escapar, muita gente precisou fazer um buraco onde não havia saída."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O fogo começou por uma explosão de gás?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A lona tinha recebido um tratamento para ficar impermeável?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O tratamento incluía um combustível?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A marcha tocada pela banda era um sinal combinado?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O público sabia o que a marcha significava?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Havia muitas crianças na plateia?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os homens adultos lotavam o circo naquela tarde?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Algumas saídas estavam bloqueadas?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Havia corredores de animais cruzando saídas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A lona caiu em poucos minutos?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A causa do fogo foi comprovada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Algumas pessoas cortaram a lona para fugir?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Aconteceu num dia de calor?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Alguém do circo foi condenado por negligência?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O fogo começou perto do palco?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do domador de leões é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Um raio atingiu a lona?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Muita gente num circo sugere pânico por uma briga ou ataque.",
+    "Uma banda que continua tocando sugere que ninguém percebeu o fogo."
+  ],
+  "tags": [
+    "cidade",
+    "familia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte",
+    "crianca_em_risco"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no incêndio real do circo de Hartford (6 de julho de 1944), descrito pelo SGC Digital Archives, pelo Connecticut History, pelo Hartford History e pela HISTORY. Sem nomes de vítimas nem de suspeitos."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 6 de julho de 1944, em Hartford, nos EUA, um incêndio na lona do circo Ringling Bros. e Barnum & Bailey matou 167 a 168 pessoas, e muitas eram crianças.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Hartford History Net: The Hartford Circus Fire",
+            "url": "https://hartfordhistory.net/circusfire.html"
+          },
+          {
+            "titulo": "HISTORY: Fire engulfs circus big top in Hartford, killing 167",
+            "url": "https://www.history.com/this-day-in-history/July-6/hartford-circus-fire"
+          },
+          {
+            "titulo": "Connecticut History: The Hartford Circus Fire",
+            "url": "https://connecticuthistory.org/the-hartford-circus-fire/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A lona fora impermeabilizada com parafina diluída em gasolina, o que fez o fogo se espalhar com velocidade extraordinária.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SGC Digital Archives: The Hartford Circus Fire, July 6, 1944",
+            "url": "https://archive.silentgroundscollective.com/collections/hartford-circus-fire-1944"
+          },
+          {
+            "titulo": "Connecticut History: The Hartford Circus Fire",
+            "url": "https://connecticuthistory.org/the-hartford-circus-fire/"
+          },
+          {
+            "titulo": "Hartford History Net: The Hartford Circus Fire",
+            "url": "https://hartfordhistory.net/circusfire.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A plateia, de seis a oito mil pessoas, tinha muitas mulheres e crianças, porque muitos homens estavam na guerra ou nas fábricas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Todd Arrington Bowden: Hartford Circus Fire 1944, Paraffin Canvas, Blocked Chutes and the Tent Rules That Followed",
+            "url": "https://toddarrington.com/emergency-management/the-hartford-circus-fire-of-1944-paraffin-tents/"
+          },
+          {
+            "titulo": "Hartford History Net: The Hartford Circus Fire",
+            "url": "https://hartfordhistory.net/circusfire.html"
+          },
+          {
+            "titulo": "Connecticut History: The Hartford Circus Fire",
+            "url": "https://connecticuthistory.org/the-hartford-circus-fire/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O líder da banda mandou tocar uma marcha combinada, que servia de sinal entre os funcionários do circo de que algo estava muito errado.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Connecticut History: The Hartford Circus Fire",
+            "url": "https://connecticuthistory.org/the-hartford-circus-fire/"
+          },
+          {
+            "titulo": "Todd Arrington Bowden: Hartford Circus Fire 1944, Paraffin Canvas, Blocked Chutes and the Tent Rules That Followed",
+            "url": "https://toddarrington.com/emergency-management/the-hartford-circus-fire-of-1944-paraffin-tents/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As saídas ficaram congestionadas e algumas estavam bloqueadas por corredores e gaiolas de animais; muitos cortaram a lona para sair.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Connecticut History: The Hartford Circus Fire",
+            "url": "https://connecticuthistory.org/the-hartford-circus-fire/"
+          },
+          {
+            "titulo": "Hartford History Net: The Hartford Circus Fire",
+            "url": "https://hartfordhistory.net/circusfire.html"
+          },
+          {
+            "titulo": "Todd Arrington Bowden: Hartford Circus Fire 1944, Paraffin Canvas, Blocked Chutes and the Tent Rules That Followed",
+            "url": "https://toddarrington.com/emergency-management/the-hartford-circus-fire-of-1944-paraffin-tents/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A lona queimou e caiu em cerca de dez minutos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Connecticut History: The Hartford Circus Fire",
+            "url": "https://connecticuthistory.org/the-hartford-circus-fire/"
+          },
+          {
+            "titulo": "HISTORY: Fire engulfs circus big top in Hartford, killing 167",
+            "url": "https://www.history.com/this-day-in-history/July-6/hartford-circus-fire"
+          },
+          {
+            "titulo": "Todd Arrington Bowden: Hartford Circus Fire 1944, Paraffin Canvas, Blocked Chutes and the Tent Rules That Followed",
+            "url": "https://toddarrington.com/emergency-management/the-hartford-circus-fire-of-1944-paraffin-tents/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A causa do fogo nunca foi estabelecida, e uma confissão posterior foi retratada; diretores do circo foram condenados por negligência.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SGC Digital Archives: The Hartford Circus Fire, July 6, 1944",
+            "url": "https://archive.silentgroundscollective.com/collections/hartford-circus-fire-1944"
+          },
+          {
+            "titulo": "Hartford History Net: The Hartford Circus Fire",
+            "url": "https://hartfordhistory.net/circusfire.html"
+          },
+          {
+            "titulo": "HISTORY: Fire engulfs circus big top in Hartford, killing 167",
+            "url": "https://www.history.com/this-day-in-history/July-6/hartford-circus-fire"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

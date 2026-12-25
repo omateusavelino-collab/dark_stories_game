@@ -1,0 +1,267 @@
+{
+  "id": "DS-M-0027",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Pouso perfeito",
+  "enigma": "Três cosmonautas bateram o recorde de permanência no espaço, primeiros a viver numa estação. No dia da volta, a cápsula caiu direitinho no alvo, com tudo funcionando. Quando a equipe de resgate abriu a escotilha, os três estavam mortos, ainda presos às cadeiras, sem ferimentos externos. O que os matou não foi o fogo da reentrada nem um erro de pouso, e sim algo que aconteceu minutos antes, no vazio.",
+  "solucao": "Na reentrada, no instante em que os módulos se separaram, uma válvula de equalização de pressão abriu cedo demais, a mais de 150 km de altitude. O ar da cabine saiu em segundos e os três cosmonautas, sem trajes pressurizados, morreram. Um deles chegou a tentar fechar a válvula à mão. A cápsula, automática, pousou direito no alvo, e a equipe de resgate achou os três mortos nos assentos. Eram as únicas pessoas a morrer acima da linha de Kármán. A Soyuz tinha três assentos e não havia espaço para trajes. Depois do acidente, passou a ter dois assentos, e os cosmonautas passaram a usar trajes na decolagem e no pouso.",
+  "solucao_resumo": "Uma válvula abriu cedo demais na reentrada, a cabine perdeu o ar e os três cosmonautas, sem trajes, morreram, embora o pouso fosse perfeito.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A tripulação tinha batido o recorde de permanência e vivido na primeira estação espacial."
+    },
+    {
+      "id": "f2",
+      "texto": "Uma válvula abriu cedo demais quando os módulos se separaram, e a cabine perdeu o ar."
+    },
+    {
+      "id": "f3",
+      "texto": "Os cosmonautas não usavam trajes pressurizados."
+    },
+    {
+      "id": "f4",
+      "texto": "A cápsula pousou sozinha, direito no alvo, e todos estavam mortos."
+    },
+    {
+      "id": "f5",
+      "texto": "Depois, a Soyuz passou a ter dois assentos e trajes na decolagem e no pouso."
+    }
+  ],
+  "dicas": [
+    "O pouso foi perfeito, e o perigo já tinha passado minutos antes.",
+    "Não havia espaço nos assentos para o que teria salvado a tripulação.",
+    "Uma peça pequena abriu cedo demais."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A cápsula se despedaçou ao tocar o solo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A missão tinha batido um recorde de permanência?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Eles viveram numa estação espacial?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma válvula abriu cedo demais?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Isso aconteceu quando os módulos se separaram?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A cabine perdeu o ar?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os cosmonautas usavam trajes pressurizados?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O pouso foi automático e perfeito?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Os três estavam mortos ao chegar ao solo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Mudaram a Soyuz depois do acidente?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A Soyuz passou a levar dois cosmonautas, com trajes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve um incêndio na cápsula?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um deles tentou fechar a válvula à mão?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Foram as únicas pessoas a morrer acima de 100 km de altitude?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A proteção térmica falhou?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O nome da estação é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O erro foi só dos cosmonautas?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Três mortos numa cápsula intacta sugerem incêndio ou impacto.",
+    "Um pouso perfeito sugere que a tripulação estava bem."
+  ],
+  "tags": [
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real da Soyuz 11 (1971), descrito pela NASA, pela HISTORY, pelo Orbit Codex, pelo Orrery, pela AeroVia e pelo Space Group. Os nomes dos cosmonautas não aparecem no jogo."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A Soyuz 11 foi lançada em 6 de junho de 1971, acoplou à estação Salyut 1, e a tripulação passou cerca de 23 dias no espaço, a primeira a viver numa estação espacial.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HISTORY: Soviet cosmonauts perish in reentry disaster",
+            "url": "https://www.history.com/this-day-in-history/June-30/soviet-cosmonauts-perish-in-reentry-disaster"
+          },
+          {
+            "titulo": "NASA: 50 Years Ago, Remembering the Crew of Soyuz 11",
+            "url": "https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/"
+          },
+          {
+            "titulo": "Orrery: Soyuz 11, Mission Catalog",
+            "url": "https://www.orrerylearn.com/missions/soyuz-11"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Na reentrada, uma válvula de equalização de pressão abriu no momento em que os módulos se separaram, a cerca de 150 a 168 km de altitude, e a cabine perdeu o ar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Orbit Codex: Soyuz 11 Disaster",
+            "url": "https://orbitcodex.com/knowledge-base/soyuz-11"
+          },
+          {
+            "titulo": "HISTORY: Soviet cosmonauts perish in reentry disaster",
+            "url": "https://www.history.com/this-day-in-history/June-30/soviet-cosmonauts-perish-in-reentry-disaster"
+          },
+          {
+            "titulo": "AeroVia: Soyuz 11",
+            "url": "https://www.aerovia.org/missions/soyuz-11"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os três cosmonautas não usavam trajes pressurizados.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: 50 Years Ago, Remembering the Crew of Soyuz 11",
+            "url": "https://www.nasa.gov/history/50-years-ago-remembering-the-crew-of-soyuz-11/"
+          },
+          {
+            "titulo": "Orrery: Soyuz 11, Mission Catalog",
+            "url": "https://www.orrerylearn.com/missions/soyuz-11"
+          },
+          {
+            "titulo": "AeroVia: Soyuz 11",
+            "url": "https://www.aerovia.org/missions/soyuz-11"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Um deles tentou fechar a válvula à mão, sem sucesso.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HISTORY: Soviet cosmonauts perish in reentry disaster",
+            "url": "https://www.history.com/this-day-in-history/June-30/soviet-cosmonauts-perish-in-reentry-disaster"
+          },
+          {
+            "titulo": "Space Group: No Astronaut Has Returned to Earth Without a Spacesuit Since 1971",
+            "url": "https://www.spacegroup.no/no-astronaut-has-returned-to-earth-without-a-spacesuit-since-1971-it-all-started-with-three-men-found-dead-in-an-intact-capsule/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A cápsula pousou sozinha, direito no alvo, e a equipe de resgate achou os três mortos, ainda presos aos assentos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Orbit Codex: Soyuz 11 Disaster",
+            "url": "https://orbitcodex.com/knowledge-base/soyuz-11"
+          },
+          {
+            "titulo": "Orrery: Soyuz 11, Mission Catalog",
+            "url": "https://www.orrerylearn.com/missions/soyuz-11"
+          },
+          {
+            "titulo": "AeroVia: Soyuz 11",
+            "url": "https://www.aerovia.org/missions/soyuz-11"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Foram as únicas pessoas a morrer acima da linha de Kármán, a 100 km de altitude.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Orbit Codex: Soyuz 11 Disaster",
+            "url": "https://orbitcodex.com/knowledge-base/soyuz-11"
+          },
+          {
+            "titulo": "Orrery: Soyuz 11, Mission Catalog",
+            "url": "https://www.orrerylearn.com/missions/soyuz-11"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Com três assentos não havia espaço para os trajes, e depois a Soyuz passou a ter dois assentos e os cosmonautas a usar trajes na decolagem e no pouso.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Orrery: Soyuz 11, Mission Catalog",
+            "url": "https://www.orrerylearn.com/missions/soyuz-11"
+          },
+          {
+            "titulo": "Space Group: No Astronaut Has Returned to Earth Without a Spacesuit Since 1971",
+            "url": "https://www.spacegroup.no/no-astronaut-has-returned-to-earth-without-a-spacesuit-since-1971-it-all-started-with-three-men-found-dead-in-an-intact-capsule/"
+          },
+          {
+            "titulo": "Orbit Codex: Soyuz 11 Disaster",
+            "url": "https://orbitcodex.com/knowledge-base/soyuz-11"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

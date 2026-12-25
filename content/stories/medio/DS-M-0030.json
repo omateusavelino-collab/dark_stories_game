@@ -1,0 +1,245 @@
+{
+  "id": "DS-M-0030",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "A represa que ficou de pé",
+  "enigma": "Numa noite de outubro de 1963, uma das barragens mais altas do mundo, de concreto, ficou de pé sem uma rachadura. Mesmo assim, em poucos minutos, quase duas mil pessoas morreram afogadas em vilas do vale, abaixo dela, e muitos corpos nunca foram encontrados. Não houve rompimento da barragem. Já havia sinais de que algo estava errado, e a encosta da montanha, ao lado, era conhecida por ser instável.",
+  "solucao": "A barragem era sólida, mas foi construída numa encosta instável, a do Monte Toc, ao lado do reservatório. Geólogos tinham alertado sobre o risco de encher o lago depressa demais, e houve deslizamentos pequenos em 1960. Na noite de 9 de outubro de 1963, de 260 a 270 milhões de metros cúbicos de rocha se soltaram da montanha e caíram no lago. O impacto gerou uma onda de pelo menos 50 milhões de metros cúbicos que passou por cima da barragem e destruiu Longarone e outras vilas. Morreram quase 2.000 pessoas. A barragem ficou praticamente intacta.",
+  "solucao_resumo": "Um deslizamento de rocha numa encosta instável caiu no reservatório, e a onda passou por cima da barragem intacta e matou quase 2.000 pessoas.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A barragem era uma das mais altas do mundo e ficou praticamente intacta."
+    },
+    {
+      "id": "f2",
+      "texto": "Uma enorme massa de rocha se soltou da montanha ao lado e caiu no reservatório."
+    },
+    {
+      "id": "f3",
+      "texto": "A queda gerou uma onda que passou por cima da barragem."
+    },
+    {
+      "id": "f4",
+      "texto": "A onda destruiu vilas do vale abaixo, e quase 2.000 pessoas morreram."
+    },
+    {
+      "id": "f5",
+      "texto": "A encosta era conhecida por ser instável, e houve avisos."
+    }
+  ],
+  "dicas": [
+    "A estrutura que todos temiam romper resistiu, e o perigo veio do lado.",
+    "O que caiu na água fez a água se mover como nunca.",
+    "O aviso existia: a montanha já tinha dado sinais."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A barragem se rompeu?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A barragem era uma das mais altas do mundo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma montanha ao lado do reservatório teve papel?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Uma enorme massa de rocha caiu no reservatório?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Isso gerou uma onda?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A onda passou por cima da barragem?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O vale abaixo foi atingido?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Morreram quase 2.000 pessoas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A encosta era conhecida por ser instável?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Houve avisos de especialistas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um terremoto causou o deslizamento?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A barragem sofreu grandes danos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Centenas de corpos nunca foram achados?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A chuva teve alguma relação com o deslizamento?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do rio é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A barragem ficava na Itália?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Muitos mortos por uma represa sugerem que a represa se rompeu.",
+    "Uma barragem intacta sugere que ela não teve papel."
+  ],
+  "tags": [
+    "agua",
+    "cidade",
+    "historia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no desastre real de Vajont (Itália, 9 de outubro de 1963), descrito pela Proteção Civil italiana, pela Britannica, pelo portal Arcadia, pela ASDSO e pela HISTORY."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A barragem de Vajont, em arco de concreto, tem cerca de 262 metros de altura, uma das mais altas do mundo, e foi concluída por volta de 1959 e 1960.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Dipartimento della Protezione Civile: The Vajont landslide",
+            "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/vajont-landslide/"
+          },
+          {
+            "titulo": "Britannica: Vaiont Dam",
+            "url": "https://www.britannica.com/topic/Vaiont-Dam"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 9 de outubro de 1963, cerca de 260 a 270 milhões de metros cúbicos de rocha se soltaram do Monte Toc e caíram no reservatório.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Vaiont Dam",
+            "url": "https://www.britannica.com/topic/Vaiont-Dam"
+          },
+          {
+            "titulo": "Arcadia (Environment & Society Portal): Expecting Disaster, The 1963 Landslide of the Vajont Dam",
+            "url": "https://www.environmentandsociety.org/arcadia/expecting-disaster-1963-landslide-vajont-dam"
+          },
+          {
+            "titulo": "Association of State Dam Safety: The 1963 Vaiont Landslide (Genevois e Ghirotti, 2005)",
+            "url": "https://damsafety.org/reference/1963-vaiont-landslide"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A queda produziu uma onda de pelo menos 50 milhões de metros cúbicos de água, que passou por cima da barragem e destruiu povoados do vale abaixo, como Longarone.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Dipartimento della Protezione Civile: The Vajont landslide",
+            "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/vajont-landslide/"
+          },
+          {
+            "titulo": "Arcadia (Environment & Society Portal): Expecting Disaster, The 1963 Landslide of the Vajont Dam",
+            "url": "https://www.environmentandsociety.org/arcadia/expecting-disaster-1963-landslide-vajont-dam"
+          },
+          {
+            "titulo": "Association of State Dam Safety: The 1963 Vaiont Landslide (Genevois e Ghirotti, 2005)",
+            "url": "https://damsafety.org/reference/1963-vaiont-landslide"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A barragem em si ficou praticamente intacta.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Vaiont Dam",
+            "url": "https://www.britannica.com/topic/Vaiont-Dam"
+          },
+          {
+            "titulo": "Arcadia (Environment & Society Portal): Expecting Disaster, The 1963 Landslide of the Vajont Dam",
+            "url": "https://www.environmentandsociety.org/arcadia/expecting-disaster-1963-landslide-vajont-dam"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Morreram quase 2.000 pessoas, e centenas de corpos nunca foram achados.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Dipartimento della Protezione Civile: The Vajont landslide",
+            "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/vajont-landslide/"
+          },
+          {
+            "titulo": "Arcadia (Environment & Society Portal): Expecting Disaster, The 1963 Landslide of the Vajont Dam",
+            "url": "https://www.environmentandsociety.org/arcadia/expecting-disaster-1963-landslide-vajont-dam"
+          },
+          {
+            "titulo": "Britannica: Vaiont Dam",
+            "url": "https://www.britannica.com/topic/Vaiont-Dam"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A encosta do Monte Toc era conhecida por ser instável, e houve deslizamentos pequenos em 1960 e avisos de geólogos sobre o risco de encher o reservatório depressa demais.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Vaiont Dam",
+            "url": "https://www.britannica.com/topic/Vaiont-Dam"
+          },
+          {
+            "titulo": "Arcadia (Environment & Society Portal): Expecting Disaster, The 1963 Landslide of the Vajont Dam",
+            "url": "https://www.environmentandsociety.org/arcadia/expecting-disaster-1963-landslide-vajont-dam"
+          },
+          {
+            "titulo": "Dipartimento della Protezione Civile: The Vajont landslide",
+            "url": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/vajont-landslide/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

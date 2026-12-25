@@ -1,0 +1,257 @@
+{
+  "id": "DS-M-0019",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Os gatos que dançavam",
+  "enigma": "Numa vila de pescadores no Japão, nos anos 1950, os gatos começaram a se contorcer, a girar e a se jogar no mar. Os moradores diziam que eles dançavam. Depois, pessoas passaram a ter tremores, perder a visão e a coordenação, e crianças nasceram com malformações. Os médicos temeram uma doença contagiosa, e os moradores, antes, acreditavam em maldição. A causa estava num dos pratos mais comuns da vila.",
+  "solucao": "A fábrica de uma empresa química da cidade despejava resíduos com mercúrio na baía. Microrganismos transformam o mercúrio em metilmercúrio, que se acumula em peixes e frutos do mar, a base da dieta dos moradores. Os gatos que comiam o peixe foram os primeiros a adoecer, com convulsões, e depois as pessoas tiveram problemas neurológicos, e filhos de mães expostas nasceram com malformações. Em 1956, um médico relatou a epidemia, e um grupo de pesquisadores concluiu que a causa era o peixe contaminado, e em 1959 indicou o mercúrio orgânico. A empresa e o governo demoraram a agir. Foi a primeira doença reconhecida como causada por poluição industrial da água do mar.",
+  "solucao_resumo": "A fábrica jogou mercúrio na baía, que virou metilmercúrio nos peixes, e os gatos e depois as pessoas adoeceram.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Uma fábrica jogava resíduos com mercúrio na baía."
+    },
+    {
+      "id": "f2",
+      "texto": "Os microrganismos transformam o mercúrio em metilmercúrio, que se acumula nos peixes."
+    },
+    {
+      "id": "f3",
+      "texto": "Os gatos que comiam o peixe foram os primeiros a adoecer."
+    },
+    {
+      "id": "f4",
+      "texto": "A doença atingiu pessoas e os filhos de mães expostas."
+    },
+    {
+      "id": "f5",
+      "texto": "A empresa e o governo demoraram a agir, e foi a primeira doença reconhecida como poluição industrial."
+    }
+  ],
+  "dicas": [
+    "A vila vivia do mar, e o mar tinha algo a mais.",
+    "Os gatos foram o primeiro aviso, e ninguém o entendeu.",
+    "Os médicos temeram contágio, mas a doença vinha do prato."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A doença era contagiosa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Havia uma fábrica perto da baía?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A fábrica jogava resíduos na baía?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O resíduo continha um metal pesado?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Esse metal se transforma em outra forma tóxica pela ação de microrganismos?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A substância se acumula nos peixes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os gatos que comiam peixe adoeceram primeiro?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os gatos tiveram convulsões?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Filhos de mães expostas também foram atingidos?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "As autoridades agiram imediatamente?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A empresa e o governo demoraram a agir?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O problema estava na água potável da vila?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Foi a primeira doença reconhecida como causada por poluição industrial da água do mar?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Cozinhar o peixe resolvia o problema?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do bairro mais afetado é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Uma maldição ou feitiço causou a doença?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Gatos e pessoas doentes juntos sugerem uma doença contagiosa.",
+    "Uma vila de pescadores sugere que o peixe é sempre saudável."
+  ],
+  "tags": [
+    "mar",
+    "cidade",
+    "comida"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "doenca",
+    "crianca_em_risco"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada na doença de Minamata (Japão, décadas de 1950 e 1960), descrita por Britannica, NOAA, Collaborative for Health & Environment, WNYC, EBSCO e pelo instituto japonês NIMD. Sem nomes de vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A empresa Chisso mantinha uma fábrica em Minamata que fazia fertilizante e produtos como acetaldeído e cloreto de vinila, e jogava os resíduos com mercúrio na baía.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Minamata disease",
+            "url": "https://www.britannica.com/science/Minamata-disease"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Minamata Bay mercury poisoning",
+            "url": "https://www.ebsco.com/research-starters/pharmacy-and-pharmacology/minamata-bay-mercury-poisoning/"
+          },
+          {
+            "titulo": "NOAA (lição de ciências): The Dancing Cats of Minamata",
+            "url": "https://gml.noaa.gov/outreach/lesson_plans/Science%20Reading%20Selection-%20The%20Dancing%20Cats%20of%20Minamata.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Microrganismos transformam o mercúrio em metilmercúrio, que se acumula e se concentra em peixes e frutos do mar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Collaborative for Health & Environment: Mercury, The Tragedy of Minamata Disease",
+            "url": "https://www.healthandenvironment.org/resources/resource-library/eh-history/mercury-the-tragedy-of-minamata-disease"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Minamata Bay mercury poisoning",
+            "url": "https://www.ebsco.com/research-starters/pharmacy-and-pharmacology/minamata-bay-mercury-poisoning/"
+          },
+          {
+            "titulo": "NOAA (lição de ciências): The Dancing Cats of Minamata",
+            "url": "https://gml.noaa.gov/outreach/lesson_plans/Science%20Reading%20Selection-%20The%20Dancing%20Cats%20of%20Minamata.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Primeiro os gatos que comiam o peixe passaram a ter convulsões e a se jogar no mar, o que os moradores chamavam de gatos que dançavam.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NOAA (lição de ciências): The Dancing Cats of Minamata",
+            "url": "https://gml.noaa.gov/outreach/lesson_plans/Science%20Reading%20Selection-%20The%20Dancing%20Cats%20of%20Minamata.pdf"
+          },
+          {
+            "titulo": "WNYC Studios, Science Diction: Mercury, How It Made Cats Dance",
+            "url": "https://www.wnycstudios.org/podcasts/science-diction/articles/mercury-how-it-made-cats-dance"
+          },
+          {
+            "titulo": "Collaborative for Health & Environment: Mercury, The Tragedy of Minamata Disease",
+            "url": "https://www.healthandenvironment.org/resources/resource-library/eh-history/mercury-the-tragedy-of-minamata-disease"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 1º de maio de 1956, um médico relatou uma epidemia de uma doença desconhecida do sistema nervoso central.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Collaborative for Health & Environment: Mercury, The Tragedy of Minamata Disease",
+            "url": "https://www.healthandenvironment.org/resources/resource-library/eh-history/mercury-the-tragedy-of-minamata-disease"
+          },
+          {
+            "titulo": "NIMD (Japão): Determination of the cause of Minamata disease",
+            "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A doença causou problemas neurológicos e malformações nos filhos de mães expostas, e a placenta não é uma barreira.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Minamata disease",
+            "url": "https://www.britannica.com/science/Minamata-disease"
+          },
+          {
+            "titulo": "Collaborative for Health & Environment: Mercury, The Tragedy of Minamata Disease",
+            "url": "https://www.healthandenvironment.org/resources/resource-library/eh-history/mercury-the-tragedy-of-minamata-disease"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Um grupo da Universidade de Kumamoto concluiu em 1956 que a causa era comer peixes e frutos do mar contaminados, e em 1959 indicou o mercúrio orgânico, mas a empresa e o governo demoraram a agir.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIMD (Japão): Determination of the cause of Minamata disease",
+            "url": "https://nimd.env.go.jp/archives/english/minamata_disease_in_depth/cause_investigation/"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Minamata Bay mercury poisoning",
+            "url": "https://www.ebsco.com/research-starters/pharmacy-and-pharmacology/minamata-bay-mercury-poisoning/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Foi a primeira doença cuja causa foi reconhecida como poluição industrial da água do mar, e estimulou o movimento ambiental.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Minamata disease",
+            "url": "https://www.britannica.com/science/Minamata-disease"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Minamata Bay mercury poisoning",
+            "url": "https://www.ebsco.com/research-starters/pharmacy-and-pharmacology/minamata-bay-mercury-poisoning/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

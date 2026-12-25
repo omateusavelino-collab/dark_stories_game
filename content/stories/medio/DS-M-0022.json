@@ -1,0 +1,242 @@
+{
+  "id": "DS-M-0022",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "O remédio sem efeitos",
+  "enigma": "Num ano de 1960, um sedativo vendido sem receita em dezenas de países, com fama de não ter efeitos colaterais, era dado a grávidas contra enjoo. Um país, porém, se recusou a aprová-lo por falta de provas, mesmo sob pressão da empresa. Cerca de um ano depois, em outros países, milhares de bebês nasceram com os membros malformados. A recusa veio de uma funcionária recém-contratada.",
+  "solucao": "O remédio era a talidomida, vendido como sedativo sem efeitos colaterais e dado a grávidas contra enjoo matinal. Nos EUA, a empresa pediu aprovação em 1960, e uma revisora recém-contratada do FDA, com experiência em farmacologia e em casos de remédios perigosos, recusou, mesmo sob pressão, por falta de evidências de segurança. Cerca de um ano depois, pesquisadores na Alemanha e na Austrália ligaram a talidomida a defeitos de nascimento graves. Milhares de bebês foram afetados em outros países, e os EUA, onde a droga nunca foi vendida, não tiveram uma crise dessa dimensão. O quase desastre ajudou a aprovar as emendas de 1962, que mudaram a regulação de remédios.",
+  "solucao_resumo": "Uma revisora do FDA recusou a talidomida por falta de provas de segurança, e outros países tiveram milhares de bebês com malformações.",
+  "dificuldade": {
+    "nota": 7,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 20
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O remédio era um sedativo dado a grávidas contra enjoo, vendido em dezenas de países."
+    },
+    {
+      "id": "f2",
+      "texto": "Uma revisora recém-contratada recusou a aprovação por falta de evidências, apesar da pressão."
+    },
+    {
+      "id": "f3",
+      "texto": "Cerca de um ano depois, defeitos de nascimento graves foram ligados à droga."
+    },
+    {
+      "id": "f4",
+      "texto": "Milhares de bebês foram atingidos em outros países, e os EUA não tiveram uma crise dessa dimensão."
+    },
+    {
+      "id": "f5",
+      "texto": "A droga nunca foi vendida nos EUA, e a regulação mudou em 1962."
+    }
+  ],
+  "dicas": [
+    "A salvação veio de uma pessoa que pediu provas.",
+    "O remédio parecia seguro porque ninguém tinha olhado para os bebês.",
+    "Um país evitou quase tudo, e a lei mudou por causa disso."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O remédio era um antibiótico?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O remédio era um sedativo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ele era dado a grávidas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma revisora recusou aprovar o remédio?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A recusa foi por falta de evidências de segurança?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A empresa pressionou para obter a aprovação?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Pesquisadores ligaram o remédio a defeitos de nascimento?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Isso foi descoberto cerca de um ano depois?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Milhares de bebês foram afetados em outros países?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Muitos bebês foram afetados nos EUA?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O remédio chegou a ser vendido nos EUA?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Uma lei federal mudou depois do caso?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A revisora tinha experiência com casos anteriores de remédios perigosos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A revisora trabalhava no FDA há muitos anos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os bebês nasceram com problemas nos membros?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O nome da empresa alemã é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A empresa teve apoio científico forte?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Um remédio sem efeitos colaterais sugere que todos os países o aprovaram.",
+    "Um país que recusa sugere que sabia o que viria."
+  ],
+  "tags": [
+    "familia",
+    "cidade",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "doenca",
+    "crianca_em_risco"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada na história real da talidomida e da revisora do FDA (1960 a 1962), descrita pelo FDA, pelo National Women's History Museum, pela Smithsonian Magazine, pela UChicago Medicine, pela Boundary Stones e pela Oxford University Press. O nome da revisora não aparece no enigma."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A talidomida, patenteada em 1954 pela Grünenthal, era um sedativo de venda livre, tido como sem efeitos colaterais, e usado por grávidas contra enjoo matinal em mais de 20 países.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Boundary Stones (WETA): Frances Oldham Kelsey and thalidomide",
+            "url": "https://boundarystones.weta.org/2026/04/24/frances-oldham-kelsey-how-fda-pharmacologist-prevented-thalidomide-becoming-national"
+          },
+          {
+            "titulo": "UChicago Medicine: How a courageous physician-scientist saved the U.S. from a birth-defects catastrophe",
+            "url": "https://www.uchicagomedicine.org/forefront/biological-sciences-articles/courageous-physician-scientist-saved-the-us-from-a-birth-defects-catastrophe"
+          },
+          {
+            "titulo": "FDA: Frances Oldham Kelsey, medical reviewer famous for averting a public health tragedy",
+            "url": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em setembro de 1960, a Richardson-Merrell pediu aprovação nos EUA, e a revisora Frances Kelsey, recém-contratada, recusou a aprovação por falta de evidências sólidas de segurança, apesar da pressão da empresa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FDA: Frances Oldham Kelsey, medical reviewer famous for averting a public health tragedy",
+            "url": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy"
+          },
+          {
+            "titulo": "Smithsonian Magazine: The Woman Who Stood Between America and a Generation of 'Thalidomide Babies'",
+            "url": "https://www.smithsonianmag.com/science-nature/woman-who-stood-between-america-and-epidemic-birth-defects-180963165/"
+          },
+          {
+            "titulo": "Boundary Stones (WETA): Frances Oldham Kelsey and thalidomide",
+            "url": "https://boundarystones.weta.org/2026/04/24/frances-oldham-kelsey-how-fda-pharmacologist-prevented-thalidomide-becoming-national"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Cerca de um ano depois, pesquisadores na Alemanha e na Austrália ligaram o remédio a defeitos de nascimento graves, com mãos e pés saindo direto de ombros e quadris.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FDA: Frances Oldham Kelsey, medical reviewer famous for averting a public health tragedy",
+            "url": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy"
+          },
+          {
+            "titulo": "Smithsonian Magazine: The Woman Who Stood Between America and a Generation of 'Thalidomide Babies'",
+            "url": "https://www.smithsonianmag.com/science-nature/woman-who-stood-between-america-and-epidemic-birth-defects-180963165/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Milhares de bebês foram afetados em outros países, como Canadá, Reino Unido e Alemanha Ocidental, e os EUA não tiveram uma crise dessa dimensão.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Smithsonian Magazine: The Woman Who Stood Between America and a Generation of 'Thalidomide Babies'",
+            "url": "https://www.smithsonianmag.com/science-nature/woman-who-stood-between-america-and-epidemic-birth-defects-180963165/"
+          },
+          {
+            "titulo": "FDA: Frances Oldham Kelsey, medical reviewer famous for averting a public health tragedy",
+            "url": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A droga nunca foi vendida nos EUA, e o quase desastre ajudou a aprovar as emendas de 1962 (Kefauver-Harris) que mudaram a regulação de remédios.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FDA: Frances Oldham Kelsey, medical reviewer famous for averting a public health tragedy",
+            "url": "https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy"
+          },
+          {
+            "titulo": "Oxford University Press: Frances Oldham Kelsey, the FDA, and the Battle against Thalidomide",
+            "url": "https://academic.oup.com/book/56296"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ela já tinha participado, em 1937, da investigação do Elixir Sulfanilamide, e sabia pelos estudos com animais que muitas drogas afetam os fetos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "National Women's History Museum: Frances Kathleen Oldham Kelsey",
+            "url": "https://www.womenshistory.org/education-resources/biographies/frances-kathleen-oldham-kelsey"
+          },
+          {
+            "titulo": "UChicago Medicine: How a courageous physician-scientist saved the U.S. from a birth-defects catastrophe",
+            "url": "https://www.uchicagomedicine.org/forefront/biological-sciences-articles/courageous-physician-scientist-saved-the-us-from-a-birth-defects-catastrophe"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

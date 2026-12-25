@@ -1,0 +1,244 @@
+{
+  "id": "DS-M-0028",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Louco como um chapeleiro",
+  "enigma": "No século XIX, a expressão 'louco como um chapeleiro' era usada nas ruas para quem tinha tremores, timidez e um humor instável. Muitos que fabricavam chapéus de feltro tinham esses sinais, trabalhando em salas pequenas e quentes. Depois, um livro famoso criou um personagem com esse nome, mas ele não tinha os sintomas dos trabalhadores. A frase tinha uma origem química, e quase ninguém a conhecia.",
+  "solucao": "Para fazer feltro com peles de animais, os chapeleiros usavam mercúrio, mais tarde na forma de nitrato mercúrico, num processo chamado carroting, que deixava os pelos alaranjados. O costume nasceu na França, no século XVII, quando se notou que a urina de um trabalhador que tomava mercúrio contra a sífilis dava um feltro melhor. O calor liberava vapor de mercúrio, que era inalado em oficinas mal ventiladas. O mercúrio ataca o sistema nervoso, com tremores, irritabilidade e timidez, e daí veio a expressão. O Chapeleiro Maluco de Alice, de 1865, não tem esses sintomas e provavelmente se inspirou em um comerciante excêntrico de Oxford.",
+  "solucao_resumo": "Os chapeleiros inalavam vapor de mercúrio usado para fazer feltro, e a doença deu origem à expressão, mas o personagem de Alice não tinha os sintomas.",
+  "dificuldade": {
+    "nota": 5,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 16
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Os chapeleiros usavam mercúrio para transformar pelos em feltro."
+    },
+    {
+      "id": "f2",
+      "texto": "O uso do mercúrio nasceu na França, a partir da urina de um trabalhador tratado com mercúrio."
+    },
+    {
+      "id": "f3",
+      "texto": "O calor liberava vapor de mercúrio, inalado em oficinas mal ventiladas."
+    },
+    {
+      "id": "f4",
+      "texto": "A doença causava tremores, irritabilidade, timidez e instabilidade mental."
+    },
+    {
+      "id": "f5",
+      "texto": "O personagem do livro de 1865 não tinha os sintomas típicos da doença."
+    }
+  ],
+  "dicas": [
+    "A causa estava no ofício, e não nos trabalhadores.",
+    "Algo usado para melhorar o material subia como vapor no ar da oficina.",
+    "O personagem famoso não é um bom retrato da doença real."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A doença era contagiosa entre os chapeleiros?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os chapeleiros usavam um metal no preparo do feltro?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O metal era o mercúrio?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O uso do mercúrio nasceu na França?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Um trabalhador tratado contra a sífilis ajudou a descobrir o efeito?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os trabalhadores inalavam vapores?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "As oficinas eram bem ventiladas?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A doença causava tremores?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A doença afetava o sistema nervoso?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O personagem do livro de 1865 tem os sintomas típicos?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O personagem do livro foi talvez inspirado em um comerciante excêntrico?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A expressão já existia antes do livro?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O processo deixava os pelos alaranjados?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A causa era uma maldição?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Só os chapeleiros ingleses sofreram?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do autor do livro é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Os chapéus acabados envenenavam quem os usava na rua?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Pessoas com tremores e timidez sugerem uma doença hereditária.",
+    "Uma expressão popular sugere que o personagem do livro nasceu dela."
+  ],
+  "tags": [
+    "trabalho",
+    "historia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada na intoxicação real dos chapeleiros por mercúrio (séculos XVII a XIX), descrita pelo Fine Arts Museums of San Francisco, pelo Hat Realm, pela NewsBreak e pela Discover Magazine."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A partir do século XVII, chapeleiros franceses passaram a usar mercúrio, depois sais como o nitrato mercúrico, para preparar os pelos de peles de animais e transformá-los em feltro, num processo chamado carroting.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Fine Arts Museums of San Francisco: Poisons Part I, The Mercurial World of Felt",
+            "url": "https://www.famsf.org/learn-engage/read-watch-listen/poisons-part-i-the-mercurial-world-of-felt"
+          },
+          {
+            "titulo": "Hat Realm: Why Mercury was Used In Hat Production",
+            "url": "https://www.hatrealm.com/why-was-mercury-used-in-hat-production/"
+          },
+          {
+            "titulo": "NewsBreak Health: Why We Say Mad as a Hatter, and the Real Danger Hat Makers Faced",
+            "url": "https://www.newsbreak.com/nerdy-digest-325136183/4992066628486-why-we-say-mad-as-a-hatter-and-the-real-danger-hat-makers-faced"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os chapeleiros descobriram o efeito do mercúrio quando um trabalhador, que tomava um composto de mercúrio contra a sífilis, passou a produzir feltro melhor com a própria urina.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Fine Arts Museums of San Francisco: Poisons Part I, The Mercurial World of Felt",
+            "url": "https://www.famsf.org/learn-engage/read-watch-listen/poisons-part-i-the-mercurial-world-of-felt"
+          },
+          {
+            "titulo": "Hat Realm: Why Mercury was Used In Hat Production",
+            "url": "https://www.hatrealm.com/why-was-mercury-used-in-hat-production/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O vapor de mercúrio liberado pelo calor era inalado em oficinas mal ventiladas, e alguns trabalhadores ainda punham o material na boca.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Fine Arts Museums of San Francisco: Poisons Part I, The Mercurial World of Felt",
+            "url": "https://www.famsf.org/learn-engage/read-watch-listen/poisons-part-i-the-mercurial-world-of-felt"
+          },
+          {
+            "titulo": "Hat Realm: Why Mercury was Used In Hat Production",
+            "url": "https://www.hatrealm.com/why-was-mercury-used-in-hat-production/"
+          },
+          {
+            "titulo": "NewsBreak Health: Why We Say Mad as a Hatter, and the Real Danger Hat Makers Faced",
+            "url": "https://www.newsbreak.com/nerdy-digest-325136183/4992066628486-why-we-say-mad-as-a-hatter-and-the-real-danger-hat-makers-faced"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A doença, chamada de doença do chapeleiro louco ou erethismo, afetava o sistema digestivo e o sistema nervoso, com tremores, irritabilidade, timidez e instabilidade mental.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Fine Arts Museums of San Francisco: Poisons Part I, The Mercurial World of Felt",
+            "url": "https://www.famsf.org/learn-engage/read-watch-listen/poisons-part-i-the-mercurial-world-of-felt"
+          },
+          {
+            "titulo": "Discover Magazine: How Poisonous Chemicals Created The Phrase Mad Hatter",
+            "url": "https://www.discovermagazine.com/how-poisonous-chemicals-created-the-phrase-mad-hatter-44205"
+          },
+          {
+            "titulo": "NewsBreak Health: Why We Say Mad as a Hatter, and the Real Danger Hat Makers Faced",
+            "url": "https://www.newsbreak.com/nerdy-digest-325136183/4992066628486-why-we-say-mad-as-a-hatter-and-the-real-danger-hat-makers-faced"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A expressão louco como um chapeleiro já era comum por volta do segundo quarto do século XIX, antes do livro de Lewis Carroll.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Fine Arts Museums of San Francisco: Poisons Part I, The Mercurial World of Felt",
+            "url": "https://www.famsf.org/learn-engage/read-watch-listen/poisons-part-i-the-mercurial-world-of-felt"
+          },
+          {
+            "titulo": "NewsBreak Health: Why We Say Mad as a Hatter, and the Real Danger Hat Makers Faced",
+            "url": "https://www.newsbreak.com/nerdy-digest-325136183/4992066628486-why-we-say-mad-as-a-hatter-and-the-real-danger-hat-makers-faced"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O Chapeleiro Maluco de Alice no País das Maravilhas, de 1865, não tem o comportamento típico da intoxicação, que é a timidez e o desejo de passar despercebido, e provavelmente se inspirou num comerciante excêntrico de Oxford.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Fine Arts Museums of San Francisco: Poisons Part I, The Mercurial World of Felt",
+            "url": "https://www.famsf.org/learn-engage/read-watch-listen/poisons-part-i-the-mercurial-world-of-felt"
+          },
+          {
+            "titulo": "Discover Magazine: How Poisonous Chemicals Created The Phrase Mad Hatter",
+            "url": "https://www.discovermagazine.com/how-poisonous-chemicals-created-the-phrase-mad-hatter-44205"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "DS-M-0020",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "A festa da sujeira",
+  "enigma": "Entre 1900 e 1940, milhões de pessoas num país tiveram diarreia, manchas na pele e demência, e cem mil morreram. Quase todos os cientistas procuravam um micróbio. Um médico notou que os casos se concentravam em orfanatos e prisões, e que os guardas nunca adoeciam. Para provar que a doença não passava de uma pessoa a outra, ele e colegas engoliram bolinhas feitas com crostas, fezes e urina de doentes. Ninguém adoeceu, mas muitos políticos ficaram furiosos.",
+  "solucao": "A doença era a pelagra, causada pela falta de niacina, uma vitamina do complexo B, numa dieta pobre, baseada em milho. Goldberger notou que ela se concentrava em orfanatos e prisões de dieta pobre, e que os cuidadores nunca adoeciam. Em 1915, presos voluntários com a dieta pobre do Sul desenvolveram pelagra em meses, e os sintomas sumiram com carne, legumes e leite. Para mostrar que não era contagiosa, ele e colegas engoliram pílulas de secreções de doentes, nas chamadas festas da sujeira. Só em 1937 se provou que era a niacina. A rejeição de médicos e políticos do Sul, por razões culturais e políticas, atrasou em quase 20 anos a aceitação.",
+  "solucao_resumo": "A pelagra era falta de niacina na dieta, e não um micróbio, e o médico provou isso até engolindo secreções de doentes.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 19
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A doença causava diarreia, manchas na pele, demência e morte."
+    },
+    {
+      "id": "f2",
+      "texto": "A maioria achava que era uma infecção, mas guardas e cuidadores nunca adoeciam."
+    },
+    {
+      "id": "f3",
+      "texto": "Os casos se concentravam em lugares de dieta pobre, rica em milho."
+    },
+    {
+      "id": "f4",
+      "texto": "Presos voluntários, com essa dieta, desenvolveram a doença, e carne e leite curaram."
+    },
+    {
+      "id": "f5",
+      "texto": "Em 1937 a causa foi provada, a falta de niacina, e a rejeição política atrasou a aceitação."
+    }
+  ],
+  "dicas": [
+    "Quem cuidava dos doentes não adoecia.",
+    "O prato dos doentes era sempre o mesmo.",
+    "O que faltava era uma vitamina, e não uma bactéria."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A doença era causada por uma bactéria?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A doença incluía diarreia e problemas na pele?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A doença podia levar à demência?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Cuidadores e guardas dos doentes adoeciam?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A maioria dos cientistas achava que era infecciosa?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os casos se concentravam em orfanatos e prisões?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A dieta nesses lugares era pobre e dominada por milho?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Presos voluntários desenvolveram a doença com essa dieta?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Carne e leite curaram os doentes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A causa foi provada por completo em 1937?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A doença é causada pela falta de uma vitamina?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O médico engoliu secreções de doentes para provar algo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os políticos do Sul aceitaram os resultados logo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O milho, por si só, é venenoso?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do estado onde ocorreram os experimentos é necessário?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Foi uma epidemia só dos Estados Unidos?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Muitos doentes concentrados num lugar sugerem contágio.",
+    "Um médico que engole secreções sugere que ele estava errado."
+  ],
+  "tags": [
+    "historia",
+    "comida"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada nos estudos reais de Joseph Goldberger sobre a pelagra (EUA, 1914 a 1916), descritos pelo Science History Institute, pelo NIH, pela PBS, pela McGill e por artigo da Anthropologica. Os nomes do médico e do cirurgião-geral não aparecem no enigma."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Entre 1900 e 1940, os EUA registraram 3 milhões de casos de pelagra e 100 mil mortes, e a doença foi reconhecida pelos quatro D: diarreia, dermatite, demência e morte.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Science History Institute: Joseph Goldberger's Filth Parties",
+            "url": "https://www.sciencehistory.org/stories/magazine/joseph-goldbergers-filth-parties/"
+          },
+          {
+            "titulo": "NIH Catalyst: Dr. Joseph Goldberger and Pellagra, A Fearsome Disease Tamed",
+            "url": "https://irp.nih.gov/catalyst/27/6/from-the-annals-of-nih-history"
+          },
+          {
+            "titulo": "McGill Office for Science and Society: What if you got an invitation to a filth party?",
+            "url": "https://www.mcgill.ca/oss/article/medical-health-and-nutrition-history/what-if-you-got-invitation-filth-party"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A maioria dos cientistas achava que a pelagra era infecciosa e transmitida por micróbios.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Science History Institute: Joseph Goldberger's Filth Parties",
+            "url": "https://www.sciencehistory.org/stories/magazine/joseph-goldbergers-filth-parties/"
+          },
+          {
+            "titulo": "NIH Catalyst: Dr. Joseph Goldberger and Pellagra, A Fearsome Disease Tamed",
+            "url": "https://irp.nih.gov/catalyst/27/6/from-the-annals-of-nih-history"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Goldberger observou que os casos se concentravam em orfanatos e prisões de dieta pobre, e que cuidadores e guardas nunca adoeciam.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIH Catalyst: Dr. Joseph Goldberger and Pellagra, A Fearsome Disease Tamed",
+            "url": "https://irp.nih.gov/catalyst/27/6/from-the-annals-of-nih-history"
+          },
+          {
+            "titulo": "PBS, A Science Odyssey: Pellagra shown to be dietary disease",
+            "url": "https://www.pbs.org/wgbh/aso/databank/entries/dm15pa.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 1915, presos voluntários, que receberam a dieta pobre do Sul, rica em milho, desenvolveram pelagra em meses, e os sintomas desapareceram com carne, legumes frescos e leite.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PBS, A Science Odyssey: Pellagra shown to be dietary disease",
+            "url": "https://www.pbs.org/wgbh/aso/databank/entries/dm15pa.html"
+          },
+          {
+            "titulo": "McGill Office for Science and Society: What if you got an invitation to a filth party?",
+            "url": "https://www.mcgill.ca/oss/article/medical-health-and-nutrition-history/what-if-you-got-invitation-filth-party"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ele e seus colegas engoliram pílulas feitas com secreções de doentes para mostrar que a doença não era transmissível.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Science History Institute: Joseph Goldberger's Filth Parties",
+            "url": "https://www.sciencehistory.org/stories/magazine/joseph-goldbergers-filth-parties/"
+          },
+          {
+            "titulo": "McGill Office for Science and Society: What if you got an invitation to a filth party?",
+            "url": "https://www.mcgill.ca/oss/article/medical-health-and-nutrition-history/what-if-you-got-invitation-filth-party"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 1937 se provou que a falta de niacina (vitamina B3) era a causa, e ela previne e cura a pelagra.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIH Catalyst: Dr. Joseph Goldberger and Pellagra, A Fearsome Disease Tamed",
+            "url": "https://irp.nih.gov/catalyst/27/6/from-the-annals-of-nih-history"
+          },
+          {
+            "titulo": "PBS, A Science Odyssey: Pellagra shown to be dietary disease",
+            "url": "https://www.pbs.org/wgbh/aso/databank/entries/dm15pa.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Médicos, políticos e o público do Sul rejeitaram os resultados por razões culturais e políticas, e foram necessários quase 20 anos para serem aceitos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Anthropologica (Crabb, 1992): An Epidemic of Pride, Pellagra and the Culture of the American South",
+            "url": "https://www.jstor.org/stable/25605634"
+          },
+          {
+            "titulo": "PBS, A Science Odyssey: Pellagra shown to be dietary disease",
+            "url": "https://www.pbs.org/wgbh/aso/databank/entries/dm15pa.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

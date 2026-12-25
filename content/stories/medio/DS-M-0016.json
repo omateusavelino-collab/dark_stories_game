@@ -1,0 +1,236 @@
+{
+  "id": "DS-M-0016",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "A ilha de papel",
+  "enigma": "Numa noite de sábado de 1942, depois de um jogo de futebol, mais de mil pessoas lotavam uma boate decorada como uma ilha tropical, com palmeiras e panos no teto. Um começo de fogo num porão alcançou as escadas e o salão principal em minutos. Quase quinhentas pessoas morreram, e a investigação concluiu que a causa não foi só o fogo: o prédio, e não o azar, fez a diferença.",
+  "solucao": "A casa estava muito acima da capacidade, com mais de mil pessoas para 460, e decorada com palmeiras artificiais e tecidos nas paredes e no teto, que queimam depressa. O fogo começou no salão do porão e correu pelas decorações até a escada. A entrada principal era uma única porta giratória, onde os corpos se acumularam até bloqueá-la, e outras saídas estavam trancadas, escondidas por cortinas ou abriam para dentro. Também não havia sprinklers. Quase todos morreram por causa das saídas e do material, e não só das chamas. A origem do fogo nunca foi estabelecida, mas as regras mudaram: portas giratórias ganharam portas comuns ao lado e as decorações inflamáveis foram proibidas.",
+  "solucao_resumo": "Lotação excessiva, decoração inflamável e saídas bloqueadas, com uma porta giratória como saída principal, transformaram um fogo num desastre.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 17
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A casa estava com mais do que o dobro da lotação permitida."
+    },
+    {
+      "id": "f2",
+      "texto": "As decorações eram combustíveis e levaram o fogo adiante."
+    },
+    {
+      "id": "f3",
+      "texto": "A saída principal era uma única porta giratória, que se bloqueou."
+    },
+    {
+      "id": "f4",
+      "texto": "Outras saídas estavam trancadas, escondidas ou abriam para dentro."
+    },
+    {
+      "id": "f5",
+      "texto": "As regras mudaram: portas giratórias ganharam portas comuns e as decorações inflamáveis foram proibidas."
+    }
+  ],
+  "dicas": [
+    "O fogo foi rápido, mas a saída foi a questão.",
+    "A decoração parecia um paraíso e queimava como palha.",
+    "Uma porta feita para entrar mal servia para sair."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O fogo começou numa explosão de gás?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O local estava lotado além do permitido?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Havia mais de mil pessoas dentro?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "As decorações queimavam com facilidade?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O fogo correu pelas decorações?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A saída principal era uma porta giratória?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Essa porta ficou bloqueada?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Todas as outras saídas estavam livres?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Alguma saída abria para dentro?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Depois do incêndio, as portas giratórias passaram a exigir portas comuns ao lado?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Havia sprinklers no prédio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A origem exata do fogo foi comprovada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O fogo começou no porão?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A boate tinha uma decoração de tema tropical?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O nome do dono é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A culpa foi apenas das chamas?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Muitos mortos numa boate sugerem um atentado ou uma explosão.",
+    "Um sábado depois de um jogo sugere uma briga de torcidas."
+  ],
+  "tags": [
+    "cidade",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no incêndio real do Cocoanut Grove (Boston, 28 de novembro de 1942), descrito pela Fire Engineering, pela NFPA, pela DGA, pela HGI e pelo FireRescue1. Sem nomes de vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 28 de novembro de 1942, um incêndio na boate Cocoanut Grove, em Boston, matou 492 pessoas, a maior parte numa noite em que o local abrigava mais de mil clientes, muito acima da capacidade de 460.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FireRescue1/Firefighter Nation: Remembering the Fire That Led to an Overhaul of Fire Codes",
+            "url": "https://www.firefighternation.com/fire-leadership/remembering-the-fire-that-led-to-an-overhaul-of-fire-codes-2/"
+          },
+          {
+            "titulo": "DGA Fire Protection Engineering: The Cocoanut Grove fire of 1942, what happened and what changed",
+            "url": "https://dgaconsulting.net/cocoanut-grove-fire/"
+          },
+          {
+            "titulo": "NFPA Journal: Fitting Tribute (Cocoanut Grove)",
+            "url": "https://www.nfpa.org/news-blogs-and-articles/nfpa-journal/2023/11/21/outreach-winter-23"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O fogo começou no salão do porão e se alastrou nas decorações, como palmeiras artificiais e tecidos nas paredes e no teto, que eram combustíveis.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Fire Engineering: Flammable Decorations, Lack of Exits Create Tragedy at Cocoanut Grove",
+            "url": "https://www.fireengineering.com/firefighting/flammable-decorations-lack-of-exits-create-tragedy-at-cocoanut-grove/"
+          },
+          {
+            "titulo": "HGI: Cocoanut Grove Fire, Lessons That Changed Fire Safety Codes",
+            "url": "https://hgi-fire.com/part-4-historic-fires-that-shaped-building-codes-fire-codes-and-standards-cocoanut-grove-nightclub-boston-ma-492-deaths-november-28-1942/"
+          },
+          {
+            "titulo": "FireRescue1/Firefighter Nation: Remembering the Fire That Led to an Overhaul of Fire Codes",
+            "url": "https://www.firefighternation.com/fire-leadership/remembering-the-fire-that-led-to-an-overhaul-of-fire-codes-2/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A entrada principal era uma única porta giratória, e os corpos se acumularam nela até bloqueá-la.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FireRescue1/Firefighter Nation: Remembering the Fire That Led to an Overhaul of Fire Codes",
+            "url": "https://www.firefighternation.com/fire-leadership/remembering-the-fire-that-led-to-an-overhaul-of-fire-codes-2/"
+          },
+          {
+            "titulo": "NFPA Journal: Fitting Tribute (Cocoanut Grove)",
+            "url": "https://www.nfpa.org/news-blogs-and-articles/nfpa-journal/2023/11/21/outreach-winter-23"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Outras saídas estavam trancadas, escondidas por cortinas ou abriam para dentro, e o prédio não tinha sprinklers.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FireRescue1/Firefighter Nation: Remembering the Fire That Led to an Overhaul of Fire Codes",
+            "url": "https://www.firefighternation.com/fire-leadership/remembering-the-fire-that-led-to-an-overhaul-of-fire-codes-2/"
+          },
+          {
+            "titulo": "Fire Engineering: Flammable Decorations, Lack of Exits Create Tragedy at Cocoanut Grove",
+            "url": "https://www.fireengineering.com/firefighting/flammable-decorations-lack-of-exits-create-tragedy-at-cocoanut-grove/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A origem do fogo nunca foi estabelecida com certeza: uma versão fala de um fósforo aceso, outra de uma falha elétrica.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "DGA Fire Protection Engineering: The Cocoanut Grove fire of 1942, what happened and what changed",
+            "url": "https://dgaconsulting.net/cocoanut-grove-fire/"
+          },
+          {
+            "titulo": "HGI: Cocoanut Grove Fire, Lessons That Changed Fire Safety Codes",
+            "url": "https://hgi-fire.com/part-4-historic-fires-that-shaped-building-codes-fire-codes-and-standards-cocoanut-grove-nightclub-boston-ma-492-deaths-november-28-1942/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Depois do incêndio, portas giratórias de saída passaram a exigir portas comuns ao lado, e decorações inflamáveis e portas que abrem para dentro foram proibidas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FireRescue1/Firefighter Nation: Remembering the Fire That Led to an Overhaul of Fire Codes",
+            "url": "https://www.firefighternation.com/fire-leadership/remembering-the-fire-that-led-to-an-overhaul-of-fire-codes-2/"
+          },
+          {
+            "titulo": "NFPA Journal: Fitting Tribute (Cocoanut Grove)",
+            "url": "https://www.nfpa.org/news-blogs-and-articles/nfpa-journal/2023/11/21/outreach-winter-23"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

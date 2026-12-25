@@ -1,0 +1,262 @@
+{
+  "id": "DS-M-0024",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "O vento de quarenta por hora",
+  "enigma": "Quatro meses depois de aberta, uma das pontes suspensas mais longas do mundo caiu com um vento de cerca de quarenta quilômetros por hora, bem abaixo do que a estrutura devia aguentar. A ponte já balançava como uma onda desde a construção, e as pessoas pagavam para atravessá-la só pela sensação. Num dia comum, o balanço virou uma torção, e o tabuleiro se partiu. Quase todo livro de física dá uma explicação para isso. Essa explicação é, no mínimo, incompleta.",
+  "solucao": "A ponte era longa e leve, com um tabuleiro estreito e raso apoiado em vigas de chapa maciça de 8 pés, em vez das treliças mais altas de um projeto anterior. Desde a construção ela oscilava na vertical com o vento, o que lhe deu o apelido de Galloping Gertie. Na manhã do colapso, uma braçadeira de cabo escorregou no meio do vão e o movimento mudou para uma torção, com uma borda subindo enquanto a outra descia. A explicação clássica dos livros é a ressonância, mas a frequência do vento era cerca de cinco vezes maior do que a da torção observada. Foi um flutter aeroelástico, em que o movimento do tabuleiro muda o fluxo do ar, e o ar passa a empurrar a ponte no ritmo certo. O caso levou a túneis de vento e a tabuleiros mais rígidos.",
+  "solucao_resumo": "Um tabuleiro leve e maciço entrou em flutter aeroelástico com vento de 40 mph, e a ressonância dos livros é uma explicação incompleta.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A ponte caiu quatro meses depois de aberta, com vento moderado."
+    },
+    {
+      "id": "f2",
+      "texto": "O tabuleiro era estreito e raso, com vigas maciças, e já oscilava na vertical desde a construção."
+    },
+    {
+      "id": "f3",
+      "texto": "Na manhã do colapso, o movimento mudou de vertical para torção."
+    },
+    {
+      "id": "f4",
+      "texto": "A explicação de ressonância é incompleta, porque as frequências não batem."
+    },
+    {
+      "id": "f5",
+      "texto": "Foi um flutter aeroelástico, uma instabilidade em que o movimento alimenta a força do vento."
+    }
+  ],
+  "dicas": [
+    "A ponte não caiu por falta de resistência ao peso.",
+    "O balanço que todos viam era um aviso, e não um espetáculo.",
+    "O vento não precisava bater no ritmo certo: o próprio movimento da ponte fazia isso."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O vento era uma tempestade excepcional?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A ponte tinha sido aberta havia poucos meses?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O tabuleiro era largo e alto?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A ponte já oscilava na vertical antes do dia do colapso?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um cabo escorregou perto do meio do vão?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O movimento do tabuleiro mudou para uma torção?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O vento tinha o mesmo ritmo da frequência natural da ponte?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A explicação de ressonância dos livros é completa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O movimento da ponte alterou a forma como o vento a empurrava?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Isso se chama flutter aeroelástico?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A ponte tinha o apelido de Galloping Gertie?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O desastre ensinou o uso de túneis de vento em projetos de pontes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um terremoto contribuiu para a queda?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O peso dos carros na ponte foi a causa principal?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A ponte tinha um vão central de mais de 800 metros?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O nome do engenheiro do projeto é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A resistência da estrutura ao peso foi a única questão que importava?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma ponte que cai sugere falta de resistência do material.",
+    "Um vento de 40 mph sugere uma tempestade violenta."
+  ],
+  "tags": [
+    "tecnologia",
+    "cidade",
+    "historia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no colapso real da ponte de Tacoma Narrows (7 de novembro de 1940), descrito pela EngineerHub, pelo Atlas of Engineering, pelo WSDOT, pela DEV Community, pela Factlen e pela ZuffSuite."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A ponte de Tacoma Narrows, com vão central de cerca de 2.800 pés (853 m), foi inaugurada em 1º de julho de 1940 e caiu em 7 de novembro de 1940, com vento de cerca de 40 a 42 mph.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "EngineerHub: Tacoma Narrows Bridge Flutter Case Study",
+            "url": "https://engineerhub.org/tacoma-narrows-bridge-collapse-1940"
+          },
+          {
+            "titulo": "ZuffSuite: Tacoma Narrows Bridge, Not Resonance but Flutter",
+            "url": "https://zuffsuite.com/showcase/tacoma-narrows-bridge-resonance-or-flutter-essay"
+          },
+          {
+            "titulo": "DEV Community: Why Tacoma Narrows Didn't Collapse From Simple Resonance",
+            "url": "https://dev.to/causalscope/why-tacoma-narrows-didnt-collapse-from-simple-resonance-aeroelastic-flutter-explained-3jg2"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O tabuleiro era estreito e raso, com vigas de chapa maciça de 8 pés de altura em vez de treliças de 25 pés previstas em um projeto anterior.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ZuffSuite: Tacoma Narrows Bridge, Not Resonance but Flutter",
+            "url": "https://zuffsuite.com/showcase/tacoma-narrows-bridge-resonance-or-flutter-essay"
+          },
+          {
+            "titulo": "EngineerHub: Tacoma Narrows Bridge Flutter Case Study",
+            "url": "https://engineerhub.org/tacoma-narrows-bridge-collapse-1940"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Desde a construção, a ponte oscilava na vertical com o vento e ganhou o apelido de Galloping Gertie.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "EngineerHub: Tacoma Narrows Bridge Flutter Case Study",
+            "url": "https://engineerhub.org/tacoma-narrows-bridge-collapse-1940"
+          },
+          {
+            "titulo": "Atlas of Engineering: Tacoma Narrows Bridge Case Study",
+            "url": "https://atlasofengineering.com/civil-and-construction-engineering/tacoma-narrows-bridge-case-study/"
+          },
+          {
+            "titulo": "ZuffSuite: Tacoma Narrows Bridge, Not Resonance but Flutter",
+            "url": "https://zuffsuite.com/showcase/tacoma-narrows-bridge-resonance-or-flutter-essay"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Na manhã do colapso, uma braçadeira de cabo escorregou no meio do vão, e o movimento passou de vertical a torção, com uma borda do tabuleiro subindo enquanto a outra descia.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ZuffSuite: Tacoma Narrows Bridge, Not Resonance but Flutter",
+            "url": "https://zuffsuite.com/showcase/tacoma-narrows-bridge-resonance-or-flutter-essay"
+          },
+          {
+            "titulo": "DEV Community: Why Tacoma Narrows Didn't Collapse From Simple Resonance",
+            "url": "https://dev.to/causalscope/why-tacoma-narrows-didnt-collapse-from-simple-resonance-aeroelastic-flutter-explained-3jg2"
+          },
+          {
+            "titulo": "EngineerHub: Tacoma Narrows Bridge Flutter Case Study",
+            "url": "https://engineerhub.org/tacoma-narrows-bridge-collapse-1940"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O vão central caiu por volta das 11 horas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ZuffSuite: Tacoma Narrows Bridge, Not Resonance but Flutter",
+            "url": "https://zuffsuite.com/showcase/tacoma-narrows-bridge-resonance-or-flutter-essay"
+          },
+          {
+            "titulo": "EngineerHub: Tacoma Narrows Bridge Flutter Case Study",
+            "url": "https://engineerhub.org/tacoma-narrows-bridge-collapse-1940"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A explicação comum, de ressonância forçada, é incompleta: a frequência de turbilhões do vento era cerca de cinco vezes maior do que a da torção observada, e a causa foi um flutter aeroelástico, instabilidade em que o próprio movimento alimenta a força do vento.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "DEV Community: Why Tacoma Narrows Didn't Collapse From Simple Resonance",
+            "url": "https://dev.to/causalscope/why-tacoma-narrows-didnt-collapse-from-simple-resonance-aeroelastic-flutter-explained-3jg2"
+          },
+          {
+            "titulo": "Factlen: A Fivefold Frequency Gap Proves Aeroelastic Flutter, Not Resonance",
+            "url": "https://factlen.com/news/a-fivefold-frequency-gap-proves-aeroelastic-flutter-not-resonance-destroyed-the-36461-8e122de8"
+          },
+          {
+            "titulo": "Atlas of Engineering: Tacoma Narrows Bridge Case Study",
+            "url": "https://atlasofengineering.com/civil-and-construction-engineering/tacoma-narrows-bridge-case-study/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O desastre levou ao uso de túneis de vento, de análise aeroelástica e de tabuleiros com treliças abertas e grades que equalizam a pressão, como na ponte que a substituiu.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Atlas of Engineering: Tacoma Narrows Bridge Case Study",
+            "url": "https://atlasofengineering.com/civil-and-construction-engineering/tacoma-narrows-bridge-case-study/"
+          },
+          {
+            "titulo": "DEV Community: Why Tacoma Narrows Didn't Collapse From Simple Resonance",
+            "url": "https://dev.to/causalscope/why-tacoma-narrows-didnt-collapse-from-simple-resonance-aeroelastic-flutter-explained-3jg2"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

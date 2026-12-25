@@ -1,0 +1,252 @@
+{
+  "id": "DS-M-0021",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Dois navios, uma rota",
+  "enigma": "Em 1883, um navio de treinamento da marinha japonesa passou quase um ano viajando, e quase metade da tripulação adoeceu, com pernas e coração fracos, e vinte e cinco morreram. No ano seguinte, outro navio fez exatamente a mesma rota, com uma única mudança, e quase ninguém adoeceu e ninguém morreu. O médico que planejou o teste dava a explicação errada para o sucesso, e mesmo assim a doença acabou.",
+  "solucao": "A doença era o beribéri, e a mudança foi na comida. O Ryujo, em 1882 e 1883, tinha a dieta habitual da marinha e 169 dos 376 homens adoeceram e 25 morreram. O Tsukuba fez a mesma rota em 1884, com carne, pão, vegetais e leite condensado, e só 14 adoeceram e ninguém morreu. A partir de 1885 a marinha passou a misturar cevada ao arroz e a doença sumiu. Takaki achava que faltava proteína, e estava errado: a causa é a falta de vitamina B1 numa dieta baseada em arroz polido. Eijkman, com galinhas alimentadas com arroz polido, ajudou a identificar isso, mais de trinta anos depois.",
+  "solucao_resumo": "Dois navios na mesma rota, com comidas diferentes, mostraram que o beribéri era da dieta, embora a explicação do médico estivesse errada.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 17
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A doença atingia cerca de um terço da marinha, e quase não aparecia entre os ricos e nas marinhas ocidentais."
+    },
+    {
+      "id": "f2",
+      "texto": "No primeiro navio, 169 de 376 adoeceram e 25 morreram."
+    },
+    {
+      "id": "f3",
+      "texto": "No segundo navio, mesma rota, com comida mais rica, só 14 adoeceram e ninguém morreu."
+    },
+    {
+      "id": "f4",
+      "texto": "A marinha passou a misturar cevada ao arroz, e a doença desapareceu."
+    },
+    {
+      "id": "f5",
+      "texto": "A explicação do médico estava errada: a causa real é a falta de vitamina B1 no arroz polido."
+    }
+  ],
+  "dicas": [
+    "A única diferença entre as duas viagens estava no prato.",
+    "O médico acertou o remédio e errou o motivo.",
+    "O arroz que os marinheiros comiam tinha perdido algo importante."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A doença era causada por um vírus transmitido entre os marinheiros?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A doença atingia cerca de um terço da marinha?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Os ricos adoeciam pouco?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "No primeiro navio, mais da metade da tripulação adoeceu?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "No primeiro navio, houve mortes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O segundo navio fez a mesma rota?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A única diferença importante entre as viagens era a comida?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "No segundo navio, houve poucos casos e nenhuma morte?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A marinha passou a misturar um cereal ao arroz?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A doença desapareceu da marinha depois disso?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A explicação do médico estava correta?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A causa real era a falta de uma vitamina?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A rota passava pelo Havaí?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O experimento foi um ensaio controlado moderno?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do navio é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O calor dos trópicos foi a causa da doença?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Dois navios na mesma rota sugerem que o clima fez a diferença.",
+    "Uma doença que atinge marinheiros sugere contágio no confinamento."
+  ],
+  "tags": [
+    "mar",
+    "historia",
+    "comida"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no experimento real do cirurgião naval japonês Takaki (1884), descrito pela The Clinical Times, pela Fermi News, pela James Lind Library, pelo Space Group e pela Mt. Angel. Sem nomes de marinheiros."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "No início da década de 1880, cerca de um em cada três integrantes da marinha japonesa tinha beribéri.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Clinical Times: Takaki's navy diet trial against beriberi (1884)",
+            "url": "https://theclinicaltimes.com/landmarks/1884-takakis-navy-diet-trial-against-beriberi"
+          },
+          {
+            "titulo": "Fermi News: How Takaki Kanehiro beat beriberi in Japan's navy with diet",
+            "url": "https://news.fermi.ai/great-minds/takaki-kanehiro-beriberi-navy-diet"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O cirurgião Takaki notou que a doença era menos comum entre os ricos e nas marinhas ocidentais.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Clinical Times: Takaki's navy diet trial against beriberi (1884)",
+            "url": "https://theclinicaltimes.com/landmarks/1884-takakis-navy-diet-trial-against-beriberi"
+          },
+          {
+            "titulo": "Space Group Health: Kanehiro Takaki's 1884 Rice Reform",
+            "url": "https://www.spacegroup.no/kanehiro-takakis-1884-rice-reform-eradicated-beriberi-saving-27000-soldiers/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "No navio de treinamento Ryujo, em 1882 e 1883, 169 dos 376 homens adoeceram de beribéri e 25 morreram.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Clinical Times: Takaki's navy diet trial against beriberi (1884)",
+            "url": "https://theclinicaltimes.com/landmarks/1884-takakis-navy-diet-trial-against-beriberi"
+          },
+          {
+            "titulo": "Fermi News: How Takaki Kanehiro beat beriberi in Japan's navy with diet",
+            "url": "https://news.fermi.ai/great-minds/takaki-kanehiro-beriberi-navy-diet"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 1884, o navio Tsukuba fez a mesma rota com um cardápio mais rico em carne, pão, vegetais e leite condensado, e só 14 homens adoeceram, sem mortes.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Clinical Times: Takaki's navy diet trial against beriberi (1884)",
+            "url": "https://theclinicaltimes.com/landmarks/1884-takakis-navy-diet-trial-against-beriberi"
+          },
+          {
+            "titulo": "Fermi News: How Takaki Kanehiro beat beriberi in Japan's navy with diet",
+            "url": "https://news.fermi.ai/great-minds/takaki-kanehiro-beriberi-navy-diet"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A partir de 1885 a marinha passou a misturar cevada ao arroz, e a doença desapareceu da frota.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Clinical Times: Takaki's navy diet trial against beriberi (1884)",
+            "url": "https://theclinicaltimes.com/landmarks/1884-takakis-navy-diet-trial-against-beriberi"
+          },
+          {
+            "titulo": "Fermi News: How Takaki Kanehiro beat beriberi in Japan's navy with diet",
+            "url": "https://news.fermi.ai/great-minds/takaki-kanehiro-beriberi-navy-diet"
+          },
+          {
+            "titulo": "James Lind Library (Sugiyama e Seita, 2013): Kanehiro Takaki and the control of beriberi",
+            "url": "https://www.jameslindlibrary.org/articles/kanehiro-takaki-and-the-control-of-beriberi-in-the-japanese-navy/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A explicação de Takaki, de falta de proteína, estava errada; a causa é a deficiência de vitamina B1 (tiamina) numa dieta baseada em arroz polido.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Clinical Times: Takaki's navy diet trial against beriberi (1884)",
+            "url": "https://theclinicaltimes.com/landmarks/1884-takakis-navy-diet-trial-against-beriberi"
+          },
+          {
+            "titulo": "Fermi News: How Takaki Kanehiro beat beriberi in Japan's navy with diet",
+            "url": "https://news.fermi.ai/great-minds/takaki-kanehiro-beriberi-navy-diet"
+          },
+          {
+            "titulo": "Mt. Angel Vitamins: History of Vitamin B1, Beriberi, Rice and Thiamine",
+            "url": "https://learn.mtangelvitamins.com/blog/history/history-of-thiamine-b1-from-beriberi-to-eijkman"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os trabalhos de Eijkman, com galinhas alimentadas com arroz polido, ajudaram a identificar a falta de vitamina B1 como causa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Mt. Angel Vitamins: History of Vitamin B1, Beriberi, Rice and Thiamine",
+            "url": "https://learn.mtangelvitamins.com/blog/history/history-of-thiamine-b1-from-beriberi-to-eijkman"
+          },
+          {
+            "titulo": "Space Group Health: Kanehiro Takaki's 1884 Rice Reform",
+            "url": "https://www.spacegroup.no/kanehiro-takakis-1884-rice-reform-eradicated-beriberi-saving-27000-soldiers/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}
