@@ -1,0 +1,97 @@
+/* Hallmark · genre: editorial · theme: Manifesto (deal: manual, by hand from theme-index) · shape: app screen · job: pick a level, then play · signature: the verdict stamp · contrast: pass (computed) · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, first run so nothing to differ from yet; the verdict stamp and the case-file rows are the project's own, not the theme's layout */
+/* Hallmark · waive 38iii · the one red word VERDADE inside the title screen head · Manifesto names the red word as its signature and it appears once */
+/* Hallmark · waive 55b · each creed line is its own nowrap element sized in cqi to its column so none can wrap at 320px · title screen head */
+/* Hallmark · answered F3 · the creed lines are single words or short fixed phrases that never wrap */
+
+:root {
+  color-scheme: dark;
+
+  /* Manifesto tokens */
+  --color-paper: oklch(13% 0.01 60);
+  --color-paper-2: oklch(17% 0.011 60);
+  --color-paper-3: oklch(22% 0.012 60);
+  --color-ink: oklch(95% 0.014 85);
+  --color-ink-2: oklch(84% 0.012 80);
+  --color-muted: oklch(64% 0.016 65);
+  --color-rule: oklch(31% 0.014 60);
+  --color-accent: oklch(56% 0.228 28);
+  --color-accent-deep: oklch(49% 0.2 28);
+  --color-accent-text: oklch(64% 0.22 28);
+  --color-accent-ink: oklch(98.5% 0.004 90);
+  --color-focus: oklch(64% 0.22 28);
+
+  --font-display: "Anton", "Impact", "Arial Narrow", "Liberation Sans Narrow", sans-serif;
+  --font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-card: 0;
+  --radius-pill: 0;
+  --rule-hair: 1px;
+  --rule-bar: 4px;
+  --shadow-card: none;
+  --tracking-display: 0.004em;
+  --display-weight: 400;
+  --lh-tight: 0.9;
+
+  /* Spacing */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4.5rem;
+  --space-4xl: 6rem;
+
+  /* Type: fixed steps, ratio near 1.2 */
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.3125rem;
+  --text-xl: 1.625rem;
+  --text-section: 2rem;
+  --text-title: 2.75rem;
+  --text-verdict: 3.25rem;
+  --text-figure: 3rem;
+
+  /* Layout */
+  --container: 1360px;
+  --gutter: 1rem;
+  --measure: 62ch;
+  --hit: 3rem;
+
+  /* Áreas seguras (barra de status e de gestos do Android, entalhe). Zero no navegador comum.
+     env() vale nos WebViews novos; --safe-area-inset-* é o que o Capacitor injeta nos antigos. */
+  --safe-top: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px));
+  --safe-right: max(env(safe-area-inset-right, 0px), var(--safe-area-inset-right, 0px));
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px));
+  --safe-left: max(env(safe-area-inset-left, 0px), var(--safe-area-inset-left, 0px));
+
+  /* Motion */
+  --dur-micro: 90ms;
+  --dur-short: 160ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layers */
+  --z-sticky: 10;
+  --z-sticky-nav: 20;
+  --z-toast: 30;
+}
+
+@media (min-width: 40rem) {
+  :root {
+    --gutter: 2rem;
+    --text-title: 4rem;
+    --text-verdict: 4.5rem;
+    --text-figure: 3.75rem;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --gutter: 3rem;
+    --text-title: 5rem;
+    --text-section: 2.25rem;
+    --text-verdict: 5.5rem;
+  }
+}

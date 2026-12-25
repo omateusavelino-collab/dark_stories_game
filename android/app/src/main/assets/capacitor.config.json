@@ -1,0 +1,19 @@
+{
+	"appId": "br.darkstories.jogo",
+	"appName": "Dark Stories",
+	"webDir": "dist",
+	"backgroundColor": "#0a0704",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"allowMixedContent": false,
+		"backgroundColor": "#0a0704"
+	},
+	"plugins": {
+		"SystemBars": {
+			"style": "DARK",
+			"insetsHandling": "css"
+		}
+	}
+}

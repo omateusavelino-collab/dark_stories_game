@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0704">
+  <meta name="description" content="Dark Stories: jogo de enigmas sombrios. Descubra o que aconteceu com perguntas de sim ou não, sozinho ou em grupo.">
+  <title>Dark Stories</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <header class="topbar">
+    <div class="shell topbar__in">
+      <a class="wordmark" href="#/">Dark Stories</a>
+      <div id="nav-action"><a class="navlink" href="#/config">Configurações</a></div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="shell" id="app">
+      <noscript><p class="lead">Este jogo precisa de JavaScript ligado para rodar.</p></noscript>
+    </div>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
