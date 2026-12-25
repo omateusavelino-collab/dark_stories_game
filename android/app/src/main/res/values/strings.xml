@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Dark Stories</string>
-    <string name="title_activity_main">Dark Stories</string>
-    <string name="package_name">br.darkstories.jogo</string>
-    <string name="custom_url_scheme">br.darkstories.jogo</string>
-</resources>
