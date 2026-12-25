@@ -1,5 +1,8 @@
 apply plugin: 'com.android.application'
 
+// Número da execução no GitHub (ou 1 no seu computador). Calculado fora do bloco android.
+def numeroCompilacao = (System.getenv("GITHUB_RUN_NUMBER") ?: "1") as Integer
+
 android {
     namespace = "br.darkstories.jogo"
     compileSdk = rootProject.ext.compileSdkVersion
@@ -8,7 +11,7 @@ android {
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         // Cada compilação no GitHub sobe o número, e assim o celular aceita atualizar por cima.
-        versionCode (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInteger()
+        versionCode numeroCompilacao
         versionName "1.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
