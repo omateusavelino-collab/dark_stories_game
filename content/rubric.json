@@ -1,0 +1,15 @@
+{
+  "descricao": "Escala interna 1-10. Mesmo o 'facil' do jogo começa em 3: nada de enigma de aquecimento.",
+  "niveis": {
+    "facil":   { "nota": [3, 4],  "saltos": [2, 2], "pistas_falsas": [0, 1], "conhecimento_externo": [0, 1], "tempo_min": [5, 12]  },
+    "medio":   { "nota": [5, 7],  "saltos": [3, 3], "pistas_falsas": [1, 2], "conhecimento_externo": [0, 2], "tempo_min": [10, 25] },
+    "dificil": { "nota": [8, 10], "saltos": [4, 6], "pistas_falsas": [2, 4], "conhecimento_externo": [1, 3], "tempo_min": [20, 60] }
+  },
+  "criterios_de_entrada": [
+    "Solução justa: todo fato necessário pode ser descoberto com perguntas de sim/não.",
+    "Sem conhecimento obscuro que não possa ser deduzido ou dicado nas 3 dicas.",
+    "Um 'ahá' claro: o jogador revê uma suposição errada que fez ao ler o enigma.",
+    "Original ou reescrito do zero: nada copiado de Black Stories, livros ou sites.",
+    "Testada com ao menos 3 pessoas antes de virar 'publicado'."
+  ]
+}

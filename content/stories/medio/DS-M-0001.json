@@ -1,0 +1,126 @@
+{
+  "id": "DS-M-0001",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Pano de fundo",
+  "enigma": "Uma mulher recebeu as fotos da festa de aniversário do filho e passou os olhos por todas. Numa delas, parou, não disse nada a ninguém e ligou para a polícia. Todos na festa estavam bem, e ninguém havia se comportado de forma estranha.",
+  "solucao": "A festa foi no jardim. Numa das fotos, ao fundo, havia um rosto na janela do andar de cima, olhando para o quintal. A mulher percebeu que todos os moradores estavam no jardim naquele momento, então aquela pessoa não deveria estar ali. A polícia revistou a casa e encontrou um desconhecido escondido no sótão, que vivia lá havia semanas e só saía quando todos estavam fora ou ocupados.",
+  "solucao_resumo": "Um estranho escondido na casa apareceu sem querer na janela, ao fundo de uma foto.",
+  "dificuldade": {
+    "nota": 5,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 14
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O que assustou a mulher estava no fundo da foto, longe dos convidados."
+    },
+    {
+      "id": "f2",
+      "texto": "Todos os moradores estavam no jardim naquele momento."
+    },
+    {
+      "id": "f3",
+      "texto": "A pessoa na janela era um intruso que vivia escondido na casa."
+    },
+    {
+      "id": "f4",
+      "texto": "A polícia o encontrou depois de revistar o sótão."
+    }
+  ],
+  "dicas": [
+    "O problema não estava em quem posava para a foto.",
+    "Alguém aparecia na foto sem ter sido convidado a estar nela.",
+    "Alguém dentro da casa, justamente quando todos estavam fora dela."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O que assustou a mulher era um convidado da festa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O que assustou a mulher estava no fundo da foto, longe das pessoas posando?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Todos os moradores da casa estavam no jardim quando a foto foi tirada?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A pessoa que ela viu fazia parte da família?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A pessoa que ela viu estava escondida de propósito?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Essa pessoa morava na casa sem a família saber?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A polícia encontrou alguém dentro da casa?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A foto foi alterada digitalmente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A mulher teve algum medo antes de ver a foto?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Algum convidado ou o aniversariante estava em perigo durante a festa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O problema estava ligado ao lugar onde a festa aconteceu?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A cor da roupa da pessoa vista na foto importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A mulher conhecia a pessoa que apareceu na foto?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A pessoa da foto estava em um andar acima do jardim?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Foto de festa com 'algo errado' sugere um convidado indesejado ou um comportamento estranho, mas o problema estava no cenário.",
+    "A calma da mulher sugere que o perigo era distante, mas ele estava dentro da própria casa."
+  ],
+  "tags": [
+    "casa",
+    "familia",
+    "crime"
+  ],
+  "mecanismo": "ponto_de_vista",
+  "aviso_conteudo": [
+    "crime"
+  ],
+  "origem": {
+    "tipo": "original",
+    "nota": "Situação inventada para este projeto, sem relação com nenhum caso real."
+  },
+  "status": "em_revisao",
+  "versao": 2,
+  "verificacao": {
+    "base": "ficcao_plausivel",
+    "motivo_reprovacao": null,
+    "afirmacoes": []
+  }
+}

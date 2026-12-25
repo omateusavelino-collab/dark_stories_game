@@ -1,0 +1,171 @@
+{
+  "id": "DS-F-0010",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Mergulho de verão",
+  "enigma": "Num dia de 35 graus, um nadador experiente pulou de um píer num lago de montanha para se refrescar. Em menos de um minuto afundou, à vista de todos os amigos, a poucos metros da margem. Ele não estava cansado, não tinha bebido e passava bem minutos antes.",
+  "solucao": "A água do lago estava abaixo de 15 °C, mesmo com o dia quente. Ao entrar de repente na água fria, o corpo tem uma reação involuntária chamada choque térmico: a pele esfria, vem uma inspiração forte e incontrolável e a respiração dispara. Com a cabeça na água, ela entra nos pulmões. A frequência cardíaca e a pressão sobem. Essa reação dura poucos minutos e pode afogar qualquer pessoa, nade bem ou não.",
+  "solucao_resumo": "A água fria causou o choque térmico: uma inspiração involuntária que encheu os pulmões de água.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 9
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A água do lago estava muito fria, apesar do calor do dia."
+    },
+    {
+      "id": "f2",
+      "texto": "O frio súbito provoca uma inspiração involuntária e respiração descontrolada."
+    },
+    {
+      "id": "f3",
+      "texto": "A água entrou nos pulmões dele."
+    },
+    {
+      "id": "f4",
+      "texto": "Isso pode afogar até quem nada muito bem."
+    }
+  ],
+  "dicas": [
+    "O dia estava quente, mas o lago não.",
+    "O corpo tem um reflexo involuntário ao tocar água muito fria.",
+    "O choque do frio fez ele inspirar sem controle, com a cabeça na água."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Ele passou mal antes de pular?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A água estava mais fria do que o ar sugeria?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O dia quente fez a água ficar morna o suficiente?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O frio súbito provoca uma reação involuntária do corpo?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Essa reação inclui uma inspiração forte e incontrolável?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A água entrou nos pulmões dele?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Isso pode afogar até um nadador experiente?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Ele teve uma cãibra na perna?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele bateu a cabeça no fundo do lago?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Algum animal o puxou para o fundo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A reação do corpo durou muitos minutos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A marca do calção importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O píer era alto o suficiente para ser perigoso por si só?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A entrada repentina na água foi o gatilho da reação do corpo?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Nadador forte que some em segundos sugere cãibra, bebida ou batida de cabeça."
+  ],
+  "tags": [
+    "viagem",
+    "floresta"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em orientações de resgate (RNLI, RLSS, NFCC) sobre choque térmico na água fria. Nadador e cena inventados."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A água abaixo de cerca de 15 °C é perigosa, e o choque do frio pode ocorrer mesmo num dia quente de verão.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "RNLI: The dangers of cold water shock",
+            "url": "https://rnli.org/water-safety/know-the-risks/cold-water-shock"
+          },
+          {
+            "titulo": "Royal Life Saving Society UK: The dangers of cold water shock",
+            "url": "https://www.rlss.org.uk/cold-water-shock"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O choque causa uma inspiração involuntária e respiração descontrolada, que pode levar água aos pulmões, além de aumentar os batimentos e a pressão.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "RNLI: The dangers of cold water shock",
+            "url": "https://rnli.org/water-safety/know-the-risks/cold-water-shock"
+          },
+          {
+            "titulo": "Royal Life Saving Society UK: The dangers of cold water shock",
+            "url": "https://www.rlss.org.uk/cold-water-shock"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A reação do corpo dura poucos minutos (de cerca de 1 a 3, conforme a fonte) e pode afogar qualquer pessoa, independentemente de saber nadar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Royal Life Saving Society UK: The dangers of cold water shock",
+            "url": "https://www.rlss.org.uk/cold-water-shock"
+          },
+          {
+            "titulo": "NFCC: Cold water shock",
+            "url": "https://nfcc.org.uk/our-services/campaigns/be-water-aware/cold-water-shock/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "id": "DS-D-0023",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Oitenta e dois segundos",
+  "enigma": "Numa manhã de fevereiro de 2003, um ônibus espacial voltava de uma missão científica de dezesseis dias e se desfez no ar, a cerca de quinze minutos do pouso. O dano que o destruiu tinha ocorrido quase um mês antes, menos de dois minutos depois do lançamento, e a tripulação não podia saber a extensão dele. A comissão de investigação disse que a causa física era a parte mais fácil de explicar e de corrigir.",
+  "solucao": "Cerca de 81,7 segundos depois do lançamento, um pedaço de espuma isolante do tanque externo se soltou e atingiu a borda de ataque da asa esquerda, abrindo um rombo no sistema de proteção térmica. Na reentrada, ar superaquecido entrou na asa, derreteu a estrutura de alumínio e a asa falhou, até o orbitador perder o controle e se desintegrar, numa fase em que a tripulação não tinha chance de sobreviver. A comissão de investigação concluiu que as práticas de gestão foram tão causa quanto a espuma, e apontou causas organizacionais: a história e a cultura do programa, restrições de recursos, pressão de cronograma e o ônibus tratado como operacional e não como experimental.",
+  "solucao_resumo": "Uma espuma que se soltou no lançamento rompeu a proteção da asa, o ar superaquecido a derreteu na reentrada, e a comissão culpou também a gestão.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 32
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Cerca de 82 segundos depois do lançamento, um pedaço de espuma do tanque externo atingiu a asa esquerda."
+    },
+    {
+      "id": "f2",
+      "texto": "A espuma rompeu a proteção térmica da borda de ataque da asa."
+    },
+    {
+      "id": "f3",
+      "texto": "Na reentrada, o ar superaquecido entrou e derreteu a estrutura da asa."
+    },
+    {
+      "id": "f4",
+      "texto": "Nessa fase, a tripulação não tinha chance de sobreviver."
+    },
+    {
+      "id": "f5",
+      "texto": "A comissão concluiu que as práticas de gestão foram tão causa quanto a espuma."
+    },
+    {
+      "id": "f6",
+      "texto": "As causas organizacionais incluíam a cultura do programa, a pressão de cronograma e tratar o ônibus como operacional."
+    }
+  ],
+  "dicas": [
+    "A causa começou semanas antes, e quase ninguém a viu.",
+    "O que protegia do calor foi atingido por algo macio.",
+    "A parte técnica foi a mais fácil de explicar."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O ônibus espacial explodiu por falha no motor durante o voo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Algo atingiu a asa esquerda no lançamento?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Esse algo era uma espuma isolante?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A proteção térmica da asa foi danificada?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O dano apareceu no lançamento, e não na volta?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O ar superaquecido entrou na asa durante a reentrada?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A estrutura da asa derreteu aos poucos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A tripulação teria como sobreviver à desintegração?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A comissão concluiu que a gestão também foi causa?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A gestão pesou tanto quanto a espuma?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A pressão de cronograma fez parte das causas organizacionais?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "O ônibus era tratado como experimental?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A missão durou cerca de 16 dias?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O desastre aconteceu na reentrada, perto do pouso?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O dano apareceu logo à tripulação?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A espuma era a única causa?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do comandante é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um ônibus espacial que se desfaz sugere falha dos motores ou da estrutura.",
+    "A causa estar no lançamento sugere que a tripulação deveria ter percebido.",
+    "Culpa só da espuma sugere uma explicação puramente técnica."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "tempo_e_ordem",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do ônibus espacial Columbia (1º de fevereiro de 2003), descrito pelo relatório da CAIB, pela NASA (StarChild, NTRS e página de homenagem) e pelo NSN. Os nomes dos tripulantes não aparecem no jogo."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 1º de fevereiro de 2003, o ônibus espacial Columbia se desfez na reentrada, e os sete tripulantes morreram, cerca de 15 minutos antes do pouso previsto.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: Columbia Accident Investigation Board Report, Executive Summary",
+            "url": "https://www.nasa.gov/wp-content/uploads/2024/03/sept4-caib-report-executive-summary.pdf?emrc=f4843a"
+          },
+          {
+            "titulo": "NASA NTRS: A Summary of the Space Shuttle Columbia Tragedy and the Use of LS Dyna",
+            "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20040075041.pdf"
+          },
+          {
+            "titulo": "NASA: Remembering the Columbia STS-107 Mission",
+            "url": "https://www.nasa.gov/remembering-columbia-sts-107/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Cerca de 81,7 segundos depois do lançamento, um pedaço de espuma isolante se soltou da região da rampa do bipé esquerdo do tanque externo e atingiu a borda de ataque da asa esquerda.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: Columbia Accident Investigation Board Report, Executive Summary",
+            "url": "https://www.nasa.gov/wp-content/uploads/2024/03/sept4-caib-report-executive-summary.pdf?emrc=f4843a"
+          },
+          {
+            "titulo": "NASA NTRS: The Columbia Accident Investigation and the NASA Glenn Ballistic Impact Laboratory",
+            "url": "https://ntrs.nasa.gov/citations/20070017902"
+          },
+          {
+            "titulo": "NASA StarChild: Space Shuttle Columbia Accident",
+            "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/space_level2/columbia.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A espuma abriu um rombo no sistema de proteção térmica de carbono reforçado (RCC) da asa esquerda.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: Columbia Accident Investigation Board Report, Executive Summary",
+            "url": "https://www.nasa.gov/wp-content/uploads/2024/03/sept4-caib-report-executive-summary.pdf?emrc=f4843a"
+          },
+          {
+            "titulo": "NASA NTRS: The Columbia Accident Investigation and the NASA Glenn Ballistic Impact Laboratory",
+            "url": "https://ntrs.nasa.gov/citations/20070017902"
+          },
+          {
+            "titulo": "NASA NTRS: A Summary of the Space Shuttle Columbia Tragedy and the Use of LS Dyna",
+            "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20040075041.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Na reentrada, ar superaquecido entrou na asa, derreteu progressivamente a estrutura de alumínio, e a asa falhou até o orbitador perder o controle e se desintegrar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: Columbia Accident Investigation Board Report, Executive Summary",
+            "url": "https://www.nasa.gov/wp-content/uploads/2024/03/sept4-caib-report-executive-summary.pdf?emrc=f4843a"
+          },
+          {
+            "titulo": "NASA NTRS: A Summary of the Space Shuttle Columbia Tragedy and the Use of LS Dyna",
+            "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20040075041.pdf"
+          },
+          {
+            "titulo": "NASA StarChild: Space Shuttle Columbia Accident",
+            "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/space_level2/columbia.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A desintegração ocorreu num regime de voo em que não havia possibilidade de sobrevivência para a tripulação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: Columbia Accident Investigation Board Report, Executive Summary",
+            "url": "https://www.nasa.gov/wp-content/uploads/2024/03/sept4-caib-report-executive-summary.pdf?emrc=f4843a"
+          },
+          {
+            "titulo": "NASA StarChild: Space Shuttle Columbia Accident",
+            "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/space_level2/columbia.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A comissão concluiu que as práticas de gestão do programa foram tão causa do acidente quanto a espuma.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: Columbia Accident Investigation Board Report, Executive Summary",
+            "url": "https://www.nasa.gov/wp-content/uploads/2024/03/sept4-caib-report-executive-summary.pdf?emrc=f4843a"
+          },
+          {
+            "titulo": "NASA NTRS: Columbia Accident Investigation Board Report (resumo do relatório)",
+            "url": "https://ntrs.nasa.gov/citations/20030066167"
+          },
+          {
+            "titulo": "NSN: Columbia Disaster, What Happened, the Cause and the Crew",
+            "url": "https://nasaspacenews.com/2026/12/columbia-disaster/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As causas organizacionais estavam na história e na cultura do programa, com restrições de recursos, pressão de cronograma e o ônibus tratado como operacional e não como experimental.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: Columbia Accident Investigation Board Report, Executive Summary",
+            "url": "https://www.nasa.gov/wp-content/uploads/2024/03/sept4-caib-report-executive-summary.pdf?emrc=f4843a"
+          },
+          {
+            "titulo": "NSN: Columbia Disaster, What Happened, the Cause and the Crew",
+            "url": "https://nasaspacenews.com/2026/12/columbia-disaster/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

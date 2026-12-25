@@ -1,0 +1,354 @@
+{
+  "id": "DS-D-0030",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "O motor que estava bom",
+  "enigma": "Em janeiro de 1989, treze minutos depois de decolar, um jato novo sentiu uma vibração forte e cheiro de fumaça na cabine de comando. Os pilotos escolheram um dos dois motores e o desligaram. A vibração e o cheiro pararam, e eles acharam que tinham acertado. Quando já se aproximavam de um aeroporto para pouso de emergência, o avião perdeu toda a força. Passageiros e comissários, atrás, tinham visto chamas num dos motores, mas ninguém avisou a frente. O avião caiu pouco antes da pista, sobre a margem de uma estrada.",
+  "solucao": "O motor esquerdo perdeu a parte externa de uma pá do ventilador, o que causou forte vibração e fumaça na cabine de comando. A tripulação, acostumada às versões antigas do 737, em que o ar da cabine vinha do motor direito, achou que o direito tinha falhado, reduziu a potência dele e o desligou. A vibração e o cheiro pararam logo depois, o que pareceu confirmar a decisão. Os indicadores novos eram difíceis de ler, e nenhum piloto notou o do motor esquerdo no máximo. Passageiros e comissários viram faíscas e chamas no motor esquerdo e nunca avisaram a frente. Na aproximação, ao aumentar a potência, o motor esquerdo, já danificado, perdeu a força, e o avião, com o motor bom desligado, caiu sobre a margem de uma estrada. Morreram 47 das 126 pessoas a bordo. O caso reforçou o treinamento de CRM e displays de motor melhores.",
+  "solucao_resumo": "A tripulação desligou o motor bom e manteve o danificado, a vibração parou e confirmou o engano, e a cabine viu as chamas mas nada avisou.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Uma pá do ventilador do motor esquerdo se rompeu, causando vibração e fumaça na cabine de comando."
+    },
+    {
+      "id": "f2",
+      "texto": "A tripulação achou que o motor direito tinha falhado e o desligou."
+    },
+    {
+      "id": "f3",
+      "texto": "A vibração e o cheiro pararam, o que pareceu confirmar a escolha."
+    },
+    {
+      "id": "f4",
+      "texto": "A familiaridade com versões antigas do 737 e os instrumentos novos, difíceis de ler, ajudaram o engano."
+    },
+    {
+      "id": "f5",
+      "texto": "Passageiros e comissários viram chamas no motor esquerdo, mas nunca avisaram a cabine de comando."
+    },
+    {
+      "id": "f6",
+      "texto": "O motor esquerdo falhou na aproximação, e o avião caiu perto da pista, matando 47 das 126 pessoas."
+    }
+  ],
+  "dicas": [
+    "O motor bom foi sacrificado por uma conclusão apressada.",
+    "O que parecia a prova de que estavam certos tinha outra explicação.",
+    "Havia quem tivesse visto a verdade, e ela ficou no fundo do avião."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve bomba ou sabotagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um dos motores falhou 13 minutos depois da decolagem?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A falha foi na pá do ventilador?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A cabine de comando teve vibração e fumaça?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A tripulação desligou o motor que estava com defeito?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A tripulação desligou o motor que estava bom?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A vibração parou depois de a potência ser reduzida?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Isso pareceu confirmar a decisão da tripulação?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os pilotos tinham experiência com versões mais antigas do avião?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Os instrumentos de motor eram fáceis de ler?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Passageiros viram chamas no motor com defeito?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A cabine de comando foi avisada disso?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O motor com defeito falhou de vez na aproximação?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "O avião caiu pouco antes da pista?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Morreram mais de quarenta pessoas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O caso ajudou a criar o treinamento de trabalho em equipe na cabine?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A causa foi apenas um erro dos pilotos?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da companhia aérea é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O avião ficou sem combustível?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Dois motores parados sugerem falta de combustível ou falha dupla.",
+    "A vibração parar sugere que o motor certo foi desligado.",
+    "Um avião novo sugere que os pilotos não tinham experiência."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do voo 92 da British Midland (Kegworth, Inglaterra, 8 de janeiro de 1989), descrito pela FAA, pelo v1prep, pelo Inquests & Inquiries, pela MiGFlug e pelo podcast Green Dot Aviation. O relatório AAIB 4/90 não foi lido na íntegra. Sem nomes de pilotos."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 8 de janeiro de 1989, cerca de 13 minutos depois da decolagem de Heathrow, a parte externa de uma pá do ventilador do motor esquerdo (nº 1) de um Boeing 737-400 da British Midland se rompeu a cerca de 28.000 pés, a caminho de Belfast.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Boeing 737-400, British Midland 92, Kegworth",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME"
+          },
+          {
+            "titulo": "v1prep: Kegworth Air Disaster, Why the Wrong Engine Was Shut Down (redigido com IA, revisado por outra IA)",
+            "url": "https://v1prep.com/crash-investigations/kegworth-british-midland-flight-92.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A falha causou forte vibração, estolas e picos do motor esquerdo, e fumaça e cheiro de queimado na cabine de comando.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Boeing 737-400, British Midland 92, Kegworth",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME"
+          },
+          {
+            "titulo": "v1prep: Kegworth Air Disaster, Why the Wrong Engine Was Shut Down (redigido com IA, revisado por outra IA)",
+            "url": "https://v1prep.com/crash-investigations/kegworth-british-midland-flight-92.html"
+          },
+          {
+            "titulo": "MiGFlug: Kegworth Air Disaster, The Wrong Engine Shutdown",
+            "url": "https://migflug.com/afterburner/kegworth-air-disaster-1989-british-midland-737-wrong-engine/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A ruptura da pá é descrita como instabilidade vibratória (flutter) pela FAA e como fadiga pelo resumo do relatório do AAIB.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Boeing 737-400, British Midland 92, Kegworth",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME"
+          },
+          {
+            "titulo": "v1prep: Kegworth Air Disaster, Why the Wrong Engine Was Shut Down (redigido com IA, revisado por outra IA)",
+            "url": "https://v1prep.com/crash-investigations/kegworth-british-midland-flight-92.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A tripulação acreditou que o motor direito tinha falhado, reduziu a potência dele e o desligou.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Boeing 737-400, British Midland 92, Kegworth",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME"
+          },
+          {
+            "titulo": "v1prep: Kegworth Air Disaster, Why the Wrong Engine Was Shut Down (redigido com IA, revisado por outra IA)",
+            "url": "https://v1prep.com/crash-investigations/kegworth-british-midland-flight-92.html"
+          },
+          {
+            "titulo": "Inquests & Inquiries: Kegworth air crash (rascunho de trabalho)",
+            "url": "https://www.inquestsandinquiries.com/projects/kegworth-air-crash"
+          },
+          {
+            "titulo": "MiGFlug: Kegworth Air Disaster, The Wrong Engine Shutdown",
+            "url": "https://migflug.com/afterburner/kegworth-air-disaster-1989-british-midland-737-wrong-engine/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A vibração e o cheiro de fumaça pararam logo depois, o que reforçou a crença da tripulação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Boeing 737-400, British Midland 92, Kegworth",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME"
+          },
+          {
+            "titulo": "v1prep: Kegworth Air Disaster, Why the Wrong Engine Was Shut Down (redigido com IA, revisado por outra IA)",
+            "url": "https://v1prep.com/crash-investigations/kegworth-british-midland-flight-92.html"
+          },
+          {
+            "titulo": "Podcast Rex, Green Dot Aviation: The FULL story of Flight 92",
+            "url": "https://podcastrex.com/shows/green-dot-aviation/the-full-story-of-flight-92-kegworth-air-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os pilotos eram acostumados a versões mais antigas do 737, em que o ar da cabine vinha do motor direito, e associaram a fumaça ao motor direito.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "MiGFlug: Kegworth Air Disaster, The Wrong Engine Shutdown",
+            "url": "https://migflug.com/afterburner/kegworth-air-disaster-1989-british-midland-737-wrong-engine/"
+          },
+          {
+            "titulo": "Inquests & Inquiries: Kegworth air crash (rascunho de trabalho)",
+            "url": "https://www.inquestsandinquiries.com/projects/kegworth-air-crash"
+          },
+          {
+            "titulo": "Podcast Rex, Green Dot Aviation: The FULL story of Flight 92",
+            "url": "https://podcastrex.com/shows/green-dot-aviation/the-full-story-of-flight-92-kegworth-air-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os instrumentos novos de motor eram difíceis de ler, e nenhum dos dois pilotos percebeu que o indicador de vibração do motor esquerdo estava no máximo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Inquests & Inquiries: Kegworth air crash (rascunho de trabalho)",
+            "url": "https://www.inquestsandinquiries.com/projects/kegworth-air-crash"
+          },
+          {
+            "titulo": "v1prep: Kegworth Air Disaster, Why the Wrong Engine Was Shut Down (redigido com IA, revisado por outra IA)",
+            "url": "https://v1prep.com/crash-investigations/kegworth-british-midland-flight-92.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Passageiros e comissários viram faíscas e chamas no motor esquerdo, mas isso nunca foi avisado à cabine de comando.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "MiGFlug: Kegworth Air Disaster, The Wrong Engine Shutdown",
+            "url": "https://migflug.com/afterburner/kegworth-air-disaster-1989-british-midland-737-wrong-engine/"
+          },
+          {
+            "titulo": "Inquests & Inquiries: Kegworth air crash (rascunho de trabalho)",
+            "url": "https://www.inquestsandinquiries.com/projects/kegworth-air-crash"
+          },
+          {
+            "titulo": "v1prep: Kegworth Air Disaster, Why the Wrong Engine Was Shut Down (redigido com IA, revisado por outra IA)",
+            "url": "https://v1prep.com/crash-investigations/kegworth-british-midland-flight-92.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Na aproximação ao aeroporto, ao se aumentar a potência, o motor esquerdo danificado perdeu a força a cerca de 2,4 milhas náuticas da pista, e o avião caiu sobre a margem de uma estrada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Boeing 737-400, British Midland 92, Kegworth",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME"
+          },
+          {
+            "titulo": "v1prep: Kegworth Air Disaster, Why the Wrong Engine Was Shut Down (redigido com IA, revisado por outra IA)",
+            "url": "https://v1prep.com/crash-investigations/kegworth-british-midland-flight-92.html"
+          },
+          {
+            "titulo": "MiGFlug: Kegworth Air Disaster, The Wrong Engine Shutdown",
+            "url": "https://migflug.com/afterburner/kegworth-air-disaster-1989-british-midland-737-wrong-engine/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Morreram 47 das 126 pessoas a bordo, e 74 ficaram gravemente feridas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Boeing 737-400, British Midland 92, Kegworth",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/G-OBME"
+          },
+          {
+            "titulo": "v1prep: Kegworth Air Disaster, Why the Wrong Engine Was Shut Down (redigido com IA, revisado por outra IA)",
+            "url": "https://v1prep.com/crash-investigations/kegworth-british-midland-flight-92.html"
+          },
+          {
+            "titulo": "MiGFlug: Kegworth Air Disaster, The Wrong Engine Shutdown",
+            "url": "https://migflug.com/afterburner/kegworth-air-disaster-1989-british-midland-737-wrong-engine/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O acidente ajudou a levar ao treinamento de gerenciamento de recursos da tripulação (CRM) e a melhores displays de motor.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Inquests & Inquiries: Kegworth air crash (rascunho de trabalho)",
+            "url": "https://www.inquestsandinquiries.com/projects/kegworth-air-crash"
+          },
+          {
+            "titulo": "Podcast Rex, Green Dot Aviation: The FULL story of Flight 92",
+            "url": "https://podcastrex.com/shows/green-dot-aviation/the-full-story-of-flight-92-kegworth-air-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

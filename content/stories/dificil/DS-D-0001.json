@@ -1,0 +1,220 @@
+{
+  "id": "DS-D-0001",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Piloto automático",
+  "enigma": "Dois caças foram enviados para interceptar um avião de passageiros que circulava sobre o mar fazia mais de duas horas, sem responder ao rádio. Pelo vidro da cabine, o piloto do caça não viu ninguém pilotando. Não houve sequestro, explosão nem tiro. Pouco depois, o avião caiu numa colina com todos a bordo. A investigação concluiu que a história começou antes de ele sair do chão.",
+  "solucao": "Depois de um teste de manutenção no solo, o seletor de pressurização da cabine ficou em manual, em vez de automático, e a tripulação não percebeu nas três checagens antes e logo depois da decolagem. Ao subir, a cabine não pressurizou e o ar foi ficando cada vez mais pobre em oxigênio. Um alarme soou, mas ele usava o mesmo som de um aviso de configuração de decolagem, e a tripulação o confundiu com esse aviso e continuou subindo. Sem oxigênio suficiente, os pilotos perderam a consciência (hipóxia). O avião seguiu no piloto automático, em espera perto de Atenas, até os motores pararem por falta de combustível e ele cair em terreno acidentado.",
+  "solucao_resumo": "Um seletor de pressurização esquecido em manual deixou a tripulação sem oxigênio, e o avião seguiu sozinho até o combustível acabar.",
+  "dificuldade": {
+    "nota": 8,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Os pilotos estavam incapacitados por falta de oxigênio (hipóxia), e não por ataque ou mal súbito."
+    },
+    {
+      "id": "f2",
+      "texto": "A cabine não foi pressurizada normalmente durante a subida."
+    },
+    {
+      "id": "f3",
+      "texto": "Um seletor de pressurização ficou em manual, e não em automático, depois de um teste feito no solo."
+    },
+    {
+      "id": "f4",
+      "texto": "A tripulação confundiu o alarme de altitude da cabine com outro aviso e seguiu subindo."
+    },
+    {
+      "id": "f5",
+      "texto": "Sem ninguém no comando, o avião voou em piloto automático até o combustível acabar."
+    }
+  ],
+  "dicas": [
+    "Ninguém atacou o avião: a causa foi invisível e silenciosa.",
+    "O que a tripulação respira mudou durante a subida, por causa de um ajuste esquecido no solo.",
+    "Um seletor em manual, um alarme confundido e o ar rarefeito deixaram o avião pilotando sozinho."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve sequestro, bomba ou ataque a bordo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Alguém atirou no avião?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os pilotos estavam incapacitados por falta de oxigênio?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A cabine deixou de ser pressurizada normalmente durante a subida?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Um seletor ficou na posição errada depois de um teste feito no solo?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A tripulação ouviu um alarme e o interpretou como outro tipo de aviso?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O avião continuou voando sozinho depois que os pilotos perderam a consciência?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O avião caiu porque o combustível acabou?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Houve explosão ou incêndio no ar antes da queda?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve falha de motor logo depois da decolagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um mal súbito comum, como um infarto, atingiu os pilotos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A tripulação percebeu a tempo qual era o problema?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O mesmo som de alarme servia para mais de um tipo de aviso?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O problema que originou tudo aconteceu antes da decolagem?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A cor do avião importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Os pilotos foram os únicos responsáveis pelo acidente?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Caças interceptando e cabine vazia sugerem sequestro ou ataque, mas nada disso aconteceu.",
+    "Mortes de todos a bordo sugerem explosão ou falha de motor no ar, mas o avião estava intacto até o fim.",
+    "Pilotos sem reação sugerem mal súbito ou intoxicação alimentar, mas foi falta de oxigênio."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em acidente aéreo real, investigado por órgão oficial grego. Redação escrita do zero; nenhum nome ou detalhe pessoal foi usado."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A causa direta do acidente foi a incapacitação da tripulação por hipóxia, resultado de a pressurização não ter sido configurada corretamente e de a resposta aos alarmes ter sido incorreta.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Helios Airways Flight 522 (HCY522)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/HCY522"
+          },
+          {
+            "titulo": "Wikipedia: Helios Airways Flight 522",
+            "url": "https://en.wikipedia.org/wiki/Helios_Airways_Flight_522"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O seletor de pressurização ficou em manual após testes no solo e a configuração passou despercebida nas checagens da tripulação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Helios Airways Flight 522",
+            "url": "https://en.wikipedia.org/wiki/Helios_Airways_Flight_522"
+          },
+          {
+            "titulo": "FAA Lessons Learned: Helios Airways Flight 522 (HCY522)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/HCY522"
+          },
+          {
+            "titulo": "MiGFlug: Helios 522, The Ghost Flight Over Athens",
+            "url": "https://migflug.com/afterburner/helios-airways-522-ghost-flight-cabin-altitude-warning/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O avião seguiu em controle automático, em espera de alta altitude perto de Atenas, até os dois motores falharem por falta de combustível, e caiu em terreno acidentado, matando todos a bordo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Helios Airways Flight 522 (HCY522)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/HCY522"
+          },
+          {
+            "titulo": "Wikipedia: Helios Airways Flight 522",
+            "url": "https://en.wikipedia.org/wiki/Helios_Airways_Flight_522"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A mesma buzina servia para o aviso de configuração de decolagem e para o aviso de altitude da cabine, e a tripulação interpretou o alarme como aviso de decolagem.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Helios Airways Flight 522 (HCY522)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/HCY522"
+          },
+          {
+            "titulo": "Omniflights: Helios 522 Crash, Boeing 737 Pressurization Failure",
+            "url": "https://omniflights.com/articles/helios-522-crash-boeing-737-pressurization-failure"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Caças da força aérea grega foram acionados para interceptar o avião sem resposta, que circulava sobre o mar Egeu.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "MiGFlug: Helios 522, The Ghost Flight Over Athens",
+            "url": "https://migflug.com/afterburner/helios-airways-522-ghost-flight-cabin-altitude-warning/"
+          },
+          {
+            "titulo": "Omniflights: Helios 522 Crash, Boeing 737 Pressurization Failure",
+            "url": "https://omniflights.com/articles/helios-522-crash-boeing-737-pressurization-failure"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

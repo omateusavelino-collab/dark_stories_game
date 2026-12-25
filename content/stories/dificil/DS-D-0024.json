@@ -1,0 +1,275 @@
+{
+  "id": "DS-D-0024",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Carne contaminada",
+  "enigma": "Em 1979, numa cidade soviética de mais de um milhão de pessoas, uma doença própria de gado matou gente em poucas semanas. As autoridades disseram que a causa era carne contaminada, vendida no mercado. Mas as vítimas não moravam espalhadas pela cidade. Quando se marcou onde elas moravam ou trabalhavam, apareceu uma linha reta, e animais morreram mais adiante, na mesma direção. O mapa, e não o açougue, contava a história.",
+  "solucao": "A causa foi a fuga de um aerossol do bacilo do antraz numa instalação militar de microbiologia da cidade. A versão oficial soviética era de carne contaminada, mas o mapa das vítimas mostrava que a maioria trabalhava ou morava numa faixa estreita que ia da instalação ao limite sul da cidade. Mais ao sul, animais domésticos também morreram ao longo do mesmo eixo. A faixa seguia o vento do norte que soprava pouco antes do surto. Cientistas independentes, liderados por Meselson, só puderam ir ao local depois de anos de pedidos, e concluíram que a causa foi a fuga de um aerossol do bacilo na instalação militar.",
+  "solucao_resumo": "As vítimas e os animais formavam uma faixa na direção do vento, a partir de uma instalação militar, e não uma rede de carne contaminada.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "As autoridades soviéticas disseram que a causa foi carne contaminada."
+    },
+    {
+      "id": "f2",
+      "texto": "As agências dos EUA suspeitavam de esporos liberados por acidente numa instalação militar."
+    },
+    {
+      "id": "f3",
+      "texto": "A maioria das vítimas morava ou trabalhava numa faixa estreita a partir da instalação até o limite sul da cidade."
+    },
+    {
+      "id": "f4",
+      "texto": "Animais morreram mais adiante, no mesmo eixo, e a faixa seguia o vento do norte."
+    },
+    {
+      "id": "f5",
+      "texto": "Concluiu-se que um aerossol do bacilo escapou da instalação militar."
+    },
+    {
+      "id": "f6",
+      "texto": "Os cientistas independentes só puderam investigar depois de anos de pedidos."
+    }
+  ],
+  "dicas": [
+    "O mapa dizia o que o açougue não dizia.",
+    "O vento ajudou a desenhar a linha das vítimas.",
+    "A cidade só aceitou investigadores de fora depois de muito tempo."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A carne vendida no mercado era a causa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "As autoridades soviéticas atribuíram a doença à carne contaminada?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Os EUA suspeitavam de uma liberação acidental de esporos?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A instalação ficava numa área militar da própria cidade?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "As vítimas se espalhavam por toda a cidade?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A maioria morava ou trabalhava numa faixa estreita?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Animais também morreram ao sul da cidade?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A faixa seguia a direção do vento?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A conclusão foi que um aerossol de bacilo escapou da instalação?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A causa era uma doença natural do gado e da carne?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os investigadores independentes entraram logo na cidade?",
+      "resposta": "nao",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "O artigo científico usou dados epidemiológicos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A doença era causada por uma bactéria que forma esporos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O vento do norte soprava pouco antes do surto?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O caso mostrou como a inalação pode causar a doença?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O número exato de vítimas é conhecido com certeza?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da cidade atual é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma doença de gado sugere carne contaminada.",
+    "Uma explicação oficial sugere que é a verdadeira.",
+    "Vítimas numa linha sugerem coincidência."
+  ],
+  "tags": [
+    "cidade",
+    "historia",
+    "crime"
+  ],
+  "mecanismo": "engano_deliberado",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no surto real de antraz em Sverdlovsk (URSS, abril e maio de 1979), descrito no artigo de Meselson e colegas (Science, 1994), no arquivo Meselson, no PubMed e no National Security Archive. Sem números de mortos, que variam entre as versões."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em abril e maio de 1979, houve uma epidemia incomum de antraz em Sverdlovsk, na URSS, e as autoridades soviéticas a atribuíram ao consumo de carne contaminada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PubMed: The Sverdlovsk anthrax outbreak of 1979 (Meselson et al., Science, 1994)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/7973702/"
+          },
+          {
+            "titulo": "Meselson CBW Archive: Sverdlovsk",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sverdlovsk"
+          },
+          {
+            "titulo": "Science (1994): The Sverdlovsk Anthrax Outbreak of 1979, texto do artigo",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sites/g/files/omnuum7261/files/meselsonarchive/files/1994_1979_science_sverdlovsk.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As agências dos EUA a atribuíram à inalação de esporos liberados por acidente numa instalação militar de microbiologia da cidade.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PubMed: The Sverdlovsk anthrax outbreak of 1979 (Meselson et al., Science, 1994)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/7973702/"
+          },
+          {
+            "titulo": "Meselson CBW Archive: Sverdlovsk",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sverdlovsk"
+          },
+          {
+            "titulo": "Science (1994): The Sverdlovsk Anthrax Outbreak of 1979, texto do artigo",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sites/g/files/omnuum7261/files/meselsonarchive/files/1994_1979_science_sverdlovsk.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A maioria das vítimas trabalhava ou morava numa faixa estreita que ia da instalação militar ao limite sul da cidade.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PubMed: The Sverdlovsk anthrax outbreak of 1979 (Meselson et al., Science, 1994)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/7973702/"
+          },
+          {
+            "titulo": "Meselson CBW Archive: Sverdlovsk",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sverdlovsk"
+          },
+          {
+            "titulo": "Science (1994): The Sverdlovsk Anthrax Outbreak of 1979, texto do artigo",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sites/g/files/omnuum7261/files/meselsonarchive/files/1994_1979_science_sverdlovsk.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Mais ao sul, animais domésticos morreram de antraz ao longo do prolongamento do mesmo eixo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PubMed: The Sverdlovsk anthrax outbreak of 1979 (Meselson et al., Science, 1994)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/7973702/"
+          },
+          {
+            "titulo": "Meselson CBW Archive: Sverdlovsk",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sverdlovsk"
+          },
+          {
+            "titulo": "Science (1994): The Sverdlovsk Anthrax Outbreak of 1979, texto do artigo",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sites/g/files/omnuum7261/files/meselsonarchive/files/1994_1979_science_sverdlovsk.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A faixa seguia a direção do vento do norte que soprava pouco antes do surto.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PubMed: The Sverdlovsk anthrax outbreak of 1979 (Meselson et al., Science, 1994)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/7973702/"
+          },
+          {
+            "titulo": "Meselson CBW Archive: Sverdlovsk",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sverdlovsk"
+          },
+          {
+            "titulo": "Science (1994): The Sverdlovsk Anthrax Outbreak of 1979, texto do artigo",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sites/g/files/omnuum7261/files/meselsonarchive/files/1994_1979_science_sverdlovsk.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Concluiu-se que a causa foi a fuga de um aerossol do bacilo do antraz na instalação militar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PubMed: The Sverdlovsk anthrax outbreak of 1979 (Meselson et al., Science, 1994)",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/7973702/"
+          },
+          {
+            "titulo": "Meselson CBW Archive: Sverdlovsk",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sverdlovsk"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Cientistas independentes, liderados por Meselson, só puderam investigar no local depois de anos de pedidos, e a conclusão se baseou em dados epidemiológicos e no estudo do vento.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Meselson CBW Archive: Sverdlovsk",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sverdlovsk"
+          },
+          {
+            "titulo": "Science (1994): The Sverdlovsk Anthrax Outbreak of 1979, texto do artigo",
+            "url": "https://meselsonarchive.hsites.harvard.edu/sites/g/files/omnuum7261/files/meselsonarchive/files/1994_1979_science_sverdlovsk.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

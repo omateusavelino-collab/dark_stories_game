@@ -1,0 +1,169 @@
+{
+  "id": "DS-F-0006",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Tarde de inverno",
+  "enigma": "Numa tarde de inverno, uma casa vazia pegou fogo. O fogão e a lareira estavam apagados, nada estava ligado na tomada e ninguém havia fumado ali. Um vizinho ouviu o alarme de fumaça tocar e chamou os bombeiros, que acharam o foco do fogo perto da janela da sala.",
+  "solucao": "No parapeito da janela havia um globo de neve de vidro. O sol baixo do inverno atravessou o globo, que funcionou como uma lente, e concentrou a luz em um ponto sobre uma manta de lã que estava perto. O ponto esquentou até o tecido queimar. Objetos de vidro curvo, como globos, bolas de cristal e espelhos de aumento, podem concentrar a luz do sol e causar incêndios dentro de casa, até no inverno.",
+  "solucao_resumo": "Um globo de neve na janela concentrou a luz do sol como uma lente e queimou uma manta.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 8
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A causa do fogo foi a luz do sol."
+    },
+    {
+      "id": "f2",
+      "texto": "Um objeto de vidro curvo no parapeito agiu como lente."
+    },
+    {
+      "id": "f3",
+      "texto": "A luz ficou concentrada num ponto sobre um tecido."
+    },
+    {
+      "id": "f4",
+      "texto": "Isso pode acontecer até no inverno, com o sol baixo."
+    }
+  ],
+  "dicas": [
+    "O fogo começou sem que ninguém o acendesse e sem eletricidade.",
+    "Pense num objeto de decoração perto da janela.",
+    "Um globo de vidro fez o que uma lupa faz."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A casa pegou fogo por causa de um curto-circuito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A luz do sol teve papel no incêndio?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Havia um objeto de vidro perto da janela?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O objeto funcionou como uma lente?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A luz foi concentrada em um ponto pequeno?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O ponto de luz atingiu algo que queima fácil, como um tecido?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Isso só poderia acontecer no verão?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Alguém ateou fogo de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um cigarro mal apagado começou o fogo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma vela esquecida acesa causou o fogo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A janela da sala, por ser de vidro comum e plano, causou o fogo por si só?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A cor da manta importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O alarme de fumaça funcionou?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um raio atingiu a casa?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Casa vazia e fogo sem causa aparente sugerem incêndio criminoso ou problema na fiação."
+  ],
+  "tags": [
+    "casa",
+    "tecnologia"
+  ],
+  "mecanismo": "objeto_uso_inesperado",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em incidentes reais atendidos por corpos de bombeiros do Reino Unido. Casa e cena inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Objetos de vidro curvo, como globos de neve, bolas de cristal e peso de papel, podem concentrar a luz do sol e causar incêndio dentro de casa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Dorset & Wiltshire Fire and Rescue: Fire Service warns of the combination of sun and glass",
+            "url": "https://www.dwfire.org.uk/news/fire-service-warns-of-the-combination-of-sun-and-glass-following-lucky-escape/"
+          },
+          {
+            "titulo": "Hereford & Worcester Fire and Rescue: Magnified sunlight can cause fires",
+            "url": "https://www.hwfire.org.uk/magnified-sunlight-can-cause-fires-inside-and-outside-your-home/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Espelhos de aumento e lupas deixados perto de janelas já incendiaram cortinas e tecidos, mesmo no inverno.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Essex County Fire and Rescue: Sunlight reflecting off magnifying glass causes fire",
+            "url": "https://www.essex-fire.gov.uk/incidents/sunlight-reflecting-magnifying-glass-causes-fire-2025-01-07-15-57"
+          },
+          {
+            "titulo": "Hereford & Worcester Fire and Rescue: Magnified sunlight can cause fires",
+            "url": "https://www.hwfire.org.uk/magnified-sunlight-can-cause-fires-inside-and-outside-your-home/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Bombeiros orientam afastar esses objetos de janelas e de luz solar direta e manter alarmes de fumaça funcionando.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Dorset & Wiltshire Fire and Rescue: Fire Service warns of the combination of sun and glass",
+            "url": "https://www.dwfire.org.uk/news/fire-service-warns-of-the-combination-of-sun-and-glass-following-lucky-escape/"
+          },
+          {
+            "titulo": "Hereford & Worcester Fire and Rescue: Magnified sunlight can cause fires",
+            "url": "https://www.hwfire.org.uk/magnified-sunlight-can-cause-fires-inside-and-outside-your-home/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

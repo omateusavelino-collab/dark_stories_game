@@ -1,0 +1,286 @@
+{
+  "id": "DS-D-0021",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Trinta e sete segundos",
+  "enigma": "Num dia de junho de 1996, na estreia de um foguete europeu, tudo ia bem. Mais de trinta segundos depois, o foguete virou de lado e se desfez, e o sistema de autodestruição agiu corretamente. Os motores, os propulsores e a estrutura funcionaram. Os investigadores acharam a causa numa linha de código que cabia numa caixa pequena demais, e num cálculo que, depois da decolagem, nem servia para nada.",
+  "solucao": "O sistema de referência inercial, que diz ao foguete para onde ele aponta, tinha um software herdado do Ariane 4. Ele convertia um valor de ponto flutuante de 64 bits, o viés horizontal, para um inteiro de 16 bits, que só vai até 32.767. No Ariane 4 isso nunca estourava, mas o Ariane 5 ganha velocidade horizontal mais depressa. O valor passou do limite, houve um erro de operando que não foi tratado e a unidade parou. O sistema reserva, com o mesmo software, falhou quase ao mesmo tempo. Um padrão de diagnóstico foi lido pelo computador como dado de atitude e os bocais foram levados ao extremo. A função em causa só servia antes da decolagem e não tinha sido testada nas simulações. O foguete se desfez e foi autodestruído.",
+  "solucao_resumo": "Uma conversão de 64 para 16 bits, herdada do Ariane 4, estourou, e os dois sistemas, com o mesmo software, falharam juntos.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O foguete se desfez cerca de 40 segundos depois do início, com o comportamento normal até 36 segundos."
+    },
+    {
+      "id": "f2",
+      "texto": "Os dois sistemas de referência inercial falharam, e a causa estava no software."
+    },
+    {
+      "id": "f3",
+      "texto": "Um valor de 64 bits foi convertido para um inteiro de 16 bits, e passou do limite."
+    },
+    {
+      "id": "f4",
+      "texto": "O software vinha do Ariane 4, onde o valor nunca chegava ao limite."
+    },
+    {
+      "id": "f5",
+      "texto": "O sistema reserva rodava o mesmo software e falhou junto."
+    },
+    {
+      "id": "f6",
+      "texto": "Um padrão de diagnóstico foi lido como dado de atitude e levou os bocais ao extremo."
+    }
+  ],
+  "dicas": [
+    "A causa não estava nos motores nem no combustível.",
+    "Um programa que funcionava foi levado para uma máquina diferente.",
+    "A reserva era uma cópia, e não uma alternativa."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O motor principal falhou antes de tudo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O foguete se desfez cerca de 40 segundos depois do início?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Houve um problema de guiagem e atitude?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A causa estava no software?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um número grande foi colocado num espaço pequeno demais?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A conversão foi de 64 bits para 16 bits?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O mesmo software tinha sido usado em outro foguete?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "No foguete antigo, o valor nunca passava do limite?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O sistema reserva era diferente do principal?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Os dois falharam quase ao mesmo tempo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um padrão de diagnóstico foi lido como dado de voo?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "Os bocais foram levados a ângulos extremos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A função do software só servia antes da decolagem?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve mortes?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A autodestruição foi acionada por engano?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os testes cobriram o sistema completo de guiagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A causa foi apenas um erro de digitação?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da base de lançamento é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Quatro satélites científicos foram perdidos?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Um foguete que se desfaz sugere falha de motor ou estrutura.",
+    "Um sistema reserva sugere que uma falha seria coberta.",
+    "Código antigo e testado sugere confiabilidade."
+  ],
+  "tags": [
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada na falha real do voo inaugural do Ariane 5 (4 de junho de 1996), descrita pela ESA, pelo relatório do Inquiry Board, pelo SW Architect, pelo CodeHistory e pelo EcrioniX. Sem mortes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 4 de junho de 1996, no primeiro voo do foguete Ariane 5, cerca de 40 segundos depois do início da sequência, a 3.700 metros de altura, o foguete saiu da trajetória, se partiu e explodiu.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ESA: Ariane 501, Presentation of Inquiry Board report (1996)",
+            "url": "https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report"
+          },
+          {
+            "titulo": "SW Architect: Ariane 5's first flight, a 64-to-16-bit failure",
+            "url": "https://www.swarchitect.net/en/history-ariane-5/"
+          },
+          {
+            "titulo": "Relatório do Inquiry Board (Lions, 1996), cópia na UC Santa Barbara",
+            "url": "https://sites.cs.ucsb.edu/~cappello/courses/cs10/lectures/ariane5.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O comportamento do foguete foi normal até cerca de 36 segundos; depois os dois sistemas de referência inercial falharam simultaneamente, os bocais dos propulsores e do motor principal giraram ao extremo, e a autodestruição foi acionada corretamente.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ESA: Ariane 501, Presentation of Inquiry Board report (1996)",
+            "url": "https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report"
+          },
+          {
+            "titulo": "Relatório do Inquiry Board (Lions, 1996), cópia na UC Santa Barbara",
+            "url": "https://sites.cs.ucsb.edu/~cappello/courses/cs10/lectures/ariane5.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A causa foi a perda completa de informação de guiagem e atitude cerca de 37 segundos depois da ignição, por erros de especificação e projeto no software do sistema de referência inercial.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ESA: Ariane 501, Presentation of Inquiry Board report (1996)",
+            "url": "https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report"
+          },
+          {
+            "titulo": "Relatório do Inquiry Board (Lions, 1996), cópia na UC Santa Barbara",
+            "url": "https://sites.cs.ucsb.edu/~cappello/courses/cs10/lectures/ariane5.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O software converteu um valor de ponto flutuante de 64 bits (o viés horizontal) para um inteiro de 16 bits, o valor passou do limite de 32.767 e uma exceção de erro de operando não foi tratada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SW Architect: Ariane 5's first flight, a 64-to-16-bit failure",
+            "url": "https://www.swarchitect.net/en/history-ariane-5/"
+          },
+          {
+            "titulo": "CodeHistory: Ariane 5 Flight 501, The Overflow That Destroyed a Rocket in 37 Seconds",
+            "url": "https://www.codehistory.org/spaceflight-aerospace-software-failures/_ariane-5-flight-501-the-overflow-that-destroyed-a-rocket-in-37-seconds/"
+          },
+          {
+            "titulo": "EcrioniX: The $500M Overflow, How 16 Bits Blew Up Ariane 5",
+            "url": "https://ecrionix.org/topics/ariane-5-overflow-bug/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O software vinha do Ariane 4, onde o valor nunca chegava àquele limite, mas o Ariane 5 ganha velocidade horizontal mais depressa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SW Architect: Ariane 5's first flight, a 64-to-16-bit failure",
+            "url": "https://www.swarchitect.net/en/history-ariane-5/"
+          },
+          {
+            "titulo": "CodeHistory: Ariane 5 Flight 501, The Overflow That Destroyed a Rocket in 37 Seconds",
+            "url": "https://www.codehistory.org/spaceflight-aerospace-software-failures/_ariane-5-flight-501-the-overflow-that-destroyed-a-rocket-in-37-seconds/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os dois sistemas de referência inercial, o principal e o reserva, rodavam o mesmo software e falharam quase ao mesmo tempo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SW Architect: Ariane 5's first flight, a 64-to-16-bit failure",
+            "url": "https://www.swarchitect.net/en/history-ariane-5/"
+          },
+          {
+            "titulo": "CodeHistory: Ariane 5 Flight 501, The Overflow That Destroyed a Rocket in 37 Seconds",
+            "url": "https://www.codehistory.org/spaceflight-aerospace-software-failures/_ariane-5-flight-501-the-overflow-that-destroyed-a-rocket-in-37-seconds/"
+          },
+          {
+            "titulo": "ESA: Ariane 501, Presentation of Inquiry Board report (1996)",
+            "url": "https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A função em causa só servia antes da decolagem, mas continuava ativa depois, e não foi considerada nas simulações.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ESA: Ariane 501, Presentation of Inquiry Board report (1996)",
+            "url": "https://www.esa.int/Newsroom/Press_Releases/Ariane_501_-_Presentation_of_Inquiry_Board_report"
+          },
+          {
+            "titulo": "SW Architect: Ariane 5's first flight, a 64-to-16-bit failure",
+            "url": "https://www.swarchitect.net/en/history-ariane-5/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Depois da falha, um padrão de diagnóstico foi lido pelo computador de bordo como dado válido de atitude, e os bocais foram levados a ângulos extremos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CodeHistory: Ariane 5 Flight 501, The Overflow That Destroyed a Rocket in 37 Seconds",
+            "url": "https://www.codehistory.org/spaceflight-aerospace-software-failures/_ariane-5-flight-501-the-overflow-that-destroyed-a-rocket-in-37-seconds/"
+          },
+          {
+            "titulo": "EcrioniX: The $500M Overflow, How 16 Bits Blew Up Ariane 5",
+            "url": "https://ecrionix.org/topics/ariane-5-overflow-bug/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

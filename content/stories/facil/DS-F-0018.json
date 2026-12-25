@@ -1,0 +1,176 @@
+{
+  "id": "DS-F-0018",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Disse que estava bem",
+  "enigma": "Numa queda de bicicleta, um homem de 24 anos bateu a cabeça no asfalto e ficou desacordado por alguns segundos. Ao acordar, levantou sozinho, recusou ajuda, conversou normalmente com os amigos e disse que só tinha dor de cabeça. Algumas horas depois, desmaiou e morreu. Não havia outros ferimentos graves, e ele não tinha doença nenhuma.",
+  "solucao": "A pancada fraturou o osso do crânio e rompeu uma artéria que passa logo abaixo dele, a artéria meníngea média. O sangue começou a se acumular entre o crânio e a membrana que cobre o cérebro (hematoma epidural). No início, o cérebro compensa o aumento de volume, e o homem ficou lúcido por algum tempo, o chamado intervalo lúcido, que deu ao quadro o apelido de 'fala e morre'. Quando o sangramento passou do que o cérebro suporta, a pressão no crânio subiu e ele piorou depressa. Com atendimento imediato e cirurgia, a chance de sobreviver é alta, por isso uma pancada forte na cabeça é emergência mesmo se a pessoa estiver bem.",
+  "solucao_resumo": "Um sangramento lento dentro do crânio deu um intervalo de lucidez antes da piora fatal.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 11
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A pancada causou um sangramento dentro do crânio."
+    },
+    {
+      "id": "f2",
+      "texto": "No começo o cérebro compensou, e ele ficou lúcido por algum tempo (intervalo lúcido)."
+    },
+    {
+      "id": "f3",
+      "texto": "Quando a pressão passou do limite, ele piorou rápido."
+    },
+    {
+      "id": "f4",
+      "texto": "Atendimento médico imediato poderia tê-lo salvo."
+    }
+  ],
+  "dicas": [
+    "O que parecia ser o fim do perigo era só uma pausa.",
+    "O dano estava escondido, e crescia por dentro.",
+    "Bastaria um atendimento rápido para evitar o desfecho."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Uma doença prévia causou a morte?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um ferimento visível causou a morte?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A pancada causou um sangramento dentro do crânio?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O sangramento era visível por fora, na pele?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele ficou lúcido de verdade durante algum tempo depois da queda?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Esse período de aparente normalidade é um fenômeno conhecido pela medicina?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A piora foi súbita, depois desse período de calma?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A pressão dentro do crânio aumentou até o cérebro não suportar?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Um atendimento rápido teria boas chances de salvá-lo?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Ele teve uma convulsão logo depois da queda?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma pancada forte na cabeça é emergência mesmo com a pessoa consciente?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A dor de cabeça dele era um sinal de alerta?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "Ele tinha bebido antes da queda?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O modelo da bicicleta importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Conversar normalmente depois da pancada sugere que a pancada foi leve."
+  ],
+  "tags": [
+    "cidade",
+    "viagem",
+    "trabalho"
+  ],
+  "mecanismo": "tempo_e_ordem",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no quadro clínico clássico do hematoma epidural, descrito pela UChicago Medicine e pela literatura médica. Pessoa e cena inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O hematoma epidural é um sangramento, em geral arterial, entre o crânio e a membrana que cobre o cérebro, quase sempre causado por fratura do crânio que rompe a artéria meníngea média.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "UChicago Medicine: Epidural Hematoma",
+            "url": "https://www.uchicagomedicine.org/conditions-services/neurology-neurosurgery/neurosurgery/epidural-hematoma"
+          },
+          {
+            "titulo": "Wikipedia: Epidural hematoma",
+            "url": "https://en.wikipedia.org/wiki/Epidural_hematoma"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Muitos pacientes têm um período lúcido de minutos a horas depois da pancada, com piora rápida em seguida, quadro conhecido como 'fala e morre' (talk and die).",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "UChicago Medicine: Epidural Hematoma",
+            "url": "https://www.uchicagomedicine.org/conditions-services/neurology-neurosurgery/neurosurgery/epidural-hematoma"
+          },
+          {
+            "titulo": "Wikipedia: Epidural hematoma",
+            "url": "https://en.wikipedia.org/wiki/Epidural_hematoma"
+          },
+          {
+            "titulo": "Wikipedia: Lucid interval",
+            "url": "https://en.wikipedia.org/wiki/Lucid_interval"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Qualquer pancada séria na cabeça é tratada como emergência, mesmo com o paciente consciente, e, operado a tempo, o hematoma epidural costuma ter ótimo prognóstico.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lucid interval",
+            "url": "https://en.wikipedia.org/wiki/Lucid_interval"
+          },
+          {
+            "titulo": "UChicago Medicine: Epidural Hematoma",
+            "url": "https://www.uchicagomedicine.org/conditions-services/neurology-neurosurgery/neurosurgery/epidural-hematoma"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

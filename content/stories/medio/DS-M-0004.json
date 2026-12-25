@@ -1,0 +1,247 @@
+{
+  "id": "DS-M-0004",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Sete frascos",
+  "enigma": "Em poucos dias de 1982, sete pessoas sem ligação entre si, de subúrbios diferentes, morreram de repente depois de tomar um remédio comum para dor de cabeça, comprado em lojas diferentes. A primeira vítima era uma menina de doze anos com um resfriado. Os médicos pensaram em infarto e em monóxido de carbono, até que uma enfermeira reparou num detalhe no frasco de uma das famílias. O caso nunca teve um culpado condenado e mudou a forma como os remédios são embalados e vendidos.",
+  "solucao": "As cápsulas de Tylenol Extra Forte tinham sido adulteradas com cianeto de potássio. Alguém colocou frascos envenenados nas prateleiras de lojas da região de Chicago, e as vítimas, sem relação entre si, simplesmente os compraram e tomaram. Os primeiros casos pareciam infarto, e só quando uma enfermeira de saúde pública reparou que faltavam seis cápsulas num frasco comprado no mesmo dia, e o frasco foi analisado, se descobriu o cianeto. Em dois dias o produto foi retirado das lojas e o fabricante fez um recall nacional. O culpado nunca foi condenado. O caso acabou com as cápsulas de pó de venda livre, criou as embalagens invioláveis e levou a uma lei federal contra adulteração de produtos.",
+  "solucao_resumo": "Frascos de Tylenol com cianeto foram colocados nas lojas de propósito; o culpado nunca foi condenado, e o caso criou as embalagens invioláveis.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O remédio continha cianeto de potássio."
+    },
+    {
+      "id": "f2",
+      "texto": "Os frascos foram adulterados de propósito e colocados nas lojas."
+    },
+    {
+      "id": "f3",
+      "texto": "Os primeiros casos pareciam infarto, e uma enfermeira reparou nos frascos."
+    },
+    {
+      "id": "f4",
+      "texto": "O caso nunca foi resolvido, mas mudou as embalagens e a lei."
+    }
+  ],
+  "dicas": [
+    "Sete mortes sem ligação entre si têm algo em comum que ninguém viu de início.",
+    "O produto não foi contaminado por um acaso: alguém agiu.",
+    "O mistério nunca teve culpado, mas deixou um legado em todo frasco de remédio."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Foi uma doença contagiosa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "As vítimas tomaram o mesmo tipo de remédio?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Havia um veneno nesse remédio?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O veneno era o cianeto?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O envenenamento foi proposital, e não um acidente?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Os frascos foram colocados nas lojas por alguém?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Os primeiros médicos suspeitaram de infarto?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Uma enfermeira teve papel importante na descoberta?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Alguém foi condenado pelas mortes?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O caso mudou a embalagem dos remédios?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O fabricante demorou meses para tirar o produto das lojas?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve vazamento de monóxido de carbono nas casas das vítimas?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Todas as vítimas se conheciam?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A causa pode ser explicada por um erro isolado na linha de produção?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do fabricante é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Mortes súbitas de pessoas sem ligação sugerem doença contagiosa ou gás tóxico.",
+    "Um remédio comum sugere erro de fábrica ou lote contaminado."
+  ],
+  "tags": [
+    "cidade",
+    "crime"
+  ],
+  "mecanismo": "engano_deliberado",
+  "aviso_conteudo": [
+    "morte",
+    "crime"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em caso real e não resolvido (Chicago, 1982), documentado por Wikipedia, PBS, Chicago History Museum, EBSCO e Packaging Gateway. Não usa nomes de vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em setembro de 1982, pelo menos sete pessoas morreram na região de Chicago depois de tomar cápsulas de Tylenol Extra Forte adulteradas com cianeto de potássio.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Chicago Tylenol murders",
+            "url": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders"
+          },
+          {
+            "titulo": "PBS NewsHour: How the Tylenol murders of 1982 changed the way we consume medication",
+            "url": "https://www.pbs.org/newshour/health/tylenol-murders-1982"
+          },
+          {
+            "titulo": "Chicago History Museum: The Chicago Tylenol Murders",
+            "url": "https://www.chicagohistory.org/tylenol-murders/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As primeiras mortes foram atribuídas a um infarto e a monóxido de carbono, até os exames confirmarem o cianeto.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PBS NewsHour: How the Tylenol murders of 1982 changed the way we consume medication",
+            "url": "https://www.pbs.org/newshour/health/tylenol-murders-1982"
+          },
+          {
+            "titulo": "Packaging Gateway: How the Tylenol Murders forever changed product packaging",
+            "url": "https://www.packaging-gateway.com/comment/tylenol-murders-forever-product-packaging/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Uma enfermeira de saúde pública notou seis cápsulas faltando num frasco comprado no mesmo dia e o levou para análise.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Chicago Tylenol murders",
+            "url": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders"
+          },
+          {
+            "titulo": "Interesting Engineering: Tamper-Resistant Packaging Began in 1982 with 7 Still Unsolved Murders",
+            "url": "https://interestingengineering.com/innovation/tamper-resistant-packaging-began-in-1982-with-7-still-unsolved-murders"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os frascos foram adulterados de propósito e colocados nas prateleiras de lojas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Chicago History Museum: The Chicago Tylenol Murders",
+            "url": "https://www.chicagohistory.org/tylenol-murders/"
+          },
+          {
+            "titulo": "Packaging Gateway: How the Tylenol Murders forever changed product packaging",
+            "url": "https://www.packaging-gateway.com/comment/tylenol-murders-forever-product-packaging/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em dois dias o produto foi retirado das lojas de Chicago, e o fabricante fez um recall nacional.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Chicago History Museum: The Chicago Tylenol Murders",
+            "url": "https://www.chicagohistory.org/tylenol-murders/"
+          },
+          {
+            "titulo": "PBS NewsHour: How the Tylenol murders of 1982 changed the way we consume medication",
+            "url": "https://www.pbs.org/newshour/health/tylenol-murders-1982"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ninguém foi condenado pelos assassinatos, e o caso continua sem solução.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Chicago Tylenol murders",
+            "url": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Tylenol murders",
+            "url": "https://www.ebsco.com/research-starters/pharmacy-and-pharmacology/tylenol-murders/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O caso levou ao fim das cápsulas de pó de venda livre, a embalagens invioláveis e a uma lei federal contra adulteração de produtos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Chicago Tylenol murders",
+            "url": "https://en.wikipedia.org/wiki/Chicago_Tylenol_murders"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Tylenol murders",
+            "url": "https://www.ebsco.com/research-starters/pharmacy-and-pharmacology/tylenol-murders/"
+          },
+          {
+            "titulo": "Packaging Gateway: How the Tylenol Murders forever changed product packaging",
+            "url": "https://www.packaging-gateway.com/comment/tylenol-murders-forever-product-packaging/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

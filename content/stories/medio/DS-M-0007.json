@@ -1,0 +1,251 @@
+{
+  "id": "DS-M-0007",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "A esquina do cólera",
+  "enigma": "Em 1854, num bairro de Londres, centenas de pessoas morreram em poucos dias de uma doença que mata em horas, quase todas morando perto da mesma esquina. A maioria dos médicos achava que o ar fedorento era a causa. Um médico marcou as mortes num mapa, e um gesto simples das autoridades fez a epidemia recuar. Mas a verdadeira causa só foi aceita décadas depois.",
+  "solucao": "Era cólera, uma doença bacteriana, e a água de uma bomba pública da rua Broad, contaminada por esgoto, era a fonte. O médico John Snow marcou as mortes num mapa e viu que se agrupavam em torno da bomba. Na época, a maioria acreditava na teoria do miasma, a ideia de que o ar ruim causava a doença. Snow convenceu as autoridades a retirar a manivela da bomba, o que impediu o uso, embora o surto já estivesse em queda. Ele também comparou duas companhias de água de Londres e mostrou que a que captava água contaminada do Tâmisa tinha muito mais mortes. A bactéria, porém, só foi aceita como causa décadas depois.",
+  "solucao_resumo": "A água de uma bomba contaminada por esgoto espalhou o cólera, e um mapa de mortes provou isso contra a teoria do ar ruim.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 16
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A doença era cólera, que se espalha pela água."
+    },
+    {
+      "id": "f2",
+      "texto": "A fonte era uma bomba pública contaminada por esgoto."
+    },
+    {
+      "id": "f3",
+      "texto": "O mapa das mortes mostrou o agrupamento em torno da bomba."
+    },
+    {
+      "id": "f4",
+      "texto": "A teoria do ar contaminado (miasma) estava errada."
+    }
+  ],
+  "dicas": [
+    "O que as pessoas bebiam importava mais do que o que respiravam.",
+    "Um mapa revelou o que ninguém via.",
+    "A comparação entre duas companhias de água reforçou a prova."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A causa era o ar de Londres?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A doença era uma infecção bacteriana?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ela se espalha pela água contaminada?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "As mortes estavam espalhadas por toda a cidade de modo uniforme?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O médico fez um mapa das mortes?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os casos se agrupavam em torno de um ponto específico?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Esse ponto era uma bomba de água pública?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A água estava contaminada por esgoto?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Retirar a manivela da bomba foi a medida tomada?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A epidemia já estava diminuindo quando a manivela foi retirada?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O médico foi aplaudido e aceito imediatamente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A bactéria foi aceita como causa na mesma época?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Alguém envenenou a água de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os mortos eram todos do mesmo hospital?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O nome da rua é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Doença súbita e concentrada sugere veneno ou crime.",
+    "Todos acharem que era o ar sugere que o ar era mesmo a causa."
+  ],
+  "tags": [
+    "historia",
+    "cidade"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no surto de cólera de 1854 em Soho (Londres) e na investigação de John Snow, descritos por Wikipedia, London Museum, Britannica e outros. Texto escrito do zero."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 1854, perto da Broad Street, em Soho, Londres, um surto de cólera matou centenas de pessoas em poucos dias.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: 1854 Broad Street cholera outbreak",
+            "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+          },
+          {
+            "titulo": "London Museum: John Snow, Cholera & the Broad Street pump",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+          },
+          {
+            "titulo": "The Clinical Times: John Snow, cholera and the Broad Street pump (1854)",
+            "url": "https://theclinicaltimes.com/landmarks/1854-john-snow-and-the-broad-street-pump"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O médico John Snow mapeou os casos e viu que se agrupavam em torno de uma bomba de água pública.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "London Museum: John Snow, Cholera & the Broad Street pump",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+          },
+          {
+            "titulo": "Britannica: How did John Snow connect a London cholera outbreak to contaminated water in 1854?",
+            "url": "https://www.britannica.com/science/How-did-John-Snow-connect-a-London-cholera-outbreak-to-contaminated-water-in-1854"
+          },
+          {
+            "titulo": "Wikipedia: 1854 Broad Street cholera outbreak",
+            "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A água da bomba estava contaminada por esgoto.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: 1854 Broad Street cholera outbreak",
+            "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+          },
+          {
+            "titulo": "London Museum: John Snow, Cholera & the Broad Street pump",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Snow convenceu as autoridades a retirar a manivela da bomba, e o surto diminuiu, embora já estivesse em queda.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "London Museum: John Snow, Cholera & the Broad Street pump",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+          },
+          {
+            "titulo": "The Clinical Times: John Snow, cholera and the Broad Street pump (1854)",
+            "url": "https://theclinicaltimes.com/landmarks/1854-john-snow-and-the-broad-street-pump"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A maioria dos médicos defendia a teoria do miasma, segundo a qual o ar contaminado causava a doença.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: 1854 Broad Street cholera outbreak",
+            "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+          },
+          {
+            "titulo": "Britannica: How did John Snow connect a London cholera outbreak to contaminated water in 1854?",
+            "url": "https://www.britannica.com/science/How-did-John-Snow-connect-a-London-cholera-outbreak-to-contaminated-water-in-1854"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Snow também comparou duas companhias de água de Londres e mostrou que as casas supridas pela que captava água contaminada do Tâmisa tinham muito mais mortes por cólera.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Tulchinsky (PMC): John Snow, Cholera, the Broad Street Pump",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7150208/"
+          },
+          {
+            "titulo": "Britannica: How did John Snow connect a London cholera outbreak to contaminated water in 1854?",
+            "url": "https://www.britannica.com/science/How-did-John-Snow-connect-a-London-cholera-outbreak-to-contaminated-water-in-1854"
+          },
+          {
+            "titulo": "The Clinical Times: John Snow, cholera and the Broad Street pump (1854)",
+            "url": "https://theclinicaltimes.com/landmarks/1854-john-snow-and-the-broad-street-pump"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A bactéria da cólera só foi aceita como causa décadas depois do surto.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: 1854 Broad Street cholera outbreak",
+            "url": "https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak"
+          },
+          {
+            "titulo": "The Clinical Times: John Snow, cholera and the Broad Street pump (1854)",
+            "url": "https://theclinicaltimes.com/landmarks/1854-john-snow-and-the-broad-street-pump"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "id": "DS-F-0007",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "O deck novo",
+  "enigma": "Depois de passar o fim de semana envernizando o deck de madeira, um homem limpou tudo com panos, amassou-os e jogou numa caixa ao lado da casa. Ele não fuma, não havia nenhuma vela e não passava fiação elétrica por ali. Às três da manhã o deck e parte da casa estavam em chamas.",
+  "solucao": "O verniz era à base de óleo de linhaça. Esse óleo seca por oxidação, uma reação química que libera calor. Espalhado numa superfície, o calor se dissipa, mas panos amassados juntos funcionam como isolante e o calor se acumula até alcançar a temperatura em que o tecido queima. O fogo começa sem chama nem faísca, e leva horas para surgir, por isso só apareceu de madrugada.",
+  "solucao_resumo": "Panos com óleo de linhaça amontoados esquentaram sozinhos até pegar fogo, horas depois.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O fogo começou nos panos usados para passar o verniz."
+    },
+    {
+      "id": "f2",
+      "texto": "O óleo libera calor ao secar, numa reação química."
+    },
+    {
+      "id": "f3",
+      "texto": "Os panos amassados juntos retiveram o calor."
+    },
+    {
+      "id": "f4",
+      "texto": "O fogo apareceu horas depois e sem nenhuma chama externa."
+    }
+  ],
+  "dicas": [
+    "O fogo nasceu do trabalho do dia, mas só apareceu horas depois.",
+    "Algo que ele jogou fora esquentou sozinho.",
+    "O óleo do verniz esquenta ao secar, e os panos amassados guardaram o calor."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém ateou fogo de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A fiação elétrica da casa causou o incêndio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O fogo começou nos panos que ele usou?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O produto usado no deck libera calor ao secar?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Esse calor vem de uma reação química?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Panos amassados juntos retêm mais calor do que panos espalhados?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Foi preciso alguma chama ou faísca para o fogo começar?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O fogo apareceu poucos minutos depois de ele jogar os panos fora?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Um raio atingiu a casa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um vizinho jogou um cigarro?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Se ele tivesse espalhado os panos para secar, o risco seria menor?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A marca do pincel importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O clima quente teve algum papel?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O homem era descuidado com fogo em geral?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Fogo de madrugada sem fonte de calor sugere incêndio criminoso ou curto-circuito."
+  ],
+  "tags": [
+    "casa",
+    "trabalho"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em incêndios reais documentados por bombeiros e na norma de segurança com óleo de linhaça. Casa e personagem inventados."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O óleo de linhaça seca por oxidação, reação química que libera calor, e panos embebidos nele podem pegar fogo sem faísca nem chama externa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ABC News: Officials Warn of Spontaneous Combustion Risk of Linseed Oil",
+            "url": "https://abcnews.com/US/officials-warn-spontaneous-combustion-risk-linseed-oil-common/story?id=40788665"
+          },
+          {
+            "titulo": "East Sussex Fire & Rescue: The Fire Hazards of Linseed Oil",
+            "url": "https://www.esfrs.org/the-fire-hazards-of-linseed-oil"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A combustão espontânea acontece quando os panos ficam amontoados ou em lata fechada, porque o calor não se dissipa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "East Sussex Fire & Rescue: The Fire Hazards of Linseed Oil",
+            "url": "https://www.esfrs.org/the-fire-hazards-of-linseed-oil"
+          },
+          {
+            "titulo": "Fire and Emergency New Zealand: Spontaneous Combustion with Organic Oils (Heads Up 13)",
+            "url": "https://www.fireandemergency.nz/assets/Documents/Heads-up/Heads-Up-013-Spontaneous-Combustion-with-Organic-Oils.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O fogo pode demorar horas para começar depois do uso dos panos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ABC News: Officials Warn of Spontaneous Combustion Risk of Linseed Oil",
+            "url": "https://abcnews.com/US/officials-warn-spontaneous-combustion-risk-linseed-oil-common/story?id=40788665"
+          },
+          {
+            "titulo": "Fire and Emergency New Zealand: Spontaneous Combustion with Organic Oils (Heads Up 13)",
+            "url": "https://www.fireandemergency.nz/assets/Documents/Heads-up/Heads-Up-013-Spontaneous-Combustion-with-Organic-Oils.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Incêndios em casas já foram atribuídos a panos com óleo de linhaça jogados em deck ou lixeira.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CBC News: Spontaneous combustion of oily rag caused house fire (Saskatoon)",
+            "url": "https://www.cbc.ca/news/canada/saskatoon/spontaneous-combustion-of-oily-rag-causes-saskatoon-house-fire-1.6027811"
+          },
+          {
+            "titulo": "ABC News: Officials Warn of Spontaneous Combustion Risk of Linseed Oil",
+            "url": "https://abcnews.com/US/officials-warn-spontaneous-combustion-risk-linseed-oil-common/story?id=40788665"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "id": "DS-D-0008",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "O saguão dançante",
+  "enigma": "Numa noite de sexta-feira de 1981, num hotel novo, dezenas de pessoas dançavam e conversavam no saguão e em dois corredores suspensos, um sobre o outro. De repente, os corredores caíram sobre quem estava embaixo. Não houve terremoto, explosão nem sabotagem. O material era adequado. O que falhou foi uma peça pequena, e a razão estava numa mudança de detalhe que ninguém calculou de novo.",
+  "solucao": "As duas passarelas ficavam uma sobre a outra, penduradas por hastes presas ao teto. O projeto aprovado previa hastes contínuas, que passavam pela passarela de cima e continuavam até a de baixo, de modo que cada passarela era sustentada por seu próprio conjunto de porcas. Na obra, para facilitar a montagem, as hastes foram trocadas por dois conjuntos: um do teto à passarela de cima e outro da passarela de cima à de baixo. A passarela de cima passou a carregar o próprio peso e o da passarela de baixo na mesma conexão, o que praticamente dobrou a carga. Ninguém calculou nem revisou essa mudança a tempo, e a conexão, que mesmo no projeto original já tinha capacidade insuficiente, cedeu sob o peso da festa.",
+  "solucao_resumo": "Uma mudança de obra nas hastes dobrou a carga na conexão da passarela de cima, e ninguém recalculou.",
+  "dificuldade": {
+    "nota": 8,
+    "saltos": 4,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 22
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Duas passarelas suspensas, uma sobre a outra, caíram sobre uma festa."
+    },
+    {
+      "id": "f2",
+      "texto": "A falha começou numa conexão entre a viga e a haste de suspensão."
+    },
+    {
+      "id": "f3",
+      "texto": "O projeto original previa hastes contínuas, mas na obra foram usados dois conjuntos."
+    },
+    {
+      "id": "f4",
+      "texto": "A mudança dobrou a carga na conexão da passarela de cima."
+    },
+    {
+      "id": "f5",
+      "texto": "Ninguém calculou nem revisou a mudança a tempo."
+    }
+  ],
+  "dicas": [
+    "O material não era o problema: o detalhe era.",
+    "Uma decisão tomada para facilitar a montagem mudou o caminho da carga.",
+    "O peso da festa não precisaria ter derrubado a estrutura."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Foi um terremoto ou uma explosão?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Foi sabotagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "As passarelas estavam penduradas do teto?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Uma passarela ficava diretamente sobre a outra?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A falha começou numa conexão?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A conexão ligava a viga da passarela a uma haste?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O projeto aprovado previa hastes contínuas?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A obra usou o mesmo arranjo do projeto?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A mudança fez uma conexão carregar mais peso do que o previsto?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Foi quase o dobro da carga?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A mudança foi recalculada por um engenheiro a tempo?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A conexão original já tinha uma capacidade insuficiente?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O aço usado era de má qualidade?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A festa tinha mais gente do que o limite do prédio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O desabamento teve consequências para a ética da engenharia?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O nome da cidade é necessário para resolver?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Dois corredores que caem sugerem estrutura velha ou mal conservada.",
+    "Uma festa lotada sugere excesso de peso.",
+    "Hotel novo sugere que o material era ruim."
+  ],
+  "tags": [
+    "tecnologia",
+    "cidade",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do Hyatt Regency de Kansas City (1981), investigado pelo NBS (NIST) e descrito pela Wikipedia, Linda Hall Library e EngineerHub. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 17 de julho de 1981, duas passarelas suspensas no átrio do Hyatt Regency de Kansas City desabaram sobre uma festa dançante, matando mais de cem pessoas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Hyatt Regency walkway collapse",
+            "url": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse"
+          },
+          {
+            "titulo": "NIST: Walkway Collapse Kansas City Missouri 1981",
+            "url": "https://www.nist.gov/el/walkway-collapse-kansas-city-missouri-1981"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A causa mais provável foi a capacidade insuficiente das conexões entre as vigas das passarelas e as hastes de suspensão, e a falha começou na passarela do quarto andar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIST: Walkway Collapse Kansas City Missouri 1981",
+            "url": "https://www.nist.gov/el/walkway-collapse-kansas-city-missouri-1981"
+          },
+          {
+            "titulo": "NBS (1982): Investigation of the Kansas City Hyatt Regency Walkways Collapse (NBSIR 82-2465)",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir82-2465.pdf"
+          },
+          {
+            "titulo": "Wikipedia: Hyatt Regency walkway collapse",
+            "url": "https://en.wikipedia.org/wiki/Hyatt_Regency_walkway_collapse"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O projeto aprovado previa hastes contínuas do teto, passando pela passarela do quarto andar até a do segundo, mas na obra foram usados dois conjuntos de hastes.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NBS (1982): Investigation of the Kansas City Hyatt Regency Walkways Collapse (NBSIR 82-2465)",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir82-2465.pdf"
+          },
+          {
+            "titulo": "Linda Hall Library: Hyatt Regency Walkways Collapse",
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hyatt-regency-walkways-collapse/"
+          },
+          {
+            "titulo": "EngineerHub: Hyatt Regency Connection Design Failure",
+            "url": "https://engineerhub.org/hyatt-regency-walkway-collapse-1981"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A mudança fez a conexão do quarto andar suportar também o peso da passarela de baixo, o que praticamente dobrou a carga sobre ela.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NBS (1982): Investigation of the Kansas City Hyatt Regency Walkways Collapse (NBSIR 82-2465)",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir82-2465.pdf"
+          },
+          {
+            "titulo": "EngineerHub: Hyatt Regency Connection Design Failure",
+            "url": "https://engineerhub.org/hyatt-regency-walkway-collapse-1981"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A mudança foi feita num detalhe de obra que ninguém calculou de novo nem revisou a tempo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Linda Hall Library: Hyatt Regency Walkways Collapse",
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hyatt-regency-walkways-collapse/"
+          },
+          {
+            "titulo": "EngineerHub: Hyatt Regency Connection Design Failure",
+            "url": "https://engineerhub.org/hyatt-regency-walkway-collapse-1981"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

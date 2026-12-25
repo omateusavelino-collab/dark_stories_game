@@ -1,0 +1,223 @@
+{
+  "id": "DS-M-0011",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "O ensaio da cápsula",
+  "enigma": "Em 1967, três astronautas treinavam dentro da cápsula, no solo, num ensaio que ninguém considerava perigoso porque o foguete embaixo estava vazio. Em segundos, um incêndio tomou a cabine. Eles morreram sem conseguir sair, embora a escotilha estivesse a poucos centímetros, e não havia equipe de emergência pronta. A investigação mudou a cápsula inteira.",
+  "solucao": "A cabine tinha oxigênio puro pressurizado, a cerca de 16 psi, ligeiramente acima da pressão do ar de fora. Nessas condições, a maioria dos materiais não metálicos queima de forma explosiva, e a cabine estava cheia deles, como náilon e Velcro. Uma faísca elétrica bastou para começar o fogo, que se espalhou em segundos. A escotilha abria para dentro e não podia ser aberta contra o aumento de pressão, então a tripulação não conseguiu sair e morreu pelos gases tóxicos. Como o foguete estava sem combustível, o teste não era considerado perigoso, e o preparo para emergências era fraco. Depois, a NASA trocou a escotilha por uma que abre para fora e revisou o projeto da cápsula.",
+  "solucao_resumo": "Oxigênio puro pressurizado, materiais inflamáveis e uma escotilha que não abria transformaram uma faísca em tragédia num ensaio considerado seguro.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 16
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A cabine tinha oxigênio puro pressurizado."
+    },
+    {
+      "id": "f2",
+      "texto": "Nesse ambiente, materiais comuns queimam quase explosivamente, e uma faísca elétrica bastou."
+    },
+    {
+      "id": "f3",
+      "texto": "A escotilha abria para dentro e não cedia contra a pressão."
+    },
+    {
+      "id": "f4",
+      "texto": "O teste era considerado seguro, e o preparo para emergências era fraco."
+    }
+  ],
+  "dicas": [
+    "O ar da cabine era mais perigoso do que parecia.",
+    "O que devia permitir a saída ficou preso pela própria pressão.",
+    "Um teste 'sem risco' tinha pouca preparação para o risco que existia."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O foguete explodiu?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O foguete estava abastecido?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A cabine tinha uma atmosfera diferente do ar comum?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Era oxigênio quase puro?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Os materiais da cabine queimavam facilmente nesse ar?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Uma faísca elétrica foi a origem provável?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A escotilha abria para fora?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A pressão interna impediu a abertura da escotilha?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A equipe de emergência estava pronta?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Os astronautas morreram por gases tóxicos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O fogo demorou muitos minutos para se espalhar?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A NASA mudou a escotilha depois do acidente?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Foi um ataque ou sabotagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A causa pode ser reduzida a um único erro?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome dos astronautas é necessário para resolver?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um ensaio sem foguete abastecido sugere que não havia risco.",
+    "Três mortos num ensaio sugerem explosão do foguete."
+  ],
+  "tags": [
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real da Apollo 1 (1967), documentado pela NASA, Wikipedia e outros. Texto escrito do zero, sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 27 de janeiro de 1967, durante um ensaio de rotina em solo (o teste 'plugs-out'), um incêndio na cápsula Apollo matou os três astronautas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: 55 Years Ago, Tragedy on the Launch Pad",
+            "url": "https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/"
+          },
+          {
+            "titulo": "Wikipedia: Apollo 1",
+            "url": "https://en.wikipedia.org/wiki/Apollo_1"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O incêndio foi tão rápido que eles não tiveram tempo de abrir as escotilhas, e a causa da morte foram os gases tóxicos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: 55 Years Ago, Tragedy on the Launch Pad",
+            "url": "https://www.nasa.gov/history/55-years-ago-tragedy-on-the-launch-pad/"
+          },
+          {
+            "titulo": "DeadlyCurious: Apollo 1, 17 Seconds on the Launch Pad",
+            "url": "https://deadlycurious.com/articles/apollo-1-fire-1967/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A cabine tinha oxigênio puro pressurizado a cerca de 16 psi, e nessas condições a maioria dos materiais não metálicos queima de forma explosiva.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA SP-350: Apollo Expeditions to the Moon, A Tragic Fire Takes Three Lives",
+            "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-4.html"
+          },
+          {
+            "titulo": "Wikipedia: Apollo 1",
+            "url": "https://en.wikipedia.org/wiki/Apollo_1"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A fonte de ignição foi elétrica, e a cabine tinha material combustível, como náilon e Velcro.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Apollo 1",
+            "url": "https://en.wikipedia.org/wiki/Apollo_1"
+          },
+          {
+            "titulo": "NASA SP-350: Apollo Expeditions to the Moon, A Tragic Fire Takes Three Lives",
+            "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-4.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A escotilha abria para dentro e não podia ser aberta contra a pressão interna, e foi substituída por uma que abre para fora.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Apollo 1",
+            "url": "https://en.wikipedia.org/wiki/Apollo_1"
+          },
+          {
+            "titulo": "NASA SP-350: Apollo Expeditions to the Moon, A Tragic Fire Takes Three Lives",
+            "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-4-4.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O foguete estava sem combustível, então o teste não era considerado perigoso e o preparo para emergências era fraco.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Apollo 1",
+            "url": "https://en.wikipedia.org/wiki/Apollo_1"
+          },
+          {
+            "titulo": "DeadlyCurious: Apollo 1, 17 Seconds on the Launch Pad",
+            "url": "https://deadlycurious.com/articles/apollo-1-fire-1967/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

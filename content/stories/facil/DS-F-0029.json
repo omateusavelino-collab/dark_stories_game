@@ -1,0 +1,196 @@
+{
+  "id": "DS-F-0029",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Batatas da despensa",
+  "enigma": "Uma família jantou batatas assadas que estavam havia semanas num saco perto da janela da despensa, já brotando e com a casca esverdeada em alguns pontos. Elas tinham um leve gosto amargo. Algumas horas depois, vários passaram mal, com dor de barriga, enjoo e dor de cabeça. O resto do jantar estava fresco e foi preparado no mesmo dia.",
+  "solucao": "As batatas ficaram expostas à luz e a um lugar morno, e começaram a produzir clorofila, que deixa a casca verde e é inofensiva, e solanina, uma toxina natural. A solanina se concentra nas partes verdes e nos brotos e dá gosto amargo. O cozimento não a destrói, então assar não adiantou. Os efeitos são principalmente digestivos e podem demorar de 8 a 10 horas, com sinais neurológicos em ingestões grandes. Para evitar, guarde batatas em lugar fresco e escuro, descasque e retire todo o verde e os brotos, e jogue fora as que estiverem muito esverdeadas ou amargas.",
+  "solucao_resumo": "As batatas verdes e brotadas tinham solanina, que o cozimento não destrói.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 9
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A casca verde e os brotos mostravam que a batata ficou exposta à luz."
+    },
+    {
+      "id": "f2",
+      "texto": "Nessa condição a batata produz solanina, uma toxina natural."
+    },
+    {
+      "id": "f3",
+      "texto": "O cozimento não destrói a solanina."
+    },
+    {
+      "id": "f4",
+      "texto": "Os sintomas podem demorar horas e são principalmente digestivos."
+    }
+  ],
+  "dicas": [
+    "O que parecia só 'batata velha' era o problema.",
+    "A luz e o tempo na despensa mudaram a batata.",
+    "A toxina da batata verde aguenta o forno."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O resto do jantar estava estragado?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O verde na casca da batata era um sinal de alerta?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A batata ficou exposta à luz durante o armazenamento?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A batata produziu uma toxina natural?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Essa toxina é a solanina?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Assar bem a batata destruiria a toxina?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os sintomas apareceram na hora em que comeram?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Os efeitos foram principalmente digestivos?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Alguém colocou veneno na comida?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A água usada no preparo estava contaminada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O gosto amargo tinha alguma relação com o problema?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A cor verde da batata é, em si, o veneno?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Descascar e tirar todo o verde e os brotos reduziria o risco?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Toda batata esverdeada causa doença grave?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O tipo de tempero usado importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Várias pessoas doentes depois de um jantar sugerem carne estragada ou bactéria."
+  ],
+  "tags": [
+    "comida",
+    "casa",
+    "familia"
+  ],
+  "mecanismo": "tempo_e_ordem",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em informações da Britannica, do MedlinePlus e do USDA FSIS sobre batata verde e solanina. Família e cena inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Batatas guardadas em lugar claro e quente produzem clorofila (verde, inofensiva) e solanina, uma toxina natural, e brotam.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Are green potatoes dangerous to eat?",
+            "url": "https://www.britannica.com/story/are-green-potatoes-dangerous-to-eat"
+          },
+          {
+            "titulo": "USDA FSIS: Are green potatoes dangerous?",
+            "url": "https://ask.fsis.usda.gov/article/Are-green-potatoes-dangerous"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A solanina se concentra nas partes verdes e nos brotos, e dá gosto amargo à batata.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Are green potatoes dangerous to eat?",
+            "url": "https://www.britannica.com/story/are-green-potatoes-dangerous-to-eat"
+          },
+          {
+            "titulo": "MedlinePlus: Potato plant poisoning, green tubers and sprouts",
+            "url": "https://medlineplus.gov/ency/article/002875.htm"
+          },
+          {
+            "titulo": "USDA FSIS: Are green potatoes dangerous?",
+            "url": "https://ask.fsis.usda.gov/article/Are-green-potatoes-dangerous"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O cozimento não destrói a solanina, por isso é preciso remover todo o verde e os brotos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Are green potatoes dangerous to eat?",
+            "url": "https://www.britannica.com/story/are-green-potatoes-dangerous-to-eat"
+          },
+          {
+            "titulo": "USDA FSIS: Are green potatoes dangerous?",
+            "url": "https://ask.fsis.usda.gov/article/Are-green-potatoes-dangerous"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os efeitos são principalmente digestivos (dor de barriga, enjoo, vômito, diarreia) e dor de cabeça, muitas vezes demorando de 8 a 10 horas, e grandes ingestões podem afetar o sistema nervoso.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "MedlinePlus: Potato plant poisoning, green tubers and sprouts",
+            "url": "https://medlineplus.gov/ency/article/002875.htm"
+          },
+          {
+            "titulo": "Britannica: Are green potatoes dangerous to eat?",
+            "url": "https://www.britannica.com/story/are-green-potatoes-dangerous-to-eat"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

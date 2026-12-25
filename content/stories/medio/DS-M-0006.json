@@ -1,0 +1,242 @@
+{
+  "id": "DS-M-0006",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "As mãos dos doutores",
+  "enigma": "Numa maternidade de Viena, em 1847, as mulheres atendidas por médicos e estudantes morriam duas ou três vezes mais do que as atendidas por parteiras na ala ao lado, de resto idêntica. Ninguém sabia por quê, e a maioria achava que a causa era o ar. Um assistente notou que os estudantes vinham direto de outra sala do hospital. Depois de uma ordem simples, a mortalidade caiu muito, mas ele foi ridicularizado pelos colegas.",
+  "solucao": "O problema era o próprio médico. Os estudantes e médicos da primeira ala vinham direto da sala de dissecação de cadáveres e examinavam as parturientes sem lavar as mãos, e levavam a infecção das mães que morreram para as saudáveis. As parteiras da outra ala não faziam autópsias. Ignaz Semmelweis mandou lavar as mãos com solução de cal clorada antes de cada exame, e a mortalidade caiu de forma drástica. Os colegas rejeitaram a ideia, em parte porque ele não tinha explicação teórica e a teoria dos germes ainda não existia, e em parte porque se ofenderam com a sugestão de que eles próprios transmitiam a doença. Só depois da morte dele, com Pasteur e Lister, o que ele viu foi aceito.",
+  "solucao_resumo": "Os médicos levavam a infecção nas mãos, vinda dos cadáveres; lavar as mãos salvou vidas, mas a ideia foi recusada.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 16
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A diferença entre as alas: médicos e estudantes de um lado, parteiras do outro."
+    },
+    {
+      "id": "f2",
+      "texto": "Os estudantes vinham da sala de dissecação e levavam a infecção nas mãos."
+    },
+    {
+      "id": "f3",
+      "texto": "Lavar as mãos com cal clorada derrubou a mortalidade."
+    },
+    {
+      "id": "f4",
+      "texto": "Os colegas rejeitaram a ideia, sem teoria dos germes e ofendidos pela sugestão."
+    }
+  ],
+  "dicas": [
+    "A diferença entre as alas era quem atendia, e não o prédio.",
+    "O que os estudantes faziam antes de ir para a maternidade importava.",
+    "Uma solução para lavar as mãos reduziu as mortes, mas ninguém queria acreditar."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "As duas alas eram diferentes em ar, prédio ou comida?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A ala com mais mortes era a atendida por médicos e estudantes?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "As parteiras atendiam em condições muito diferentes das dos médicos?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Os estudantes vinham de um lugar do hospital onde lidavam com mortos?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Os estudantes transmitiam a doença sem saber?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Lavar as mãos foi a medida que reduziu as mortes?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A solução usada para lavar as mãos tinha cal clorada?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os colegas aceitaram a ideia logo?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Naquela época já se conhecia a teoria dos germes?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A causa das mortes era um veneno colocado na comida?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Era uma epidemia que vinha de fora do hospital?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A ideia só foi aceita depois da morte do médico que a propôs?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O ar ruim do hospital era a causa real?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O mau cheiro dos cadáveres teve alguma relação com a doença?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do hospital é necessário para resolver?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Duas alas parecidas com mortalidade diferente sugerem ar, comida ou prédio.",
+    "Um médico ridicularizado sugere uma ideia absurda, e não uma ideia correta."
+  ],
+  "tags": [
+    "historia",
+    "cidade"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada na história de Ignaz Semmelweis em Viena (1847), descrita por Wikipedia, Britannica, Science History Institute e artigo da Cureus. Texto escrito do zero."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Na primeira clínica obstétrica do Hospital Geral de Viena, a mortalidade por febre puerperal era duas ou três vezes maior entre as mulheres atendidas por médicos e estudantes do que entre as atendidas por parteiras.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Ignaz Semmelweis",
+            "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+          },
+          {
+            "titulo": "Britannica: Ignaz Semmelweis",
+            "url": "https://www.britannica.com/biography/Ignaz-Semmelweis"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Semmelweis concluiu que os estudantes, que vinham direto da sala de dissecação, levavam a infecção das mães que morreram para as saudáveis.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Ignaz Semmelweis",
+            "url": "https://www.britannica.com/biography/Ignaz-Semmelweis"
+          },
+          {
+            "titulo": "Science History Institute: Ignaz Semmelweis",
+            "url": "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 1847, ele passou a exigir que as mãos fossem lavadas com solução de cal clorada antes de cada exame.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Ignaz Semmelweis",
+            "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+          },
+          {
+            "titulo": "Britannica: Ignaz Semmelweis",
+            "url": "https://www.britannica.com/biography/Ignaz-Semmelweis"
+          },
+          {
+            "titulo": "Cureus (PMC): Pioneering Hand Hygiene, Ignaz Semmelweis and the Fight Against Puerperal Fever",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11568873/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A mortalidade por febre puerperal caiu de forma drástica depois dessa medida.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Ignaz Semmelweis",
+            "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+          },
+          {
+            "titulo": "Cureus (PMC): Pioneering Hand Hygiene, Ignaz Semmelweis and the Fight Against Puerperal Fever",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11568873/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A ideia foi rejeitada pelos colegas: ele não tinha uma explicação teórica e alguns se ofenderam com a sugestão de lavar as mãos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Ignaz Semmelweis",
+            "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+          },
+          {
+            "titulo": "Science History Institute: Ignaz Semmelweis",
+            "url": "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Seus achados só foram aceitos depois de sua morte, quando a teoria dos germes de Pasteur e as técnicas antissépticas de Lister deram uma explicação científica.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Ignaz Semmelweis",
+            "url": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis"
+          },
+          {
+            "titulo": "Cureus (PMC): Pioneering Hand Hygiene, Ignaz Semmelweis and the Fight Against Puerperal Fever",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11568873/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Na época, a explicação mais aceita para a febre puerperal era a de que o 'ar ruim' (miasma) causava a doença.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Science History Institute: Ignaz Semmelweis",
+            "url": "https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/"
+          },
+          {
+            "titulo": "Britannica: Ignaz Semmelweis",
+            "url": "https://www.britannica.com/biography/Ignaz-Semmelweis"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mecanismos": [
+    { "id": "suposicao_falsa",      "nome": "Suposição falsa",        "desc": "O leitor assume algo que o texto nunca afirmou." },
+    { "id": "ponto_de_vista",       "nome": "Ponto de vista oculto",  "desc": "Quem narra ou quem age não é quem parece." },
+    { "id": "objeto_uso_inesperado","nome": "Objeto em uso inesperado","desc": "Um objeto comum cumpre papel incomum." },
+    { "id": "lugar_ou_escala",      "nome": "Lugar ou escala",        "desc": "O cenário real é outro (cabine, mar, hospital, espaço...)." },
+    { "id": "tempo_e_ordem",        "nome": "Tempo e ordem",          "desc": "A ordem dos eventos não é a que se supõe." },
+    { "id": "cadeia_causal",        "nome": "Cadeia causal longa",    "desc": "Uma consequência improvável decorre de vários passos." },
+    { "id": "engano_deliberado",    "nome": "Engano deliberado",      "desc": "Alguém planejou que a cena parecesse outra coisa." }
+  ],
+  "avisos_de_conteudo": ["morte","violencia","crime","suicidio_mencionado","sangue","doenca","crianca_em_risco"],
+  "tags_exemplo": ["mar","floresta","cidade","casa","trabalho","familia","tecnologia","historia","animais","viagem"]
+}

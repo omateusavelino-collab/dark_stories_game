@@ -1,0 +1,155 @@
+{
+  "id": "DS-F-0026",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Louça na tempestade",
+  "enigma": "Durante uma forte tempestade, uma mulher lavava a louça na cozinha, com portas e janelas fechadas. Um raio caiu perto da casa, e ela foi jogada para trás, com os braços formigando e marcas de queimadura nas mãos. Nenhuma tomada, aparelho elétrico ou telefone estava em uso, e a casa não pegou fogo.",
+  "solucao": "O raio atingiu o chão ou uma rede perto da casa, e a corrente viajou pelo encanamento até a torneira. Como ela estava com as mãos na água, a corrente passou por ela. Segundo o CDC e o Serviço Meteorológico dos EUA, o raio pode entrar numa construção por fios ou canos que vêm de fora, ou pelo solo, e percorrer a eletricidade, o telefone e o encanamento. Por isso, com trovões, não se deve tomar banho, lavar louça nem ter contato com a água da casa. A casa continua sendo um abrigo seguro, desde que se evitem esses contatos.",
+  "solucao_resumo": "O raio viajou pelo encanamento e passou por ela, que tinha as mãos na água.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 8
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A corrente do raio chegou à casa pelo encanamento."
+    },
+    {
+      "id": "f2",
+      "texto": "A água e a torneira que ela tocava conduziram a corrente."
+    },
+    {
+      "id": "f3",
+      "texto": "A regra é evitar banho, louça e torneira durante trovões."
+    },
+    {
+      "id": "f4",
+      "texto": "O raio não precisou atingir a casa em cheio."
+    }
+  ],
+  "dicas": [
+    "O perigo não veio pela porta nem pela janela.",
+    "Havia algo na cozinha ligando a casa ao exterior.",
+    "O raio percorreu os canos até a torneira."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O raio atingiu a casa diretamente?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A corrente chegou até ela por algo que vem de fora da casa?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Os canos de água foram um caminho da corrente?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ela estava em contato com a água no momento do acidente?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A água conduziu a corrente até as mãos dela?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Evitar contato com água durante a tempestade teria evitado o acidente?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Seria seguro tomar banho durante a tempestade?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Um aparelho ligado na tomada causou o choque?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela estava falando ao telefone?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A fiação da casa estava mal instalada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A casa pegou fogo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Estar dentro de casa é mais seguro do que estar na rua durante uma tempestade?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A tempestade foi a única condição necessária para o acidente?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A cor dos azulejos da cozinha importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Choque dentro de casa sugere problema na fiação ou aparelho ligado."
+  ],
+  "tags": [
+    "casa",
+    "tecnologia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em orientações do CDC e do Serviço Meteorológico dos EUA sobre raios dentro de casa. Mulher e cena inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O raio pode entrar numa construção por atingimento direto, por fios ou canos que vêm de fora ou pelo solo, e dentro dela viaja pelo encanamento, pelo sistema elétrico e por aparelhos ligados a fios, causando lesões.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CDC: Safety Guidelines, Lightning",
+            "url": "https://www.cdc.gov/lightning/safety/index.html"
+          },
+          {
+            "titulo": "National Weather Service: Lightning Indoors",
+            "url": "https://www.weather.gov/safety/lightning-indoors"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Durante uma tempestade com trovões não se deve tomar banho, lavar louça nem ter contato com água, porque o raio pode percorrer o encanamento do prédio.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CDC: Safety Guidelines, Lightning",
+            "url": "https://www.cdc.gov/lightning/safety/index.html"
+          },
+          {
+            "titulo": "CDC: Protect Yourself from Lightning (Natural Disasters)",
+            "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/protect-yourself-from-lightning.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

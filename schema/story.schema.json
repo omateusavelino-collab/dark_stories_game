@@ -1,0 +1,292 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "dark-stories/story.schema.json",
+  "title": "Dark Story",
+  "type": "object",
+  "required": [
+    "id",
+    "nivel",
+    "titulo",
+    "enigma",
+    "solucao",
+    "solucao_resumo",
+    "dificuldade",
+    "fatos_chave",
+    "dicas",
+    "perguntas_canonicas",
+    "tags",
+    "aviso_conteudo",
+    "origem",
+    "status",
+    "idioma",
+    "verificacao"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^DS-(F|M|D)-[0-9]{4}$"
+    },
+    "idioma": {
+      "type": "string",
+      "const": "pt-BR"
+    },
+    "nivel": {
+      "enum": [
+        "facil",
+        "medio",
+        "dificil"
+      ]
+    },
+    "titulo": {
+      "type": "string",
+      "minLength": 3
+    },
+    "enigma": {
+      "type": "string",
+      "minLength": 30,
+      "description": "O que o jogador lê. Nunca contém a solução."
+    },
+    "solucao": {
+      "type": "string",
+      "minLength": 60,
+      "description": "História completa, revelada no fim."
+    },
+    "solucao_resumo": {
+      "type": "string",
+      "description": "Uma frase. Usada pelo Mestre (IA ou humano) para conferir a resposta do jogador."
+    },
+    "dificuldade": {
+      "type": "object",
+      "required": [
+        "nota",
+        "saltos",
+        "pistas_falsas",
+        "conhecimento_externo",
+        "tempo_estimado_min"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "nota": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10
+        },
+        "saltos": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6,
+          "description": "Quantas inferências não óbvias separam o enigma da solução."
+        },
+        "pistas_falsas": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 4
+        },
+        "conhecimento_externo": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3,
+          "description": "0 = nenhum; 3 = exige saber algo técnico/cultural específico."
+        },
+        "tempo_estimado_min": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 60
+        }
+      }
+    },
+    "fatos_chave": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "texto"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^f[0-9]+$"
+          },
+          "texto": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Checklist da solução. O jogo vence quando o jogador cobre todos (ou o mínimo definido em regras)."
+    },
+    "dicas": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "string"
+      },
+      "description": "Escada: 1 direção, 2 fato-chave, 3 metade da solução."
+    },
+    "perguntas_canonicas": {
+      "type": "array",
+      "minItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "pergunta",
+          "resposta"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "pergunta": {
+            "type": "string"
+          },
+          "resposta": {
+            "enum": [
+              "sim",
+              "nao",
+              "irrelevante",
+              "parcial"
+            ]
+          },
+          "revela": {
+            "type": "string",
+            "pattern": "^f[0-9]+$",
+            "description": "Fato-chave desbloqueado por esta pergunta."
+          }
+        }
+      },
+      "description": "Banco para o modo solo offline (sem IA). Mínimo 12, sendo ao menos 4 iscas (sem 'revela') e 3 tipos de resposta diferentes."
+    },
+    "pistas_falsas": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "mecanismo": {
+      "type": "string",
+      "description": "Id de content/taxonomy.json. O 'truque' narrativo do enigma."
+    },
+    "aviso_conteudo": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "origem": {
+      "type": "object",
+      "required": [
+        "tipo",
+        "nota"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "tipo": {
+          "enum": [
+            "original",
+            "folclore_reescrito",
+            "inspirado"
+          ]
+        },
+        "nota": {
+          "type": "string",
+          "description": "Como foi escrito. Nunca copiar texto de livros, cartas ou sites."
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "rascunho",
+        "em_revisao",
+        "publicado",
+        "reprovado"
+      ]
+    },
+    "versao": {
+      "type": "integer",
+      "minimum": 1,
+      "default": 1
+    },
+    "verificacao": {
+      "type": "object",
+      "required": [
+        "base",
+        "afirmacoes"
+      ],
+      "additionalProperties": false,
+      "description": "Prova de que a solução não depende de mito. Obrigatória em toda história.",
+      "properties": {
+        "base": {
+          "enum": [
+            "fato_real",
+            "ficcao_plausivel"
+          ],
+          "description": "fato_real: a solução usa um fato do mundo (técnico, histórico, científico). ficcao_plausivel: situação inventada, sem alegação factual."
+        },
+        "motivo_reprovacao": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "afirmacoes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "texto",
+              "resultado",
+              "fontes",
+              "verificado_em"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "texto": {
+                "type": "string"
+              },
+              "resultado": {
+                "enum": [
+                  "confirmado",
+                  "mito",
+                  "incerto"
+                ]
+              },
+              "fontes": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "titulo",
+                    "url"
+                  ],
+                  "properties": {
+                    "titulo": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "verificado_em": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                "description": "Data em que as fontes foram ABERTAS e lidas, e não só listadas numa busca."
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

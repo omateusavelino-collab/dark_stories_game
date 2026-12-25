@@ -1,0 +1,181 @@
+{
+  "id": "DS-F-0022",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Perto da areia",
+  "enigma": "Numa manhã de sol, com ondas pequenas e águas aparentemente calmas, dois nadadores experientes entraram na água perto da areia e foram levados para longe. Um deles tentou voltar nadando com toda a força, em linha reta para a praia, e se afogou exausto. Não houve tubarão, tempestade, mal súbito nem cãibra. O outro, que ficou boiando, foi resgatado vivo.",
+  "solucao": "Havia uma corrente de retorno, um canal estreito de água que corre da praia para além da arrebentação. Ela não puxa ninguém para baixo, mas leva para longe da areia, numa velocidade que chega a superar a de um nadador olímpico, e pode se formar em dias de sol e ondas pequenas. O nadador que tentou voltar reto, contra a corrente, se esgotou e se afogou. O que boiou e ficou calmo poupou energia até ser resgatado. A saída correta é nadar paralelo à praia até sair da corrente e só então voltar em diagonal, ou boiar e acenar por ajuda. E quem vê alguém na corrente deve chamar o salva-vidas e jogar algo que flutue, sem entrar na água.",
+  "solucao_resumo": "Uma corrente de retorno levou os dois para longe da praia, e nadar direto contra ela esgotou um deles.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 9
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Havia uma corrente de retorno levando-os para longe da praia."
+    },
+    {
+      "id": "f2",
+      "texto": "Ela puxa para o mar, não para baixo, e é mais rápida do que um nadador."
+    },
+    {
+      "id": "f3",
+      "texto": "Nadar direto contra a corrente cansa até a exaustão."
+    },
+    {
+      "id": "f4",
+      "texto": "Boiar e manter a calma, ou nadar paralelo à praia, é a saída certa."
+    }
+  ],
+  "dicas": [
+    "O perigo não estava nas ondas, e sim na água que se movia por baixo delas.",
+    "O nadador que se afogou fez o contrário do que a calma recomenda.",
+    "Uma corrente os levou para longe da areia, e o esforço direto contra ela o esgotou."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Um tubarão atacou os nadadores?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Algum deles teve uma cãibra?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma corrente no mar teve papel no acidente?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A corrente leva a pessoa para longe da costa?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ela puxa a pessoa para o fundo?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Ela pode ser mais rápida do que um bom nadador?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Nadar direto contra ela cansa até a exaustão?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O nadador que se afogou tentou voltar em linha reta?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Boiar e manter a calma foi o que salvou o outro?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Nadar paralelo à praia também sai da corrente?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O mar estava com ondas enormes e tempestade?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Esse tipo de corrente só aparece em dias de mau tempo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A corrente foi a única causa do afogamento?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "Eles tinham bebido antes?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A idade deles importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Nadadores experientes que morrem perto da areia sugerem cãibra, mal súbito ou animal marinho."
+  ],
+  "tags": [
+    "mar",
+    "viagem"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em orientações da NOAA sobre correntes de retorno. Nadadores e cena inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Correntes de retorno são canais estreitos de água que correm da praia para além da arrebentação, com velocidade de até 8 pés por segundo (cerca de 2,4 m/s), mais rápidas que um nadador olímpico.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NOAA National Ocean Service: What is a rip current?",
+            "url": "https://oceanservice.noaa.gov/facts/ripcurrent.html"
+          },
+          {
+            "titulo": "NOAA Ocean Today: Rip Current Survival Guide",
+            "url": "https://oceantoday.noaa.gov/ripcurrentfeature/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A corrente não puxa a pessoa para baixo, e sim para longe da praia, e pode ocorrer em dias de sol com ondas de 60 a 90 cm.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NOAA National Hurricane Center: Survive a Rip Current",
+            "url": "https://www.nhc.noaa.gov/mobile/rip-currents/survive.html"
+          },
+          {
+            "titulo": "NOAA Ocean Today: Rip Current Survival Guide",
+            "url": "https://oceantoday.noaa.gov/ripcurrentfeature/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Nadadores em pânico costumam nadar direto de volta à praia e podem se afogar de cansaço, e a saída é nadar paralelo à praia e depois voltar em diagonal, ou boiar e acenar por ajuda.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NOAA National Ocean Service: What is a rip current?",
+            "url": "https://oceanservice.noaa.gov/facts/ripcurrent.html"
+          },
+          {
+            "titulo": "NOAA National Hurricane Center: Survive a Rip Current",
+            "url": "https://www.nhc.noaa.gov/mobile/rip-currents/survive.html"
+          },
+          {
+            "titulo": "NOAA National Ocean Service Education: Rip Currents",
+            "url": "https://oceanservice.noaa.gov/education/tutorial_currents/media/supp_cur03d.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "DS-F-0016",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "A rua que virou rio",
+  "enigma": "Numa tarde de janeiro, num bairro portuário, vinte e uma pessoas morreram quase ao mesmo tempo numa rua, num dia mais quente que os anteriores. Não houve ataque, incêndio nem terremoto. Muitas morreram sufocadas, presas ao chão e às paredes, e os socorristas tiveram dificuldade até para chegar até elas. Por décadas, os moradores disseram que a rua ainda cheirava a doce nos dias de calor.",
+  "solucao": "Um tanque enorme, com cerca de 2,3 milhões de galões de melaço, se rompeu. O melaço é denso e viscoso, e a onda dele correu pelas ruas a cerca de 56 km/h (35 milhas por hora, segundo a estimativa), mais rápido do que uma pessoa corre. Ele derrubou prédios, amassou trilhos e prendeu as pessoas, que sufocaram. Quanto mais se debatiam, mais ficavam presas. O tanque tinha sido construído às pressas e já vazava e fazia ruídos. É o desastre conhecido como a Grande Inundação de Melaço de Boston, em 1919: 21 mortos e cerca de 150 feridos.",
+  "solucao_resumo": "Um tanque de melaço se rompeu e a onda espessa sufocou e prendeu as pessoas na rua.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 9
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Um enorme tanque de armazenamento se rompeu."
+    },
+    {
+      "id": "f2",
+      "texto": "O tanque guardava melaço, um líquido denso e doce."
+    },
+    {
+      "id": "f3",
+      "texto": "Uma onda desse líquido percorreu as ruas em alta velocidade."
+    },
+    {
+      "id": "f4",
+      "texto": "O líquido era tão espesso que prendia as pessoas e dificultava o resgate."
+    }
+  ],
+  "dicas": [
+    "Pense em algo muito grande que estava guardado perto da rua.",
+    "O que escorreu era doce e espesso.",
+    "Um tanque cheio de melaço se rompeu."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Foi um ataque ou uma explosão provocada por alguém?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve incêndio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Algo grande se rompeu?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Era um tanque de armazenamento?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O tanque guardava um líquido?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O líquido era melaço?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Uma onda atingiu as ruas em alta velocidade?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A onda foi mais rápida do que uma pessoa correndo?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Quem ficava preso tinha dificuldade para se mover?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Muitas vítimas morreram sufocadas pelo líquido?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O tanque tinha problemas conhecidos, como vazamentos e ruídos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A cidade onde isso aconteceu fica na Europa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O desastre aconteceu há mais de cem anos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O frio do inverno teve alguma participação no desastre?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do bairro é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Muitos mortos numa rua sugerem ataque ou explosão de bomba, mas foi um acidente industrial."
+  ],
+  "tags": [
+    "historia",
+    "cidade",
+    "trabalho"
+  ],
+  "mecanismo": "lugar_ou_escala",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada num acidente histórico real (Boston, 15 de janeiro de 1919), documentado pela Britannica, pela Wikipedia e pela New England Historical Society. Texto escrito do zero, sem nomes de vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 15 de janeiro de 1919, um tanque de armazenamento com cerca de 2,3 milhões de galões de melaço se rompeu no bairro North End, em Boston, e a onda de melaço correu pelas ruas a cerca de 35 milhas por hora (estimativa), matando 21 pessoas e ferindo cerca de 150.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Great Molasses Flood",
+            "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+          },
+          {
+            "titulo": "Britannica: Great Molasses Flood",
+            "url": "https://www.britannica.com/topic/Great-Molasses-Flood"
+          },
+          {
+            "titulo": "New England Historical Society: The Great Boston Molasses Flood of 1919",
+            "url": "https://newenglandhistoricalsociety.com/great-boston-molasses-disaster-1919/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O melaço dificultou o resgate e muitas vítimas morreram sufocadas, presas pelo líquido espesso, e quanto mais se debatiam, mais ficavam presas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Great Molasses Flood",
+            "url": "https://www.britannica.com/topic/Great-Molasses-Flood"
+          },
+          {
+            "titulo": "New England Historical Society: The Great Boston Molasses Flood of 1919",
+            "url": "https://newenglandhistoricalsociety.com/great-boston-molasses-disaster-1919/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O tanque, construído em 1915, já dava sinais de problemas antes do desastre (vazamentos e ruídos, segundo a Britannica; tremores e gemidos, segundo a New England Historical Society).",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Great Molasses Flood",
+            "url": "https://www.britannica.com/topic/Great-Molasses-Flood"
+          },
+          {
+            "titulo": "New England Historical Society: The Great Boston Molasses Flood of 1919",
+            "url": "https://newenglandhistoricalsociety.com/great-boston-molasses-disaster-1919/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

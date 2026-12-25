@@ -1,0 +1,232 @@
+{
+  "id": "DS-M-0010",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "A convenção do hotel",
+  "enigma": "Em 1976, depois de uma convenção de veteranos num grande hotel, dezenas de participantes morreram de uma pneumonia misteriosa. Os testes para vírus e bactérias conhecidos deram negativo, e ela não se transmitia de um doente a outro. Quem esteve no hotel, mesmo sem ser veterano, também adoeceu. Meses depois, um microbiologista isolou um micróbio novo, que vinha de um equipamento do prédio, e a doença ganhou o nome do evento.",
+  "solucao": "A causa era uma bactéria nova, a Legionella pneumophila. Ela se multiplicava no sistema de ar-condicionado do hotel, na torre de resfriamento, e se espalhava pelo prédio na forma de névoa que as pessoas respiravam. Por isso a doença não passava de pessoa para pessoa e atingia também quem estava no hotel sem ser da convenção. Os testes feitos na época procuravam germes conhecidos e deram negativo. Meses depois, um microbiologista do CDC revisitou as culturas, isolou a bactéria e a batizou com o nome do evento. O caso levou a novas regras para os sistemas de climatização do mundo todo.",
+  "solucao_resumo": "Uma bactéria nova crescia na torre do ar-condicionado do hotel e era respirada em forma de névoa; a doença ficou com o nome da convenção.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Uma bactéria nova causou a pneumonia."
+    },
+    {
+      "id": "f2",
+      "texto": "Ela crescia no sistema de ar-condicionado do hotel."
+    },
+    {
+      "id": "f3",
+      "texto": "Espalhava-se por névoa respirada, e não de pessoa para pessoa."
+    },
+    {
+      "id": "f4",
+      "texto": "Foi achada meses depois, e a doença ficou com o nome do evento."
+    }
+  ],
+  "dicas": [
+    "A causa estava no prédio, e não nas pessoas.",
+    "Os testes procuravam germes que já eram conhecidos.",
+    "Algo que esfria o ar também alimentou os germes."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A doença passava de uma pessoa para outra?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Uma bactéria desconhecida era a causa?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Era uma bactéria que os médicos ainda não conheciam?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A fonte estava dentro do hotel?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O sistema de ar-condicionado teve papel?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A bactéria se espalhou como névoa que as pessoas respiravam?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Pessoas que não eram da convenção também adoeceram?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os testes da época para germes conhecidos deram negativo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A bactéria foi isolada depois de meses?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A doença recebeu o nome do evento?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Foi um envenenamento de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A comida da convenção foi a causa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A doença foi no início confundida com infarto ou gripe suína?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O hotel foi a única fonte possível dessa bactéria no mundo?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do hotel é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Muitos mortos num mesmo evento sugerem comida ou bebida contaminada.",
+    "Testes negativos sugerem que não havia germe, e sim veneno."
+  ],
+  "tags": [
+    "historia",
+    "cidade"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no surto de 1976 na Filadélfia, descrito por Wikipedia, CDC Museum, Encyclopedia of Greater Philadelphia e The Conversation. Não usa nomes de vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em julho de 1976, depois de uma convenção da Legião Americana num hotel da Filadélfia, dezenas de participantes morreram de uma pneumonia misteriosa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: 1976 Philadelphia Legionnaires' disease outbreak",
+            "url": "https://en.wikipedia.org/wiki/1976_Philadelphia_Legionnaires%27_disease_outbreak"
+          },
+          {
+            "titulo": "CDC Museum: Legionnaires' Disease",
+            "url": "https://www.cdc.gov/museum/online/story-of-cdc/legionnaires/index.html"
+          },
+          {
+            "titulo": "Encyclopedia of Greater Philadelphia: Legionnaires' Disease",
+            "url": "https://philadelphiaencyclopedia.org/essays/legionnaires-disease/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os testes para vírus, bactérias e fungos conhecidos deram negativo, e a doença não passava de pessoa para pessoa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Encyclopedia of Greater Philadelphia: Legionnaires' Disease",
+            "url": "https://philadelphiaencyclopedia.org/essays/legionnaires-disease/"
+          },
+          {
+            "titulo": "The Conversation: Legionnaires' disease outbreak in Philadelphia in 1976",
+            "url": "https://theconversation.com/legionnaires-disease-outbreak-in-philadelphia-in-1976-was-mysterious-and-deadly-50-years-later-scientists-know-the-cause-but-outbreaks-continue-284150"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Meses depois, um microbiologista do CDC isolou uma bactéria nova, que foi chamada de Legionella pneumophila.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CDC Museum: Legionnaires' Disease",
+            "url": "https://www.cdc.gov/museum/online/story-of-cdc/legionnaires/index.html"
+          },
+          {
+            "titulo": "The Conversation: Legionnaires' disease outbreak in Philadelphia in 1976",
+            "url": "https://theconversation.com/legionnaires-disease-outbreak-in-philadelphia-in-1976-was-mysterious-and-deadly-50-years-later-scientists-know-the-cause-but-outbreaks-continue-284150"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A bactéria crescia no sistema de ar-condicionado do hotel (torre de resfriamento) e se espalhava na forma de névoa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: 1976 Philadelphia Legionnaires' disease outbreak",
+            "url": "https://en.wikipedia.org/wiki/1976_Philadelphia_Legionnaires%27_disease_outbreak"
+          },
+          {
+            "titulo": "CDC Museum: Legionnaires' Disease",
+            "url": "https://www.cdc.gov/museum/online/story-of-cdc/legionnaires/index.html"
+          },
+          {
+            "titulo": "Wikipedia: Legionnaires' disease",
+            "url": "https://en.wikipedia.org/wiki/Legionnaires%27_disease"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Pessoas que estiveram no hotel, mesmo sem ser da convenção, também adoeceram.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: 1976 Philadelphia Legionnaires' disease outbreak",
+            "url": "https://en.wikipedia.org/wiki/1976_Philadelphia_Legionnaires%27_disease_outbreak"
+          },
+          {
+            "titulo": "Encyclopedia of Greater Philadelphia: Legionnaires' Disease",
+            "url": "https://philadelphiaencyclopedia.org/essays/legionnaires-disease/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A doença ganhou o nome da convenção, e o caso levou a novas regras para sistemas de climatização.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: 1976 Philadelphia Legionnaires' disease outbreak",
+            "url": "https://en.wikipedia.org/wiki/1976_Philadelphia_Legionnaires%27_disease_outbreak"
+          },
+          {
+            "titulo": "CDC Museum: Legionnaires' Disease",
+            "url": "https://www.cdc.gov/museum/online/story-of-cdc/legionnaires/index.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,284 @@
+{
+  "id": "DS-D-0003",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "A noite sem vento",
+  "enigma": "Numa noite de agosto de 1986, em vilarejos ao redor de um lago de cratera nas montanhas de Camarões, pessoas e animais morreram dormindo ou trabalhando, em poucos segundos, até a vários quilômetros de distância. Os corpos não tinham ferimentos, queimaduras nem sinais de luta. Não houve incêndio, enchente nem erupção de lava. Moradores de lugares mais altos acordaram e encontraram um silêncio de morte, e o lago, antes azul, estava avermelhado, com árvores derrubadas nas margens.",
+  "solucao": "O lago ocupa uma cratera vulcânica, e há muito tempo recebia, pelo fundo, dióxido de carbono (CO2) de origem magmática, que se acumulava dissolvido nas águas profundas, como o gás numa garrafa fechada. Algo que nunca foi determinado, talvez um deslizamento de terra, fez a água profunda subir. Com a queda da pressão, o gás efervesceu e foi liberado numa nuvem enorme, uma erupção límnica. O CO2 é mais pesado que o ar, então a nuvem desceu pelos vales como uma avalanche invisível e deslocou o oxigênio. Quem estava no caminho perdeu a consciência em segundos e morreu asfixiado, sem sinal de luta, junto com milhares de animais. A água funda, rica em ferro, subiu e deixou o lago avermelhado. Hoje, um tubo de degaseificação instalado em 2001 libera o gás aos poucos e reduziu muito o risco.",
+  "solucao_resumo": "Um lago de cratera liberou de uma vez o CO2 acumulado no fundo, e a nuvem mais pesada que o ar asfixiou os vilarejos.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 26
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O gás que matou era dióxido de carbono, vindo do próprio lago."
+    },
+    {
+      "id": "f2",
+      "texto": "O CO2 de origem magmática se acumulou dissolvido, por muito tempo, na água funda."
+    },
+    {
+      "id": "f3",
+      "texto": "Algo fez a água profunda subir, e o gás efervesceu numa erupção límnica."
+    },
+    {
+      "id": "f4",
+      "texto": "O gás, mais pesado que o ar, desceu pelos vales como uma avalanche invisível."
+    },
+    {
+      "id": "f5",
+      "texto": "Ele deslocou o oxigênio, e as vítimas perderam a consciência e morreram asfixiadas."
+    },
+    {
+      "id": "f6",
+      "texto": "Hoje o gás é retirado aos poucos do lago por um tubo de degaseificação."
+    }
+  ],
+  "dicas": [
+    "A causa não veio do ar nem do solo, e sim da água.",
+    "Algo estava guardado no fundo do lago havia muito tempo.",
+    "O gás era mais pesado do que o ar e seguiu o caminho dos vales."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve uma erupção de lava?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve um incêndio ou uma explosão forte?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O que matou foi um gás?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O gás era dióxido de carbono?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O gás vinha de dentro do próprio lago?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O gás estava acumulado dissolvido na água funda por muito tempo?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A origem do gás era um magma sob o lago?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Algo fez a água profunda subir à superfície?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Esse fenômeno raro é chamado de erupção límnica?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O gás era mais leve que o ar e subiu para o céu?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A nuvem de gás desceu pelos vales?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O gás tirou o oxigênio do ar?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "As vítimas perderam a consciência rapidamente?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Hoje há um sistema para retirar o gás do lago?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "A causa exata que disparou o evento é conhecida com certeza?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "Os mortos tinham ferimentos ou sinais de luta?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O nome do país é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A hora exata da noite importa para a solução?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Moradores ouviram um estrondo ou ruído antes da liberação do gás?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os animais da região também morreram?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O lago mudou de cor depois do evento?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Mortes sem ferimentos em vários vilarejos sugerem envenenamento da água ou ataque químico.",
+    "Um lago de cratera sugere um vulcão em erupção.",
+    "Silêncio e animais mortos sugerem uma epidemia súbita."
+  ],
+  "tags": [
+    "agua",
+    "historia",
+    "viagem"
+  ],
+  "mecanismo": "lugar_ou_escala",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no desastre real do Lago Nyos (Camarões, 1986), descrito por USGS, Science, Britannica, Wikipedia e RFI. Sem nomes de vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 21 de agosto de 1986, uma erupção límnica no Lago Nyos, em Camarões, liberou uma nuvem de dióxido de carbono que matou cerca de 1.700 pessoas e milhares de cabeças de gado.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lake Nyos disaster",
+            "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+          },
+          {
+            "titulo": "Britannica: Lake Nyos disaster (1986)",
+            "url": "https://www.britannica.com/event/Lake-Nyos-disaster"
+          },
+          {
+            "titulo": "USGS Open-File Report 87-97: The 21 August 1986 Lake Nyos Gas Disaster, Cameroon",
+            "url": "https://pubs.usgs.gov/of/1987/0097/report.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O CO2 veio de fonte magmática e se acumulou dissolvido, durante muito tempo, nas águas profundas do lago, que ocupa uma cratera vulcânica.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "USGS Open-File Report 87-97: The 21 August 1986 Lake Nyos Gas Disaster, Cameroon",
+            "url": "https://pubs.usgs.gov/of/1987/0097/report.pdf"
+          },
+          {
+            "titulo": "Science (1987), via JSTOR: The 1986 Lake Nyos Gas Disaster in Cameroon, West Africa",
+            "url": "https://www.jstor.org/stable/pdf/1698383.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Um mecanismo não determinado (possivelmente um deslizamento de terra) desencadeou a liberação: a água profunda rica em gás subiu e o CO2 efervesceu.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lake Nyos disaster",
+            "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+          },
+          {
+            "titulo": "USGS Open-File Report 87-97: The 21 August 1986 Lake Nyos Gas Disaster, Cameroon",
+            "url": "https://pubs.usgs.gov/of/1987/0097/report.pdf"
+          },
+          {
+            "titulo": "RFI: An invisible avalanche, what happened in Cameroon's 1986 Lake Nyos disaster",
+            "url": "https://www.rfi.fr/en/africa/20260821-an-invisible-avalanche-what-happened-in-cameroon-s-1986-lake-nyos-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A nuvem de gás, mais pesada que o ar, desceu pelos vales como uma avalanche invisível, e o CO2 deslocou o oxigênio do ar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "RFI: An invisible avalanche, what happened in Cameroon's 1986 Lake Nyos disaster",
+            "url": "https://www.rfi.fr/en/africa/20260821-an-invisible-avalanche-what-happened-in-cameroon-s-1986-lake-nyos-disaster"
+          },
+          {
+            "titulo": "Wikipedia: Lake Nyos disaster",
+            "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As vítimas perderam a consciência rapidamente e morreram asfixiadas, e os corpos não tinham sinais de trauma ou luta.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "USGS Open-File Report 87-97: The 21 August 1986 Lake Nyos Gas Disaster, Cameroon",
+            "url": "https://pubs.usgs.gov/of/1987/0097/report.pdf"
+          },
+          {
+            "titulo": "Britannica: Lake Nyos disaster (1986)",
+            "url": "https://www.britannica.com/event/Lake-Nyos-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A água do lago, antes azul, ficou avermelhada ou escura, e a vegetação perto do lago foi derrubada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lake Nyos disaster",
+            "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+          },
+          {
+            "titulo": "Britannica: Lake Nyos disaster (1986)",
+            "url": "https://www.britannica.com/event/Lake-Nyos-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Um tubo de degaseificação foi instalado em 2001 para liberar o CO2 do fundo do lago em quantidades seguras, e o risco foi muito reduzido.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lake Nyos",
+            "url": "https://en.wikipedia.org/wiki/Lake_Nyos"
+          },
+          {
+            "titulo": "RFI: An invisible avalanche, what happened in Cameroon's 1986 Lake Nyos disaster",
+            "url": "https://www.rfi.fr/en/africa/20260821-an-invisible-avalanche-what-happened-in-cameroon-s-1986-lake-nyos-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

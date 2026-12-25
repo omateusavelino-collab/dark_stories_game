@@ -1,0 +1,185 @@
+{
+  "id": "DS-F-0013",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Ceia de Natal",
+  "enigma": "Na ceia de Natal, o dono da casa quis impressionar a família com um peru frito no quintal, numa panela grande sobre um fogareiro a gás. Segundos depois de baixar o peru no óleo quente, o quintal virou uma bola de fogo, e o fogo alcançou a parede da casa. O óleo estava na temperatura certa, e ele nunca deixou a panela sozinha.",
+  "solucao": "O peru tinha sido tirado do freezer pouco antes e ainda estava congelado por dentro, e a panela estava cheia demais de óleo. O gelo vira vapor no óleo quente e faz o óleo respingar, e o peru elevou o nível e o óleo transbordou sobre a chama do fogareiro. O óleo pegou fogo e, como a panela estava perto da casa, as chamas chegaram à parede. O correto é fritar peru totalmente descongelado e seco, medir o óleo antes com água e ficar a pelo menos 3 metros da casa.",
+  "solucao_resumo": "O peru congelado e a panela cheia fizeram o óleo transbordar sobre a chama, perto da casa.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 9
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O óleo quente transbordou sobre a chama do fogareiro."
+    },
+    {
+      "id": "f2",
+      "texto": "A panela estava com óleo demais."
+    },
+    {
+      "id": "f3",
+      "texto": "O peru não estava totalmente descongelado e fez o óleo respingar."
+    },
+    {
+      "id": "f4",
+      "texto": "A fritadeira estava perto demais da casa."
+    }
+  ],
+  "dicas": [
+    "O erro estava antes de o peru entrar no óleo.",
+    "Duas coisas no preparo fizeram o óleo sair da panela.",
+    "O peru ainda tinha gelo e a panela tinha óleo demais, perto da casa."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve curto-circuito ou problema elétrico?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O óleo derramou sobre a chama?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A panela estava com óleo em excesso?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Isso o fez transbordar ao colocar o peru?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O peru estava ainda congelado por dentro?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O gelo do peru faz o óleo quente respingar?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A fritadeira estava perto da casa?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O dono da casa deixou a panela sozinha?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O fogareiro foi derrubado por uma criança?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Alguém jogou álcool no fogo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A temperatura do óleo estava errada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A receita do tempero importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Usar fritadeira elétrica teria evitado todo o risco?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O dono já tinha frito peru antes?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Cozinheiro cuidadoso e óleo na temperatura certa sugerem defeito no fogareiro."
+  ],
+  "tags": [
+    "casa",
+    "familia",
+    "comida"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em alertas da USFA, do NFPA e do Serviço de Parques dos EUA sobre fritadeiras de peru. Família e cena inventadas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Um peru ainda parcialmente congelado faz o óleo quente respingar quando é colocado na panela.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "U.S. Fire Administration: Turkey Fryer Fire Safety",
+            "url": "https://www.usfa.fema.gov/downloads/pdf/publications/turkey-fryer-fire-safety-infographic.pdf"
+          },
+          {
+            "titulo": "U.S. National Park Service: Fire Prevention 52, Deep Fried Danger",
+            "url": "https://www.nps.gov/articles/p52-deep-fried-turkey-fire-safety.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Panela com óleo demais transborda quando o peru é colocado, e o óleo cai no queimador e pega fogo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "U.S. Fire Administration: Turkey Fryer Fire Safety",
+            "url": "https://www.usfa.fema.gov/downloads/pdf/publications/turkey-fryer-fire-safety-infographic.pdf"
+          },
+          {
+            "titulo": "U.S. National Park Service: Fire Prevention 52, Deep Fried Danger",
+            "url": "https://www.nps.gov/articles/p52-deep-fried-turkey-fire-safety.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A fritadeira deve ficar no mínimo a 10 pés (cerca de 3 metros) da casa, fora de beirais, e nunca na garagem.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "U.S. Fire Administration: Turkey Fryer Fire Safety",
+            "url": "https://www.usfa.fema.gov/downloads/pdf/publications/turkey-fryer-fire-safety-infographic.pdf"
+          },
+          {
+            "titulo": "U.S. National Park Service: Fire Prevention 52, Deep Fried Danger",
+            "url": "https://www.nps.gov/articles/p52-deep-fried-turkey-fire-safety.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Fritadeiras de peru a óleo causam queimaduras graves e destruição de propriedade, por isso o NFPA desaconselha seu uso.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NFPA: Turkey Fryer Safety (ficha)",
+            "url": "https://www.culvercityfd.gov/files/sharedassets/fire/v/1/turkeyfryersafety.pdf"
+          },
+          {
+            "titulo": "U.S. National Park Service: Fire Prevention 52, Deep Fried Danger",
+            "url": "https://www.nps.gov/articles/p52-deep-fried-turkey-fire-safety.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

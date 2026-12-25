@@ -1,0 +1,261 @@
+{
+  "id": "DS-D-0025",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Os dois mais seguros do céu",
+  "enigma": "Em 2006, dois aviões modernos, ambos com sistemas feitos para evitar colisão, voavam em sentidos opostos pelo mesmo caminho, em plena luz do dia. Eles se tocaram. Um caiu na mata e todos os que estavam nele morreram, e o outro pousou, com a tripulação ilesa. Ninguém tinha a intenção de causar nada. O relatório oficial afirma que seu objetivo é só prevenir novos acidentes, e não apontar culpados.",
+  "solucao": "O Boeing 737 da Gol e o jato Legacy voavam em sentidos opostos pela mesma rota. O transponder do Legacy ficou em stand-by e assim permaneceu por cerca de 58 minutos, até 3 minutos depois da colisão. A hipótese mais provável do CENIPA é que isso foi inadvertido. O transponder transmite dados do avião para o solo e para outras aeronaves e se liga aos sistemas anticolisão, de modo que, com o do Legacy inoperante, o aviso de possível choque deixou de funcionar. Os dois aviões se tocaram. O Boeing caiu em mata fechada, e morreram os 154 que estavam nele, enquanto o Legacy pousou e a tripulação ficou ilesa. O relatório tem caráter preventivo e não apura responsabilidade civil ou criminal.",
+  "solucao_resumo": "Um transponder em stand-by, provavelmente por engano, deixou inoperante o sistema anticolisão de um dos aviões, e os dois se tocaram no ar.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 4,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 32
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Um Boeing da Gol e um jato executivo colidiram no ar, e só o Boeing caiu, com 154 mortos."
+    },
+    {
+      "id": "f2",
+      "texto": "Os ocupantes do jato executivo ficaram ilesos, e o jato pousou."
+    },
+    {
+      "id": "f3",
+      "texto": "O transponder do jato executivo ficou em stand-by por cerca de 58 minutos, provavelmente de forma inadvertida."
+    },
+    {
+      "id": "f4",
+      "texto": "O transponder alimenta os sistemas anticolisão, e com ele desligado o aviso de choque deixou de funcionar."
+    },
+    {
+      "id": "f5",
+      "texto": "O relatório tem caráter preventivo e não apura culpa civil ou criminal."
+    }
+  ],
+  "dicas": [
+    "Cada tecnologia de segurança dependia de outra estar ligada.",
+    "Um aparelho que fala com os outros ficou calado.",
+    "O relatório oficial não procura culpados."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Um dos pilotos queria causar o acidente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os dois aviões colidiram no ar?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Só um deles caiu?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os ocupantes do outro avião sobreviveram?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O transponder de um dos aviões estava em stand-by?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Isso ocorreu provavelmente de forma inadvertida?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O transponder se liga ao sistema anticolisão?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O aviso de possível choque funcionou nos dois aviões?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O relatório do CENIPA tem caráter preventivo?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O relatório apura responsabilidade criminal?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O Boeing caiu em mata fechada?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O transponder ficou desligado por cerca de uma hora?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um dos aviões era um jato executivo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O acidente aconteceu à noite?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve sobreviventes no Boeing?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A causa foi só o transponder?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da aerovia é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Um avião levava passageiros e o outro, carga?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Dois aviões com anticolisão não deveriam colidir.",
+    "Um piloto desligando o transponder sugere intenção.",
+    "Um relatório oficial sugere que a culpa foi apurada."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "cidade"
+  ],
+  "mecanismo": "engano_deliberado",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do voo 1907 da Gol (29 de setembro de 2006), descrito pelo CENIPA, pelo Globo, pela Folha e pela CNN Brasil. Os nomes de pilotos e controladores não aparecem no jogo. O relatório completo do CENIPA não foi lido na íntegra, e por isso os detalhes sobre o controle de tráfego ficaram de fora."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 29 de setembro de 2006, um Boeing 737 da Gol, no voo 1907 de Manaus ao Rio, colidiu no ar com um jato executivo Legacy sobre Mato Grosso, e morreram as 154 pessoas a bordo do Boeing (148 passageiros e 6 tripulantes).",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CNN Brasil: Em 2006, avião da Gol se chocou com jato executivo durante voo",
+            "url": "https://www.cnnbrasil.com.br/nacional/em-2006-aviao-da-gol-se-chocou-com-jato-executivo-durante-voo-relembre/"
+          },
+          {
+            "titulo": "Folha de S.Paulo: Cenipa apresenta relatório final do acidente aéreo da Gol",
+            "url": "https://m.folha.uol.com.br/cotidiano/2008/12/477668-cenipa-apresenta-relatorio-final-do-acidente-aereo-da-gol-leia-o-relatorio.shtml"
+          },
+          {
+            "titulo": "Extra (O Globo): Legacy desligou o transponder, aponta relatório da Aeronáutica",
+            "url": "https://extra.globo.com/noticias/brasil/legacy-desligou-transponder-aponta-relatorio-da-aeronautica-621983.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os ocupantes do Legacy ficaram ilesos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CNN Brasil: Em 2006, avião da Gol se chocou com jato executivo durante voo",
+            "url": "https://www.cnnbrasil.com.br/nacional/em-2006-aviao-da-gol-se-chocou-com-jato-executivo-durante-voo-relembre/"
+          },
+          {
+            "titulo": "Folha de S.Paulo: Cenipa apresenta relatório final do acidente aéreo da Gol",
+            "url": "https://m.folha.uol.com.br/cotidiano/2008/12/477668-cenipa-apresenta-relatorio-final-do-acidente-aereo-da-gol-leia-o-relatorio.shtml"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O Boeing caiu em mata fechada, em Peixoto de Azevedo, e os destroços foram achados no dia seguinte.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CNN Brasil: Em 2006, avião da Gol se chocou com jato executivo durante voo",
+            "url": "https://www.cnnbrasil.com.br/nacional/em-2006-aviao-da-gol-se-chocou-com-jato-executivo-durante-voo-relembre/"
+          },
+          {
+            "titulo": "Folha de S.Paulo: Cenipa apresenta relatório final do acidente aéreo da Gol",
+            "url": "https://m.folha.uol.com.br/cotidiano/2008/12/477668-cenipa-apresenta-relatorio-final-do-acidente-aereo-da-gol-leia-o-relatorio.shtml"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O transponder do Legacy ficou em stand-by e permaneceu desligado por cerca de 58 minutos, até 3 minutos depois da colisão.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Extra (O Globo): Legacy desligou o transponder, aponta relatório da Aeronáutica",
+            "url": "https://extra.globo.com/noticias/brasil/legacy-desligou-transponder-aponta-relatorio-da-aeronautica-621983.html"
+          },
+          {
+            "titulo": "Folha de S.Paulo: Cenipa apresenta relatório final do acidente aéreo da Gol",
+            "url": "https://m.folha.uol.com.br/cotidiano/2008/12/477668-cenipa-apresenta-relatorio-final-do-acidente-aereo-da-gol-leia-o-relatorio.shtml"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A hipótese mais provável do CENIPA foi que o transponder foi desligado de forma inadvertida, e não há prova de que tenha sido intencional.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Folha de S.Paulo: Cenipa apresenta relatório final do acidente aéreo da Gol",
+            "url": "https://m.folha.uol.com.br/cotidiano/2008/12/477668-cenipa-apresenta-relatorio-final-do-acidente-aereo-da-gol-leia-o-relatorio.shtml"
+          },
+          {
+            "titulo": "Folha de S.Paulo: Relatório sobre queda do Boeing da Gol não explica por que transponder desligou",
+            "url": "https://feeds.folha.uol.com.br/fsp/cotidian/ff1701200822.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O transponder transmite dados do avião para o solo e para outras aeronaves, e se liga aos sistemas anticolisão; com o do Legacy inoperante, o aviso de possível choque deixou de funcionar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Folha de S.Paulo: Relatório sobre queda do Boeing da Gol não explica por que transponder desligou",
+            "url": "https://feeds.folha.uol.com.br/fsp/cotidian/ff1701200822.htm"
+          },
+          {
+            "titulo": "Extra (O Globo): Legacy desligou o transponder, aponta relatório da Aeronáutica",
+            "url": "https://extra.globo.com/noticias/brasil/legacy-desligou-transponder-aponta-relatorio-da-aeronautica-621983.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O relatório tem caráter preventivo e não apura responsabilidade civil ou criminal.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CENIPA: Relatório Final A-022/CENIPA/2008 (voo Gol 1907)",
+            "url": "https://sistema.cenipa.fab.mil.br/cenipa/paginas/relatorios/rf/pt/PR_GTD_N600XL_29_09_06.pdf"
+          },
+          {
+            "titulo": "Folha de S.Paulo: Cenipa apresenta relatório final do acidente aéreo da Gol",
+            "url": "https://m.folha.uol.com.br/cotidiano/2008/12/477668-cenipa-apresenta-relatorio-final-do-acidente-aereo-da-gol-leia-o-relatorio.shtml"
+          },
+          {
+            "titulo": "Flight Safety Detectives: Midair collision Final Report 1907 (cópia do relatório)",
+            "url": "https://flightsafetydetectives.com/wp-content/uploads/2024/06/Gol_Midair_2006-09-29_Final_Report.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

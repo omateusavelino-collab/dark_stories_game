@@ -1,0 +1,248 @@
+{
+  "id": "DS-M-0015",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Fumaça colorida",
+  "enigma": "Numa manhã de abril de 1947, uma fumaça de cor viva saiu do porão de um navio cargueiro num porto pequeno. Incêndios nas docas eram comuns ali, e muita gente desceu para olhar enquanto os bombeiros voluntários trabalhavam. A tripulação não molhou a carga para não estragá-la. Os bombeiros subiram a bordo. Poucos minutos depois, o navio explodiu, a cidade foi arrasada e quase seiscentas pessoas morreram. Quem sabia o que havia no porão não estava lá.",
+  "solucao": "O porão guardava cerca de 2.300 toneladas de nitrato de amônio, um fertilizante que, na guerra, fora feito para explosivos. A tripulação, para não estragar a carga, não usou água e tentou sufocar o fogo sem sucesso. Como incêndios nas docas eram comuns, os moradores desciam para olhar. Os bombeiros subiram a bordo sem saber do poder do material e, às 9h12, o navio explodiu, matando todos os que estavam nele, e uma onda de 15 pés arrasou o cais e a fábrica vizinha. Cerca de 580 pessoas morreram. Outro navio com a mesma carga explodiu 16 horas depois. As novas regras passaram a exigir temperaturas frias, embalagens especiais e restrição de transporte.",
+  "solucao_resumo": "Um incêndio num navio de fertilizante que explode foi tratado como incêndio comum, e os curiosos e os bombeiros foram atingidos.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 17
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A carga era nitrato de amônio, um fertilizante que também serve de explosivo."
+    },
+    {
+      "id": "f2",
+      "texto": "A tripulação não usou água e tentou sufocar o fogo."
+    },
+    {
+      "id": "f3",
+      "texto": "Incêndios no cais eram comuns, e muita gente foi olhar."
+    },
+    {
+      "id": "f4",
+      "texto": "Os bombeiros subiram a bordo sem saber do poder da carga."
+    },
+    {
+      "id": "f5",
+      "texto": "O navio explodiu, e outro explodiu 16 horas depois, matando cerca de 580."
+    }
+  ],
+  "dicas": [
+    "O que alimentava o fogo estava no campo e na guerra.",
+    "Uma cidade acostumada a incêndios o trata como espetáculo.",
+    "Os bombeiros foram combater algo que não conheciam."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O navio levava combustível comum?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A carga também podia ser usada como explosivo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A tripulação usou água para apagar o fogo?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Eles tentaram sufocar as chamas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Incêndios no porto eram raros naquela cidade?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Muitos moradores foram olhar de perto?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os bombeiros sabiam do poder da carga?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Eles estavam a bordo quando o navio explodiu?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve uma segunda explosão em outro navio?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Morreram mais de quinhentas pessoas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve uma onda que atingiu o cais?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O navio explodiu por ataque de um submarino?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O desastre mudou as regras para esse tipo de carga?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A fumaça tinha cor de laranja?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do dono do navio é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma fumaça colorida sugere uma carga de tinta ou fogos de artifício.",
+    "Um navio que só leva fertilizante sugere carga inofensiva."
+  ],
+  "tags": [
+    "mar",
+    "cidade",
+    "trabalho"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no desastre real de Texas City (16 de abril de 1947), descrito pela Britannica, pelo TSHA, pela biblioteca de Texas City, pela EBSCO, pela HISTORY e pelo Bullock Museum. Sem nomes de vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 16 de abril de 1947, o navio francês Grandcamp pegou fogo no porto de Texas City, nos EUA, com cerca de 2.300 toneladas de nitrato de amônio, um fertilizante, no porão.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Texas City explosion of 1947",
+            "url": "https://www.britannica.com/event/Texas-City-explosion-of-1947"
+          },
+          {
+            "titulo": "TSHA, Handbook of Texas: Texas City Disaster",
+            "url": "https://www.tshaonline.org/handbook/entries/texas-city-disaster"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Texas City disaster",
+            "url": "https://www.ebsco.com/research-starters/history/texas-city-disaster/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Foi usado, na Segunda Guerra Mundial, como explosivo, e depois reaproveitado como fertilizante.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "TSHA, Handbook of Texas: Texas City Disaster",
+            "url": "https://www.tshaonline.org/handbook/entries/texas-city-disaster"
+          },
+          {
+            "titulo": "HISTORY: Fertilizer explosion kills more than 500 in Texas",
+            "url": "https://www.history.com/this-day-in-history/April-16/fertilizer-explosion-kills-581-in-texas"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A tripulação não usou água para não estragar a carga, e tentou sufocar as chamas, sem sucesso.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Texas City explosion of 1947",
+            "url": "https://www.britannica.com/event/Texas-City-explosion-of-1947"
+          },
+          {
+            "titulo": "HISTORY: Fertilizer explosion kills more than 500 in Texas",
+            "url": "https://www.history.com/this-day-in-history/April-16/fertilizer-explosion-kills-581-in-texas"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Incêndios no cais eram comuns na cidade, e muitos moradores desciam para ver os bombeiros trabalharem, o que explica o número de espectadores atingidos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Texas City, TX (biblioteca): First Explosion",
+            "url": "https://texascitytx.gov/464/First-Explosion"
+          },
+          {
+            "titulo": "HISTORY: Fertilizer explosion kills more than 500 in Texas",
+            "url": "https://www.history.com/this-day-in-history/April-16/fertilizer-explosion-kills-581-in-texas"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os bombeiros voluntários subiram a bordo sem saber do poder explosivo do carregamento, e o navio explodiu às 9h12, matando todos a bordo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Bullock Texas State History Museum: Texas City Explosion",
+            "url": "https://www.thestoryoftexas.com/artifact-stories/texas-city-explosion/"
+          },
+          {
+            "titulo": "TSHA, Handbook of Texas: Texas City Disaster",
+            "url": "https://www.tshaonline.org/handbook/entries/texas-city-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Morreram cerca de 580 pessoas e milhares ficaram feridas, e a explosão provocou uma onda de 15 pés, destruiu o cais e a fábrica vizinha e incendiou outro navio, que explodiu 16 horas depois.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "TSHA, Handbook of Texas: Texas City Disaster",
+            "url": "https://www.tshaonline.org/handbook/entries/texas-city-disaster"
+          },
+          {
+            "titulo": "Bullock Texas State History Museum: Texas City Explosion",
+            "url": "https://www.thestoryoftexas.com/artifact-stories/texas-city-explosion/"
+          },
+          {
+            "titulo": "Britannica: Texas City explosion of 1947",
+            "url": "https://www.britannica.com/event/Texas-City-explosion-of-1947"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Depois do desastre foram criadas novas regras para o nitrato de amônio, como temperaturas frias, embalagens especiais e restrição de transporte.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Bullock Texas State History Museum: Texas City Explosion",
+            "url": "https://www.thestoryoftexas.com/artifact-stories/texas-city-explosion/"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Texas City disaster",
+            "url": "https://www.ebsco.com/research-starters/history/texas-city-disaster/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

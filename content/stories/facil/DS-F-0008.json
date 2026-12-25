@@ -1,0 +1,188 @@
+{
+  "id": "DS-F-0008",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Bolsa da visita",
+  "enigma": "A labradora de uma família estava ótima de manhã. À noite, fraca e tremendo, teve convulsões e não resistiu. Ninguém tinha dado nada a ela, o lixo estava fechado e não havia chocolate em casa. Naquela tarde, uma visita tinha vindo tomar café.",
+  "solucao": "Durante a visita, a cadela mexeu na bolsa da convidada, que estava no chão, e comeu um pacote de chiclete sem açúcar. O chiclete era adoçado com xilitol. Nas pessoas, o xilitol não mexe com a insulina, mas, em cães, estimula uma liberação enorme de insulina, e o açúcar do sangue despenca em até 30 a 60 minutos, ou mais tarde se o produto absorver devagar. Vêm fraqueza, tremores, convulsões e coma, e doses maiores podem destruir o fígado. Por isso o chiclete inofensivo para nós foi fatal para ela.",
+  "solucao_resumo": "A cadela comeu chiclete sem açúcar da bolsa da visita; o xilitol derruba o açúcar do sangue dos cães.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 9
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Ela comeu algo que veio de fora, na bolsa de uma visita."
+    },
+    {
+      "id": "f2",
+      "texto": "Era um produto sem açúcar, um chiclete."
+    },
+    {
+      "id": "f3",
+      "texto": "O adoçante era o xilitol, que é inofensivo para as pessoas."
+    },
+    {
+      "id": "f4",
+      "texto": "Em cães, o xilitol faz o açúcar do sangue despencar."
+    }
+  ],
+  "dicas": [
+    "A causa entrou em casa naquela tarde, junto com a visita.",
+    "Um doce que não engorda e não faz mal a nós.",
+    "O adoçante do chiclete é perigoso só para cães."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém envenenou a cadela de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela comeu algo que veio de fora da casa?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O que ela comeu estava numa bolsa?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Era um produto sem açúcar?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Era um chiclete?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O mesmo produto faria mal às pessoas da casa?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O adoçante é o xilitol?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O açúcar do sangue dela caiu perigosamente?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Ela comeu chocolate?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A ração dela estava estragada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela foi picada por algum animal no quintal?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A idade da cadela importa para a solução?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A quantidade de chiclete que ela comeu teve influência?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O lixo aberto foi a causa?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Cão saudável que piora de repente à noite sugere chocolate, lixo estragado ou envenenamento de propósito."
+  ],
+  "tags": [
+    "casa",
+    "familia",
+    "animais"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em alertas da FDA e do Merck Veterinary Manual sobre xilitol e cães. Família, cena e cadela inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O xilitol, adoçante de chicletes e outros produtos sem açúcar, é tóxico para cães e pode matá-los.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FDA: Paws Off Xylitol; It's Dangerous for Dogs",
+            "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+          },
+          {
+            "titulo": "Cornell University College of Veterinary Medicine: Xylitol toxicities",
+            "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/xylitol-toxicities"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em cães, o xilitol estimula liberação intensa de insulina e provoca queda perigosa do açúcar no sangue, com fraqueza, tremores, convulsões e coma.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Merck Veterinary Manual: Xylitol Toxicosis in Dogs",
+            "url": "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs"
+          },
+          {
+            "titulo": "Cornell University College of Veterinary Medicine: Xylitol toxicities",
+            "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/xylitol-toxicities"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Doses maiores podem causar lesão grave no fígado.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Merck Veterinary Manual: Xylitol Toxicosis in Dogs",
+            "url": "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs"
+          },
+          {
+            "titulo": "Cornell University College of Veterinary Medicine: Xylitol toxicities",
+            "url": "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/xylitol-toxicities"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Nas pessoas, o xilitol não estimula a liberação de insulina.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FDA: Paws Off Xylitol; It's Dangerous for Dogs",
+            "url": "https://www.fda.gov/consumers/consumer-updates/paws-xylitol-its-dangerous-dogs"
+          },
+          {
+            "titulo": "Merck Veterinary Manual: Xylitol Toxicosis in Dogs",
+            "url": "https://www.merckvetmanual.com/toxicology/food-hazards/xylitol-toxicosis-in-dogs"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

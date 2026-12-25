@@ -1,0 +1,172 @@
+{
+  "id": "DS-F-0011",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "O desafio",
+  "enigma": "Uma mulher de 28 anos, saudável, participou de um desafio num evento e venceu. Duas horas depois estava com dor de cabeça forte, vômito e confusão, e logo depois teve convulsões. Ela morreu no hospital. Não havia álcool, drogas nem doença prévia.",
+  "solucao": "O desafio era beber a maior quantidade possível de água, sem ir ao banheiro. Ela bebeu muitos litros em poucas horas. A água diluiu o sódio do sangue, uma condição chamada hiponatremia, e as células do corpo, incluindo as do cérebro, incharam. O inchaço do cérebro causa dor de cabeça, náusea, confusão e convulsões, e pode levar ao coma e à morte. Beber água é essencial, mas o excesso, em pouco tempo, pode matar.",
+  "solucao_resumo": "Ela bebeu água demais em pouco tempo; o sódio do sangue diluiu e o cérebro inchou.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Ela bebeu uma quantidade enorme de água em poucas horas."
+    },
+    {
+      "id": "f2",
+      "texto": "O sódio do sangue ficou diluído (hiponatremia)."
+    },
+    {
+      "id": "f3",
+      "texto": "As células, incluindo as do cérebro, incharam."
+    },
+    {
+      "id": "f4",
+      "texto": "O inchaço causou dor de cabeça, vômito, confusão e convulsões."
+    }
+  ],
+  "dicas": [
+    "O que a matou é algo que o corpo precisa todos os dias.",
+    "Ela exagerou na quantidade, em pouco tempo.",
+    "Água em excesso diluiu o sódio do sangue e o cérebro inchou."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Ela tinha alguma doença prévia que explicaria a morte?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela bebeu álcool ou usou alguma droga?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela ingeriu uma quantidade enorme de alguma coisa em poucas horas?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O que ela bebeu foi água?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A concentração de sódio no sangue dela caiu?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "As células do corpo dela incharam?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O cérebro foi afetado?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A dor de cabeça, o vômito e a confusão fazem parte do quadro?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Ela foi envenenada por alguém?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela desidratou por falta de água?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O frio no evento teve alguma participação?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O nome do evento importa para a solução?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Se ela tivesse bebido a mesma quantidade de água ao longo de vários dias, teria o mesmo problema?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O desafio dava um prêmio?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Pessoa saudável que morre com convulsões sugere overdose ou doença cardíaca."
+  ],
+  "tags": [
+    "trabalho",
+    "tecnologia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em fatos clínicos sobre intoxicação por água (hiponatremia) descritos pela Mayo Clinic e Cleveland Clinic. Evento e pessoa inventados."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Beber água em excesso dilui o sódio do sangue (hiponatremia) e faz as células do corpo incharem.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Mayo Clinic: Hyponatremia, symptoms and causes",
+            "url": "https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711"
+          },
+          {
+            "titulo": "Cleveland Clinic: Water Intoxication",
+            "url": "https://my.clevelandclinic.org/health/diseases/water-intoxication"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O inchaço das células do cérebro causa dor de cabeça, náusea, confusão, convulsões, coma e pode ser fatal.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Mayo Clinic: Hyponatremia, symptoms and causes",
+            "url": "https://www.mayoclinic.org/diseases-conditions/hyponatremia/symptoms-causes/syc-20373711"
+          },
+          {
+            "titulo": "Cleveland Clinic: Water Intoxication",
+            "url": "https://my.clevelandclinic.org/health/diseases/water-intoxication"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A intoxicação por água surge quando se bebe muito mais do que os rins eliminam (cerca de 1 litro por hora, segundo a Healthline) e é difícil de ocorrer com rins normais em condições comuns.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Healthline: Can drinking too much water be fatal?",
+            "url": "https://www.healthline.com/health/how-much-water-can-kill-you"
+          },
+          {
+            "titulo": "Cleveland Clinic: Water Intoxication",
+            "url": "https://my.clevelandclinic.org/health/diseases/water-intoxication"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

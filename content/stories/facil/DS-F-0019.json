@@ -1,0 +1,174 @@
+{
+  "id": "DS-F-0019",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "A carona da festa",
+  "enigma": "Dois amigos buscaram numa loja a sobremesa de uma festa, que precisava viajar muito fria, e a levaram num isopor no banco de trás. Com o ar-condicionado em recirculação e os vidros fechados, depois de vinte minutos de estrada, ambos estavam com dor de cabeça forte e tontura. O motorista quase desmaiou ao volante e conseguiu parar no acostamento. O carro estava em perfeito estado, o escapamento não vazava e não havia cheiro nenhum.",
+  "solucao": "O isopor tinha gelo-seco, que é dióxido de carbono (CO2) sólido. À temperatura ambiente, ele vira gás e, no carro fechado, o CO2 foi se acumulando e deslocando o oxigênio. O CO2 não tem cor nem cheiro, por isso eles só perceberam pelos sintomas. Em concentrações altas, o CO2 causa perda de consciência, sufocamento e pode matar. O correto é transportar o gelo-seco num recipiente que não seja hermético e manter o carro ventilado, com as janelas abertas ou com ar fresco constante.",
+  "solucao_resumo": "Gelo-seco virou CO2 no carro fechado, deslocou o oxigênio e causou os sintomas.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O isopor guardava gelo-seco, e não gelo comum."
+    },
+    {
+      "id": "f2",
+      "texto": "O gelo-seco vira gás (CO2) à temperatura ambiente."
+    },
+    {
+      "id": "f3",
+      "texto": "O gás, sem cor nem cheiro, se acumulou no carro fechado e deslocou o oxigênio."
+    },
+    {
+      "id": "f4",
+      "texto": "O transporte exige recipiente não hermético e ventilação do carro."
+    }
+  ],
+  "dicas": [
+    "O que mantinha a sobremesa gelada era o problema.",
+    "Algo que 'some' ao esquentar saía do isopor.",
+    "O gás do gelo-seco ficou preso no carro fechado."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O escapamento vazava monóxido de carbono?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os amigos comeram algo estragado?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O que estava no isopor era uma forma especial de gelo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Era gelo-seco, que é dióxido de carbono sólido?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Esse material vira gás sem derreter em água?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O gás liberado não tem cor nem cheiro?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O carro fechado fez o gás se acumular?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O gás reduziu o oxigênio disponível no ar do carro?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Abrir as janelas teria reduzido o risco?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O isopor deve ser vedado hermeticamente para transportar esse material?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O ar-condicionado estava com defeito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A sobremesa em si estava contaminada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O carro em si contribuiu para o problema?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A cor do isopor importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Tontura e dor de cabeça no carro sugerem vazamento do escapamento, monóxido de carbono."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "cidade"
+  ],
+  "mecanismo": "objeto_uso_inesperado",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em alertas do BfR (Alemanha), da CGA e do CDC sobre gelo-seco em veículos fechados. Pessoas e cena inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O gelo-seco é dióxido de carbono (CO2) sólido, que à temperatura ambiente se transforma em gás (sublima) e, em espaços fechados, desloca o oxigênio e pode causar sufocamento.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "BfR (Instituto Alemão de Avaliação de Riscos): Dry ice, carbon dioxide poisoning is possible",
+            "url": "https://www.bfr.bund.de/cm/349/dry-ice-carbon-dioxide-poisoning-is-possible.pdf"
+          },
+          {
+            "titulo": "CDC: Dry Ice Safety for Healthcare Professionals (PDF)",
+            "url": "https://www.cdc.gov/vaccines/covid-19/info-by-product/pfizer/downloads/dry-ice-safety-hcp.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em veículos, é preciso garantir ventilação durante o transporte, e o gelo-seco nunca deve ser guardado nem transportado em recipiente hermético.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Compressed Gas Association: Dry Ice Safety",
+            "url": "https://www.cganet.com/dry-ice-safety/"
+          },
+          {
+            "titulo": "BfR (Instituto Alemão de Avaliação de Riscos): Dry ice, carbon dioxide poisoning is possible",
+            "url": "https://www.bfr.bund.de/cm/349/dry-ice-carbon-dioxide-poisoning-is-possible.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Concentrações altas de CO2 no ar podem causar perda de consciência, sufocamento e morte, e o gás não tem cor nem cheiro.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "BfR (Instituto Alemão de Avaliação de Riscos): Dry ice, carbon dioxide poisoning is possible",
+            "url": "https://www.bfr.bund.de/cm/349/dry-ice-carbon-dioxide-poisoning-is-possible.pdf"
+          },
+          {
+            "titulo": "CO2 Meter: Dry Ice Dangers, Uses, and Safety Best Practices",
+            "url": "https://www.co2meter.com/blogs/news/dry-ice-dangers-uses-safety-best-practices"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

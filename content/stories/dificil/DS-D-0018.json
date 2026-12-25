@@ -1,0 +1,250 @@
+{
+  "id": "DS-D-0018",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Um parafuso gigante",
+  "enigma": "Numa tarde de janeiro, um jato de passageiros sobrevoava o Pacífico quando o ângulo de uma superfície da cauda deixou de responder. O avião perdeu o controle do nariz. A peça que falhou era um parafuso gigante e uma porca, feitos para se desgastar, e a causa do desgaste não foi um golpe: foi a falta do que se devia fazer, de tempos em tempos.",
+  "solucao": "O estabilizador horizontal do MD-83 é ajustado por um parafuso sem-fim que gira numa porca fixa, a porca Acme, que é projetada para ser o ponto de desgaste do sistema e exige lubrificação e inspeção regulares. As roscas se desgastaram demais por falta de lubrificação, e a companhia tinha estendido os intervalos de lubrificação e de verificação da folga, com a aprovação da FAA, de modo que o desgaste chegou à falha sem ser detectado. Quando as roscas se perderam, o estabilizador deixou de responder e o avião perdeu o controle de arfagem. O MD-80 também não tinha mecanismo à prova de falhas para a perda total das roscas. Todos os 88 a bordo morreram.",
+  "solucao_resumo": "Roscas gastas por lubrificação insuficiente, com intervalos de inspeção estendidos e aprovados, falharam e fizeram o avião perder o controle do nariz.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 28
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O estabilizador horizontal deixou de responder, o avião perdeu o controle de arfagem e caiu no Pacífico."
+    },
+    {
+      "id": "f2",
+      "texto": "As roscas da porca do parafuso do sistema de compensação falharam."
+    },
+    {
+      "id": "f3",
+      "texto": "As roscas se desgastaram por lubrificação insuficiente."
+    },
+    {
+      "id": "f4",
+      "texto": "A companhia estendeu os intervalos de lubrificação e de inspeção, e a FAA aprovou."
+    },
+    {
+      "id": "f5",
+      "texto": "O avião não tinha mecanismo à prova de falhas para a perda das roscas."
+    }
+  ],
+  "dicas": [
+    "O que falhou estava feito para se desgastar, e ninguém olhava o desgaste.",
+    "A rotina de cuidado tinha sido espaçada, com permissão.",
+    "Um único ponto sem reserva decidia o controle do nariz."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Uma tempestade causou o acidente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O avião caiu no mar?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Uma superfície da cauda deixou de responder?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os pilotos tiveram tempo de consertar o problema em voo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O sistema de compensação do estabilizador falhou?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Foram as roscas de uma porca que se perderam?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O desgaste foi causado por lubrificação insuficiente?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os intervalos de lubrificação foram estendidos?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A autoridade de aviação aprovou as extensões?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O projeto tinha um mecanismo à prova de falhas para essa perda?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A porca é o ponto de desgaste projetado do sistema?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O sistema exige lubrificação e inspeção regulares?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Todos a bordo morreram?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O avião ia da Califórnia para o México?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve falha de motor?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A culpa foi só da companhia aérea?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da ilha mais próxima é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Foi um erro de pilotagem?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Perder o controle sugere falha de motor ou erro dos pilotos.",
+    "Um parafuso desgastado sugere defeito de fabricação.",
+    "A autoridade aprovar sugere que o risco era pequeno."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "trabalho"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do voo 261 da Alaska Airlines (31 de janeiro de 2000), descrito pelo NTSB, pela FAA e pela Boeing. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 31 de janeiro de 2000, um MD-83 da Alaska Airlines caiu no Pacífico, a cerca de 2,7 milhas de Anacapa Island, na Califórnia, e morreram os 88 a bordo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: Alaska Airlines Flight 261, página da investigação (DCA00MA023)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA00MA023.aspx"
+          },
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas MD-83 (Alaska 261)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N963AS"
+          },
+          {
+            "titulo": "NTSB: carta de recomendações de segurança A-02-36 a A-02-51",
+            "url": "https://www.ntsb.gov/safety/safety-recs/recletters/A02_36_51.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A causa imediata foi a falha das roscas da porca Acme do parafuso sem-fim do sistema de compensação do estabilizador, que provocou a perda de controle de arfagem.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: Alaska Airlines Flight 261, página da investigação (DCA00MA023)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA00MA023.aspx"
+          },
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas MD-83 (Alaska 261)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N963AS"
+          },
+          {
+            "titulo": "NTSB: carta de recomendações de segurança A-02-36 a A-02-51",
+            "url": "https://www.ntsb.gov/safety/safety-recs/recletters/A02_36_51.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As roscas se desgastaram por excesso de uso e por lubrificação insuficiente do conjunto.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: Alaska Airlines Flight 261, página da investigação (DCA00MA023)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA00MA023.aspx"
+          },
+          {
+            "titulo": "Boeing (2002): Submission to the NTSB, Alaska Airlines Flight 261",
+            "url": "https://data.ntsb.gov/Docket/Document/docBLOB?ID=7422390&FileExtension=pdf&FileName=Boeing%20Submission-Master.pdf"
+          },
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas MD-83 (Alaska 261)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N963AS"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A porca Acme é projetada para ser o ponto de desgaste do sistema e exige lubrificação e inspeção regulares.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas MD-83 (Alaska 261)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N963AS"
+          },
+          {
+            "titulo": "Boeing (2002): Submission to the NTSB, Alaska Airlines Flight 261",
+            "url": "https://data.ntsb.gov/Docket/Document/docBLOB?ID=7422390&FileExtension=pdf&FileName=Boeing%20Submission-Master.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A companhia estendeu os intervalos de lubrificação e de verificação da folga, e a FAA aprovou as extensões.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: Alaska Airlines Flight 261, página da investigação (DCA00MA023)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA00MA023.aspx"
+          },
+          {
+            "titulo": "NTSB: carta de recomendações de segurança A-02-36 a A-02-51",
+            "url": "https://www.ntsb.gov/safety/safety-recs/recletters/A02_36_51.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O MD-80 não tinha um mecanismo à prova de falhas contra a perda total das roscas da porca.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: Alaska Airlines Flight 261, página da investigação (DCA00MA023)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA00MA023.aspx"
+          },
+          {
+            "titulo": "NTSB: carta de recomendações de segurança A-02-36 a A-02-51",
+            "url": "https://www.ntsb.gov/safety/safety-recs/recletters/A02_36_51.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

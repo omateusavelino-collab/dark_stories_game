@@ -1,0 +1,175 @@
+{
+  "id": "DS-F-0023",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Abrigo na chuva",
+  "enigma": "Num feriado no Caribe, um casal correu para se abrigar de um temporal embaixo de uma árvore de folhas brilhantes e frutinhas verdes, perto da areia. Eles não encostaram no tronco, nas folhas nem nos frutos. Meia hora depois, a pele dos ombros e dos braços estava cheia de bolhas dolorosas, como se tivessem se queimado, embora o dia estivesse nublado.",
+  "solucao": "A árvore era uma manchineel (Hippomane mancinella), nativa das praias do Caribe e da Flórida e considerada uma das mais tóxicas do mundo. Todas as partes dela têm uma seiva leitosa e cáustica, com substâncias como o forbol, que causam bolhas parecidas com queimaduras. A chuva escorreu pelas folhas e pelo tronco, levou essa seiva junto e pingou sobre o casal. Por isso eles se queimaram sem tocar na árvore. Os frutos, que lembram pequenas maçãs, também são perigosos. A regra é nunca se abrigar embaixo dela nem encostar em qualquer parte.",
+  "solucao_resumo": "A chuva carregou a seiva cáustica de uma manchineel e pingou na pele do casal.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 8
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A árvore era uma manchineel, uma das mais tóxicas do mundo."
+    },
+    {
+      "id": "f2",
+      "texto": "A seiva irritante está em todas as partes da árvore."
+    },
+    {
+      "id": "f3",
+      "texto": "A chuva levou a seiva até a pele deles."
+    },
+    {
+      "id": "f4",
+      "texto": "Eles se queimaram sem encostar na árvore."
+    }
+  ],
+  "dicas": [
+    "O perigo não estava no que eles tocaram.",
+    "A chuva fez o trabalho de levar algo da árvore até a pele deles.",
+    "Uma árvore de praia com seiva cáustica pingou, com a chuva, sobre os dois."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O casal encostou na árvore antes de se queimar?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Eles se queimaram por causa do sol?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A árvore tem uma seiva que irrita e queima a pele?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Essa seiva está presente só nos frutos?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A chuva teve um papel na queimadura?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A água que pingou da árvore carregava algo vindo dela?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A árvore é considerada uma das mais perigosas do mundo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Alguém jogou um produto químico neles?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um raio caiu perto deles?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma água-viva picou os dois no mar?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Eles tinham alergia a algum cosmético?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Esse tipo de árvore cresce perto de praias do Caribe?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A água da chuva é a única forma de a seiva chegar à pele?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da praia é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Pele queimada sem sol forte sugere água-viva, produto químico ou alergia."
+  ],
+  "tags": [
+    "mar",
+    "viagem"
+  ],
+  "mecanismo": "objeto_uso_inesperado",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em fato documentado (Britannica, ACEP Now) sobre a manchineel e a chuva. Casal e cena inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A manchineel é uma das árvores mais tóxicas do mundo e tem seiva leitosa e cáustica em todas as partes (casca, folhas e frutos).",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Manchineel",
+            "url": "https://en.wikipedia.org/wiki/Manchineel"
+          },
+          {
+            "titulo": "Britannica: Manchineel",
+            "url": "https://www.britannica.com/plant/manchineel"
+          },
+          {
+            "titulo": "ACEP Now: Toxicology Answer, the Manchineel Tree",
+            "url": "https://www.acepnow.com/article/toxicology-answer-the-manchineel-tree/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A água da chuva que escorre pela copa da árvore pode levar a seiva (forbol) e causar bolhas e queimaduras na pele de quem se abriga embaixo, sem tocar nela.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Why can standing beneath a manchineel tree during rain be dangerous?",
+            "url": "https://www.britannica.com/plant/Why-can-standing-beneath-a-manchineel-tree-during-rain-be-dangerous"
+          },
+          {
+            "titulo": "ACEP Now: Toxicology Answer, the Manchineel Tree",
+            "url": "https://www.acepnow.com/article/toxicology-answer-the-manchineel-tree/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A árvore é nativa de praias do Caribe e do Golfo do México, inclusive da Flórida, e seus frutos parecidos com maçãs são potencialmente letais.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Manchineel",
+            "url": "https://en.wikipedia.org/wiki/Manchineel"
+          },
+          {
+            "titulo": "Britannica: Manchineel",
+            "url": "https://www.britannica.com/plant/manchineel"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "id": "DS-D-0028",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "O remendo",
+  "enigma": "Num sábado de junho de 1974, no fim da tarde, uma fábrica de produtos químicos na Inglaterra explodiu, e a sala de controle desabou sobre quem estava lá. Morreram vinte e oito pessoas, e quase duas mil casas, lojas e fábricas em volta foram danificadas. O prédio de escritórios estava vazio por ser fim de semana, e por isso o número de mortos não foi maior. Pouco mais de dois meses antes, uma peça grande tinha rachado, e uma solução provisória foi instalada para a produção continuar.",
+  "solucao": "Em março de 1974, um dos seis reatores em série vazou ciclo-hexano por uma rachadura, e a fábrica o retirou de serviço e instalou um desvio, um tubo provisório de 20 polegadas, para continuar produzindo. O desvio foi feito sem avaliação completa e sem inspeção e teste, e o cargo de engenheiro mecânico da fábrica estava vago, então o projeto foi feito por pessoas sem qualificação. Em 1º de junho, o desvio se rompeu e soltou uma grande quantidade de ciclo-hexano quente, que formou uma mistura inflamável e explodiu. Morreram 28 pessoas, 18 delas na sala de controle, perto da planta, e a explosão foi num sábado, com o prédio de escritórios vazio. A causa exata da ruptura é debatida: um incêndio num tubo vizinho, segundo o HSE, ou a ruptura de um fole do desvio, segundo a IChemE. O caso mudou o modo como fábricas perigosas são projetadas, operadas e regulamentadas.",
+  "solucao_resumo": "Um desvio provisório, projetado sem engenheiro e sem testes, rompeu e soltou ciclo-hexano que explodiu, e a sala de controle ficava perto demais.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Um reator rachou, foi retirado de serviço, e um tubo provisório (desvio) foi instalado para a produção continuar."
+    },
+    {
+      "id": "f2",
+      "texto": "O desvio foi feito sem avaliação completa e sem inspeção e teste."
+    },
+    {
+      "id": "f3",
+      "texto": "O cargo de engenheiro mecânico da fábrica estava vago, e o projeto foi feito por pessoas sem qualificação."
+    },
+    {
+      "id": "f4",
+      "texto": "O tubo provisório se rompeu e soltou ciclo-hexano quente, que formou uma mistura inflamável."
+    },
+    {
+      "id": "f5",
+      "texto": "A mistura explodiu num sábado, e 18 das 28 mortes foram na sala de controle, perto da planta."
+    },
+    {
+      "id": "f6",
+      "texto": "O caso mudou o projeto, a operação e a regulação de fábricas perigosas."
+    }
+  ],
+  "dicas": [
+    "Uma solução provisória fez o trabalho de uma peça definitiva.",
+    "Faltava, na fábrica, alguém com a competência para questionar o remendo.",
+    "O lugar mais protegido da fábrica ficava perto demais do perigo."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A explosão foi causada de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um reator tinha rachado meses antes?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O reator foi retirado de serviço?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Foi instalado um tubo provisório para a produção continuar?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A modificação foi avaliada e testada por completo?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O desvio passou por inspeção e teste antes de operar?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O cargo de engenheiro mecânico da fábrica estava preenchido?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O desvio foi projetado por pessoas sem qualificação?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O tubo provisório se rompeu?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O que escapou formou uma mistura inflamável?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A mistura se incendiou e explodiu?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Aconteceu num dia útil, com o prédio de escritórios cheio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A sala de controle ficava longe da planta?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Dezoito pessoas morreram na sala de controle?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O desastre levou a mudanças nas regras de segurança?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "A causa exata da ruptura do tubo é conhecida com certeza?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A explosão afetou moradores fora da fábrica?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O nome da empresa é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O reator rachado explodiu?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma fábrica que explode sugere sabotagem ou um erro de operação no momento.",
+    "Um remendo provisório sugere um defeito pequeno e passageiro.",
+    "A tragédia num sábado sugere que a fábrica estava parada."
+  ],
+  "tags": [
+    "trabalho",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real de Flixborough (Inglaterra, 1º de junho de 1974), descrito pelo HSE do Reino Unido, pela IChemE e pela revista The Chemical Engineer. Sem nomes. A causa exata da ruptura do tubo é debatida, e a história diz isso."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 1º de junho de 1974, um sábado, uma explosão destruiu a fábrica Nypro, em Flixborough, matou 28 trabalhadores e feriu outros 36 no local e 53 fora dele.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Flixborough (Nypro UK) Explosion 1st June 1974",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseflixboroug74.htm"
+          },
+          {
+            "titulo": "The Chemical Engineer (2024): Flixborough 50 Years On, Lessons for Managers and Engineers Today",
+            "url": "https://www.thechemicalengineer.com/2024/05/30/flixborough-50-years-lessons-managers-and-engineers-today"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 27 de março, um reator vazou ciclo-hexano por uma rachadura, e a fábrica o retirou de serviço, instalando um desvio (bypass) para continuar a produção.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Flixborough (Nypro UK) Explosion 1st June 1974",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseflixboroug74.htm"
+          },
+          {
+            "titulo": "The Chemical Engineer (2024): Flixborough 50 Years On, Lessons for Managers and Engineers Today",
+            "url": "https://www.thechemicalengineer.com/2024/05/30/flixborough-50-years-lessons-managers-and-engineers-today"
+          },
+          {
+            "titulo": "IChemE: Lessons Learned Database, Temporary Reactor Bypass Line Rupture (Flixborough)",
+            "url": "https://www.icheme.org/media/14091/flixborough-incident-summary-01-jun-74.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A explosão veio da ruptura do desvio provisório de 20 polegadas, que soltou uma grande quantidade de ciclo-hexano quente, formando uma mistura inflamável que explodiu.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Flixborough (Nypro UK) Explosion 1st June 1974",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseflixboroug74.htm"
+          },
+          {
+            "titulo": "IChemE: Lessons Learned Database, Temporary Reactor Bypass Line Rupture (Flixborough)",
+            "url": "https://www.icheme.org/media/14091/flixborough-incident-summary-01-jun-74.pdf"
+          },
+          {
+            "titulo": "The Chemical Engineer (2024): Flixborough 50 Years On, Lessons for Managers and Engineers Today",
+            "url": "https://www.thechemicalengineer.com/2024/05/30/flixborough-50-years-lessons-managers-and-engineers-today"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A modificação foi feita sem avaliação completa das consequências e sem inspeção e teste do desvio.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Flixborough (Nypro UK) Explosion 1st June 1974",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseflixboroug74.htm"
+          },
+          {
+            "titulo": "IChemE: Lessons Learned Database, Temporary Reactor Bypass Line Rupture (Flixborough)",
+            "url": "https://www.icheme.org/media/14091/flixborough-incident-summary-01-jun-74.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O cargo de engenheiro mecânico da fábrica estava vago, e por isso o desvio foi projetado por pessoas sem qualificação, sem seguir normas de projeto.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "IChemE: Lessons Learned Database, Temporary Reactor Bypass Line Rupture (Flixborough)",
+            "url": "https://www.icheme.org/media/14091/flixborough-incident-summary-01-jun-74.pdf"
+          },
+          {
+            "titulo": "The Chemical Engineer (2024): Flixborough 50 Years On, Lessons for Managers and Engineers Today",
+            "url": "https://www.thechemicalengineer.com/2024/05/30/flixborough-50-years-lessons-managers-and-engineers-today"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Dezoito pessoas morreram na sala de controle, que ficava perto da planta, quando as janelas se estilhaçaram e o teto desabou.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Flixborough (Nypro UK) Explosion 1st June 1974",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseflixboroug74.htm"
+          },
+          {
+            "titulo": "IChemE: Lessons Learned Database, Temporary Reactor Bypass Line Rupture (Flixborough)",
+            "url": "https://www.icheme.org/media/14091/flixborough-incident-summary-01-jun-74.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O número de mortos teria sido maior se a explosão tivesse acontecido num dia útil, porque o prédio de escritórios estava vazio.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Flixborough (Nypro UK) Explosion 1st June 1974",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseflixboroug74.htm"
+          },
+          {
+            "titulo": "IChemE: Lessons Learned Database, Temporary Reactor Bypass Line Rupture (Flixborough)",
+            "url": "https://www.icheme.org/media/14091/flixborough-incident-summary-01-jun-74.pdf"
+          },
+          {
+            "titulo": "The Chemical Engineer (2024): Flixborough 50 Years On, Lessons for Managers and Engineers Today",
+            "url": "https://www.thechemicalengineer.com/2024/05/30/flixborough-50-years-lessons-managers-and-engineers-today"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A explosão danificou quase duas mil casas, lojas e fábricas em volta e mudou o modo como fábricas perigosas são projetadas, operadas e regulamentadas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "IChemE: Lessons Learned Database, Temporary Reactor Bypass Line Rupture (Flixborough)",
+            "url": "https://www.icheme.org/media/14091/flixborough-incident-summary-01-jun-74.pdf"
+          },
+          {
+            "titulo": "The Chemical Engineer (2024): Flixborough 50 Years On, Lessons for Managers and Engineers Today",
+            "url": "https://www.thechemicalengineer.com/2024/05/30/flixborough-50-years-lessons-managers-and-engineers-today"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As causas de fundo incluíram gestão de mudanças inadequada, falta de competência em engenharia e falta de reconhecimento do risco de uma explosão desse tamanho.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Chemical Engineer (2024): Flixborough 50 Years On, Lessons for Managers and Engineers Today",
+            "url": "https://www.thechemicalengineer.com/2024/05/30/flixborough-50-years-lessons-managers-and-engineers-today"
+          },
+          {
+            "titulo": "IChemE: Lessons Learned Database, Temporary Reactor Bypass Line Rupture (Flixborough)",
+            "url": "https://www.icheme.org/media/14091/flixborough-incident-summary-01-jun-74.pdf"
+          },
+          {
+            "titulo": "HSE (Reino Unido): Flixborough (Nypro UK) Explosion 1st June 1974",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseflixboroug74.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A causa exata da ruptura do desvio é discutida: o HSE fala de um possível incêndio num tubo vizinho de 8 polegadas, e a IChemE aponta a instabilidade e a ruptura de um fole do desvio.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Flixborough (Nypro UK) Explosion 1st June 1974",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseflixboroug74.htm"
+          },
+          {
+            "titulo": "IChemE: Lessons Learned Database, Temporary Reactor Bypass Line Rupture (Flixborough)",
+            "url": "https://www.icheme.org/media/14091/flixborough-incident-summary-01-jun-74.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

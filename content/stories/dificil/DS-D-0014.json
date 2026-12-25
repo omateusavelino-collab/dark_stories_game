@@ -1,0 +1,259 @@
+{
+  "id": "DS-D-0014",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "O teste da turbina",
+  "enigma": "Numa madrugada de 1986, uma equipe fazia um teste de segurança, antes de uma manutenção programada, para saber se a turbina, ao desacelerar, daria energia às bombas de resfriamento durante uma queda de força. Ninguém avisou os operadores de que o teste tinha implicações nucleares. Quando perceberam que o reator estava instável, apertaram o botão de emergência, o botão que existe para o caso de tudo dar errado. Em segundos, o reator foi destruído. Um relatório internacional depois mudou a ênfase de quem acusava.",
+  "solucao": "O reator RBMK era moderado a grafite, e em certas condições mais vapor significava mais reatividade, o coeficiente de vazio positivo. Antes do teste, a potência caiu de forma não planejada, o xenônio acumulou, muitas barras de controle foram retiradas e a margem de reatividade ficou baixa. O teste de segurança foi feito sem boa troca de informações com o pessoal de segurança do reator, e os operadores não sabiam do risco nuclear. O projeto das barras de controle era defeituoso, de modo que o botão de emergência podia, de início, acrescentar reatividade, e em segundos houve um aumento de potência que destruiu o reator. O relatório INSAG-7 passou a dar mais peso ao projeto defeituoso das barras e dos sistemas de segurança, e menos à ação dos operadores.",
+  "solucao_resumo": "Num núcleo instável, um defeito no projeto das barras de controle fez o botão de emergência aumentar a potência no início, e o reator foi destruído em segundos.",
+  "dificuldade": {
+    "nota": 10,
+    "saltos": 6,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 40
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O teste verificava se a turbina em desaceleração alimentaria as bombas de resfriamento numa queda de energia."
+    },
+    {
+      "id": "f2",
+      "texto": "A equipe do teste e o pessoal de segurança do reator não se comunicaram, e os operadores não sabiam do risco."
+    },
+    {
+      "id": "f3",
+      "texto": "O reator tinha um coeficiente de vazio positivo: mais vapor podia significar mais potência."
+    },
+    {
+      "id": "f4",
+      "texto": "A potência caiu antes do teste, o xenônio se acumulou e muitas barras foram retiradas."
+    },
+    {
+      "id": "f5",
+      "texto": "O projeto das barras de controle era defeituoso, e o botão de emergência podia, de início, acrescentar reatividade."
+    },
+    {
+      "id": "f6",
+      "texto": "O relatório INSAG-7 deu mais peso ao projeto defeituoso e à falta de cultura de segurança do que à ação dos operadores."
+    }
+  ],
+  "dicas": [
+    "O botão feito para salvar teve um defeito de projeto.",
+    "O teste era visto como elétrico, e a parte nuclear ficou de fora.",
+    "O reator estava num estado que poucos entendiam, e quem o operava não foi avisado."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O reator foi atacado por alguém?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O acidente aconteceu durante um teste?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O teste verificava o resfriamento numa queda de energia?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A equipe do teste e o pessoal de segurança do reator se comunicaram bem?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Os operadores sabiam do risco nuclear do teste?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Em certas condições, mais vapor no reator podia aumentar a potência?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Esse efeito se chama coeficiente de vazio positivo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A potência caiu antes do teste?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Muitas barras de controle foram retiradas antes do teste?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O projeto das barras de controle tinha um defeito?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O botão de emergência podia aumentar a reatividade no início?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O relatório INSAG-7 deslocou a ênfase dos operadores para o projeto?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "Houve um problema de cultura de segurança na usina?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve um terremoto antes do acidente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os operadores respeitaram todos os procedimentos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os operadores foram os únicos responsáveis pelo acidente?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da cidade vizinha é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um reator que explode sugere que houve sabotagem ou ataque.",
+    "Um teste feito por equipe técnica sugere que tudo foi planejado.",
+    "Operadores acionando o botão de emergência sugerem pânico ou erro puro."
+  ],
+  "tags": [
+    "tecnologia",
+    "historia",
+    "cidade"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real de Chernobyl (26 de abril de 1986), descrito pela World Nuclear Association, pela IAEA (INSAG-7), pela A3A Engenharia e pelo Reactor Atlas. Sem nomes e sem números de mortos."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 26 de abril de 1986, o reator 4 de Chernobyl foi destruído durante um teste de segurança feito antes de uma manutenção programada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "World Nuclear Association: Chernobyl Accident Appendix 1, Sequence of Events",
+            "url": "https://www.world-nuclear.org/information-library/appendices/chernobyl-accident-appendix-1-sequence-of-events"
+          },
+          {
+            "titulo": "Reactor Atlas: The Chernobyl accident, step by step",
+            "url": "https://reactoratlas.com/en/wiki/accidents/chernobyl"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O teste verificava se a turbina em desaceleração podia fornecer energia às bombas de resfriamento até os geradores a diesel entrarem em ação, numa perda de energia elétrica da usina.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "World Nuclear Association: Chernobyl Accident Appendix 1, Sequence of Events",
+            "url": "https://www.world-nuclear.org/information-library/appendices/chernobyl-accident-appendix-1-sequence-of-events"
+          },
+          {
+            "titulo": "Reactor Atlas: The Chernobyl accident, step by step",
+            "url": "https://reactoratlas.com/en/wiki/accidents/chernobyl"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O teste foi feito sem troca de informações entre a equipe do teste e o pessoal de segurança do reator, e os operadores não foram alertados do risco nuclear.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "World Nuclear Association: Chernobyl Accident Appendix 1, Sequence of Events",
+            "url": "https://www.world-nuclear.org/information-library/appendices/chernobyl-accident-appendix-1-sequence-of-events"
+          },
+          {
+            "titulo": "IAEA: The Chernobyl Accident, Updating of INSAG-1 (INSAG-7), resumo da publicação",
+            "url": "https://www-pub.iaea.org/MTCD/Publications/PubDetAR.asp?pubId=3786"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O reator RBMK tinha moderador de grafite e água que fervia nos canais, e em certas condições mais vapor podia significar mais reatividade, o chamado coeficiente de vazio positivo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Reactor Atlas: The Chernobyl accident, step by step",
+            "url": "https://reactoratlas.com/en/wiki/accidents/chernobyl"
+          },
+          {
+            "titulo": "A3A Engenharia: Positive Void Coefficient in the RBMK & Chernobyl Reactor 4",
+            "url": "https://a3aengenharia.com/en-us/content/technical-articles/chernobyl-rbmk-positive-void-coefficient-reactor-4/"
+          },
+          {
+            "titulo": "World Nuclear Association: Chernobyl Accident Appendix 1, Sequence of Events",
+            "url": "https://www.world-nuclear.org/information-library/appendices/chernobyl-accident-appendix-1-sequence-of-events"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Antes do teste, a potência caiu de forma não planejada, o xenônio-135 acumulou, muitas barras de controle foram retiradas e a margem de reatividade ficou baixa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "A3A Engenharia: Chernobyl, Iodine, Xenon, and the Core Poisoning",
+            "url": "https://a3aengenharia.com/en-us/content/technical-articles/chernobyl-iodine-xenon-core-poisoning-unit-4/"
+          },
+          {
+            "titulo": "A3A Engenharia: Positive Void Coefficient in the RBMK & Chernobyl Reactor 4",
+            "url": "https://a3aengenharia.com/en-us/content/technical-articles/chernobyl-rbmk-positive-void-coefficient-reactor-4/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O projeto das barras de controle e dos sistemas de segurança era defeituoso, e as barras podiam, de início, acrescentar reatividade ao serem inseridas, o que levou a um aumento de potência em segundos depois do acionamento do botão de emergência.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "IAEA: The Chernobyl Accident, Updating of INSAG-1 (INSAG-7), resumo da publicação",
+            "url": "https://www-pub.iaea.org/MTCD/Publications/PubDetAR.asp?pubId=3786"
+          },
+          {
+            "titulo": "Reactor Atlas: The Chernobyl accident, step by step",
+            "url": "https://reactoratlas.com/en/wiki/accidents/chernobyl"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O relatório INSAG-7 deslocou a ênfase da ação dos operadores para o projeto defeituoso das barras de controle e dos sistemas de segurança, e apontou falhas na regulação e na gestão da segurança; a World Nuclear Association também descreve o projeto como ruim do ponto de vista da segurança e a falta de cultura de segurança.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "IAEA: The Chernobyl Accident, Updating of INSAG-1 (INSAG-7), resumo da publicação",
+            "url": "https://www-pub.iaea.org/MTCD/Publications/PubDetAR.asp?pubId=3786"
+          },
+          {
+            "titulo": "World Nuclear Association: Chernobyl Accident Appendix 1, Sequence of Events",
+            "url": "https://www.world-nuclear.org/information-library/appendices/chernobyl-accident-appendix-1-sequence-of-events"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "id": "DS-F-0027",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "O fôlego longo",
+  "enigma": "Antes de um desafio entre amigos de atravessar a piscina nadando debaixo d'água, um rapaz respirou fundo e rápido por um minuto, para 'encher os pulmões'. Ele mergulhou, nadou devagar, sem se debater, e não voltou à tona. Foi achado imóvel no fundo, num trecho raso. Nadava muito bem, a água estava calma e nada o prendia.",
+  "solucao": "Ele fez hiperventilação, respirar rápido e fundo, antes de nadar debaixo d'água, e continuou segurando a respiração durante o esforço. Essas duas práticas podem deixar o corpo sem oxigênio suficiente (hipóxia), e a pessoa pode perder a consciência, e por isso ele não se debateu. Pode acontecer em água de qualquer profundidade: a Cruz Vermelha chama de apagão hipóxico e evita o termo apagão em águas rasas, porque a profundidade não é o fator. A regra é nunca hiperventilar antes de nadar submerso nem forçar a apneia, e os salva-vidas ficam atentos a quem está imóvel na água.",
+  "solucao_resumo": "Ele hiperventilou e segurou o fôlego nadando; o oxigênio acabou, ele apagou e se afogou.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 9
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Ele respirou rápido e fundo antes de mergulhar (hiperventilação)."
+    },
+    {
+      "id": "f2",
+      "texto": "Ele prolongou a apneia nadando debaixo d'água."
+    },
+    {
+      "id": "f3",
+      "texto": "O corpo ficou sem oxigênio suficiente (hipóxia) e ele perdeu a consciência."
+    },
+    {
+      "id": "f4",
+      "texto": "A profundidade não importa: pode acontecer em qualquer água."
+    }
+  ],
+  "dicas": [
+    "O corpo dele traiu o preparo que ele achava que ajudava.",
+    "Respirar rápido antes do mergulho enganou o corpo.",
+    "O oxigênio acabou e ele apagou, sem se debater."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Ele bateu a cabeça na borda?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele teve uma cãibra?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O preparo dele antes do mergulho foi respirar rápido e fundo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Respirar assim antes de mergulhar é uma prática segura?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ele estava segurando a respiração durante um esforço de nadar?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Faltou oxigênio no cérebro dele?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Ele ficou inconsciente debaixo d'água?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A profundidade da piscina foi o fator principal?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O mesmo risco existe numa piscina funda?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Alguém o empurrou ou o segurou debaixo d'água?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele foi sugado por um ralo da piscina?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A água estava muito fria?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os amigos poderiam ouvi-lo gritar por ajuda?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A hiperventilação foi o único fator que contribuiu para o apagão?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A marca dos óculos de natação importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Nadador bom encontrado imóvel no fundo sugere cãibra, batida de cabeça ou ralo."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em declaração conjunta da Cruz Vermelha, da USA Swimming e da YMCA, e em orientação da RLSS UK, sobre apagão hipóxico. Rapaz e piscina inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Hiperventilar antes de nadar debaixo d'água e prolongar a apneia são práticas perigosas que podem causar hipóxia e perda de consciência.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Cruz Vermelha, USA Swimming e YMCA: declaração conjunta sobre apagão hipóxico (2022)",
+            "url": "https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2022%20Hypoxic%20Blackout%20-%20Joint%20Statement%20-%20Red%20Cross%20Y%20USA%20Swimming%2010-31-2022.pdf"
+          },
+          {
+            "titulo": "RLSS UK: Shallow Water Blackout, Hyperventilation, and Breath Holding (GS005)",
+            "url": "https://www.rlss.org.uk/shallow-water-blackout-hyperventilation-and-breath-holding-gs005"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O apagão por hipóxia pode ocorrer em água de qualquer profundidade, e a profundidade não é o fator que o causa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Cruz Vermelha, USA Swimming e YMCA: declaração conjunta sobre apagão hipóxico (2022)",
+            "url": "https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2022%20Hypoxic%20Blackout%20-%20Joint%20Statement%20-%20Red%20Cross%20Y%20USA%20Swimming%2010-31-2022.pdf"
+          },
+          {
+            "titulo": "RLSS UK: Shallow Water Blackout, Hyperventilation, and Breath Holding (GS005)",
+            "url": "https://www.rlss.org.uk/shallow-water-blackout-hyperventilation-and-breath-holding-gs005"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Salva-vidas são treinados para reagir rápido a quem está imóvel na água, por qualquer motivo, e a orientação é não permitir hiperventilação antes de apneia.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Cruz Vermelha, USA Swimming e YMCA: declaração conjunta sobre apagão hipóxico (2022)",
+            "url": "https://www.redcross.org/content/dam/redcross/training-services/scientific-advisory-council/2022%20Hypoxic%20Blackout%20-%20Joint%20Statement%20-%20Red%20Cross%20Y%20USA%20Swimming%2010-31-2022.pdf"
+          },
+          {
+            "titulo": "RLSS UK: Shallow Water Blackout, Hyperventilation, and Breath Holding (GS005)",
+            "url": "https://www.rlss.org.uk/shallow-water-blackout-hyperventilation-and-breath-holding-gs005"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

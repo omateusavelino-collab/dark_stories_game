@@ -1,0 +1,258 @@
+{
+  "id": "DS-D-0011",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Quatro minutos no escuro",
+  "enigma": "Numa noite sobre o oceano, a mais de dez mil metros, um avião de passageiros perfeitamente em ordem, com os motores funcionando, caiu em menos de cinco minutos. Não houve explosão, incêndio, sequestro nem falha dos motores. A tripulação não enviou nenhum pedido de socorro, e o comandante nem estava na cabine. Só dois anos depois, com as caixas-pretas no fundo do mar, se soube o que os pilotos faziam e no que acreditavam.",
+  "solucao": "O avião estava intacto, com os motores funcionando. Cristais de gelo provavelmente entupiram as sondas que medem a velocidade, e as indicações ficaram inconsistentes. Quando as leituras não batem, o piloto automático se desconecta, o que é o sistema funcionando como previsto. O copiloto, pilotando à mão, puxou repetidamente o manche para trás. Isso levou o avião a subir, a perder velocidade e a entrar em estol aerodinâmico, em que as asas deixam de sustentar o avião. A tripulação nunca entendeu que o avião estava em estol, e o comandante, que estava descansando fora da cabine, voltou tarde. O avião caiu em menos de cinco minutos. As caixas-pretas só foram achadas dois anos depois, e foi só então que se soube o que aconteceu dentro da cabine.",
+  "solucao_resumo": "Gelo nos sensores desligou o piloto automático, e os pilotos, sem entender o estol, puxaram o manche até o avião cair.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 6,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 32
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O avião estava intacto e os motores funcionavam."
+    },
+    {
+      "id": "f2",
+      "texto": "O gelo bloqueou os sensores de velocidade e as leituras ficaram inconsistentes."
+    },
+    {
+      "id": "f3",
+      "texto": "O piloto automático se desconectou, e a tripulação passou a pilotar à mão."
+    },
+    {
+      "id": "f4",
+      "texto": "O copiloto puxou o manche para trás, e o avião entrou em estol aerodinâmico."
+    },
+    {
+      "id": "f5",
+      "texto": "A tripulação não entendeu que o avião estava em estol."
+    },
+    {
+      "id": "f6",
+      "texto": "As caixas-pretas só foram recuperadas quase dois anos depois."
+    }
+  ],
+  "dicas": [
+    "O avião estava bem, e as pessoas agiram com o que viam.",
+    "Um instrumento que mede a velocidade deu informação confusa.",
+    "O que parecia a atitude certa deixou o avião sem sustentação."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Os motores falharam?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Houve uma explosão ou um sequestro?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O avião estava inteiro e funcionando no início?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Um sensor de velocidade teve problema?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O gelo obstruiu os sensores?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O piloto automático se desligou?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os pilotos passaram a pilotar à mão?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O copiloto puxou o manche para trás?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O avião ficou sem sustentação das asas, em estol?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A tripulação percebeu logo que o avião estava em estol?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A causa foi um único erro isolado do copiloto?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O comandante estava na cabine no início do problema?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve um pedido de socorro pelo rádio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os gravadores foram achados logo?",
+      "resposta": "nao",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "O avião caiu em menos de cinco minutos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O mau tempo, como tempestades, teve alguma relação?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da companhia é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O número de passageiros importa para a solução?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um avião perfeito que cai sugere sabotagem ou falha de motor.",
+    "Silêncio no rádio sugere pilotos incapacitados.",
+    "Uma tempestade sugere raio ou turbulência severa como causa."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do voo Air France 447 (2009), descrito pela Wikipedia, pela v1prep, pela AeroCorner e pela AeroTime. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 1º de junho de 2009, o voo AF447, um Airbus A330 do Rio de Janeiro a Paris, caiu no Atlântico e matou os 228 a bordo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Air France Flight 447",
+            "url": "https://en.wikipedia.org/wiki/Air_France_Flight_447"
+          },
+          {
+            "titulo": "v1prep: Air France 447, BEA Findings, Pitot Icing and the Stall",
+            "url": "https://v1prep.com/crash-investigations/air-france-flight-447.html"
+          },
+          {
+            "titulo": "AeroTime: The story of Air France Flight 447",
+            "url": "https://www.aerotime.aero/articles/31170-the-story-of-air-france-flight-447"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Cristais de gelo provavelmente obstruíram as sondas de velocidade (tubos de Pitot), causando indicações de velocidade inconsistentes, e o piloto automático se desconectou.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Air France Flight 447",
+            "url": "https://en.wikipedia.org/wiki/Air_France_Flight_447"
+          },
+          {
+            "titulo": "v1prep: Air France 447, BEA Findings, Pitot Icing and the Stall",
+            "url": "https://v1prep.com/crash-investigations/air-france-flight-447.html"
+          },
+          {
+            "titulo": "AeroCorner: Air France Flight 447, The Pitot Tube Failure",
+            "url": "https://aerocorner.com/blog/air-france-447/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O avião, com motores funcionando e estrutura intacta, passou a ser pilotado manualmente, e o copiloto puxou repetidamente o manche para trás, o que levou a um estol aerodinâmico que a tripulação não corrigiu.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Air France Flight 447",
+            "url": "https://en.wikipedia.org/wiki/Air_France_Flight_447"
+          },
+          {
+            "titulo": "v1prep: Air France 447, BEA Findings, Pitot Icing and the Stall",
+            "url": "https://v1prep.com/crash-investigations/air-france-flight-447.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O comandante estava fora da cabine, em descanso, quando o piloto automático se desconectou.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "AeroCorner: Air France Flight 447, The Pitot Tube Failure",
+            "url": "https://aerocorner.com/blog/air-france-447/"
+          },
+          {
+            "titulo": "AeroTime: The story of Air France Flight 447",
+            "url": "https://www.aerotime.aero/articles/31170-the-story-of-air-france-flight-447"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O avião caiu em menos de cinco minutos depois da desconexão do piloto automático, sem nenhuma mensagem de emergência.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "AeroTime: The story of Air France Flight 447",
+            "url": "https://www.aerotime.aero/articles/31170-the-story-of-air-france-flight-447"
+          },
+          {
+            "titulo": "v1prep: Air France 447, BEA Findings, Pitot Icing and the Stall",
+            "url": "https://v1prep.com/crash-investigations/air-france-flight-447.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As caixas-pretas só foram recuperadas em maio de 2011, quase dois anos depois do acidente.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Air France Flight 447",
+            "url": "https://en.wikipedia.org/wiki/Air_France_Flight_447"
+          },
+          {
+            "titulo": "AeroTime: The story of Air France Flight 447",
+            "url": "https://www.aerotime.aero/articles/31170-the-story-of-air-france-flight-447"
+          },
+          {
+            "titulo": "AeroCorner: Air France Flight 447, The Pitot Tube Failure",
+            "url": "https://aerocorner.com/blog/air-france-447/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

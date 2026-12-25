@@ -1,0 +1,171 @@
+{
+  "id": "DS-F-0012",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Festa na piscina",
+  "enigma": "Numa festa de piscina com música alta e vinte pessoas, uma mulher que sabia nadar afundou a poucos metros de um grupo que conversava na borda. Ninguém ouviu um grito nem viu um pedido de socorro. Só perceberam quando ela já estava no fundo.",
+  "solucao": "Ela se afogou, e foi em silêncio. Ao contrário do que a TV mostra, o afogamento costuma ser rápido e silencioso: quem está sem ar usa o fôlego para respirar e não consegue gritar nem acenar. Os braços empurram a água para baixo, tentando levantar a boca, o corpo fica na vertical e quase não se move. De fora parece que a pessoa está só brincando. Por isso o grupo, a poucos metros, não percebeu.",
+  "solucao_resumo": "Ela se afogou em silêncio, sem gritar nem acenar, e parecia estar só brincando.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 8
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Ela estava se afogando de verdade."
+    },
+    {
+      "id": "f2",
+      "texto": "O afogamento costuma ser silencioso e rápido."
+    },
+    {
+      "id": "f3",
+      "texto": "Quem se afoga não consegue gritar nem acenar."
+    },
+    {
+      "id": "f4",
+      "texto": "De fora, parecia que ela estava só brincando na água."
+    }
+  ],
+  "dicas": [
+    "O que matou ela quase nunca é como a TV mostra.",
+    "Ela precisou do pouco fôlego que tinha para respirar.",
+    "Quem se afoga não grita nem acena, e parece estar brincando."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém a empurrou na piscina?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela se afogou de verdade?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O afogamento costuma ser mais silencioso do que se pensa?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Quem se afoga costuma gritar por ajuda?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Ela estava sem ar para pedir ajuda?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os braços dela empurravam a água para baixo?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "De fora, parecia que ela estava brincando?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A música alta impediu que ouvissem o pedido de socorro dela?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "Ela tinha bebido demais?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Ela teve um mal súbito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A profundidade da piscina é necessária para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O tamanho do grupo que conversava importa?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Alguém percebeu o que acontecia e não ajudou?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela batia os braços para o alto para chamar atenção?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Vinte pessoas por perto e ninguém reage sugere descaso, ou que a morte aconteceu em outro lugar."
+  ],
+  "tags": [
+    "casa",
+    "viagem"
+  ],
+  "mecanismo": "ponto_de_vista",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no que o CDC, a Cruz Vermelha e o Divers Alert Network ensinam sobre como o afogamento realmente se parece. Pessoas e cena inventadas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O afogamento acontece em segundos e costuma ser silencioso.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CDC: Preventing Drowning",
+            "url": "https://www.cdc.gov/drowning/prevention/index.html"
+          },
+          {
+            "titulo": "Divers Alert Network: What Drowning Really Looks Like",
+            "url": "https://dan.org/alert-diver/article/what-drowning-really-looks-like/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Quem se afoga quase não faz barulho, não acena nem pede ajuda, ao contrário do que a TV mostra, e os braços empurram a água para baixo para tentar levantar a boca.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Divers Alert Network: What Drowning Really Looks Like",
+            "url": "https://dan.org/alert-diver/article/what-drowning-really-looks-like/"
+          },
+          {
+            "titulo": "American Red Cross: Would You Know What to Do? (PDF)",
+            "url": "https://www.redcross.org/content/dam/redcross/atg/PDF_s/Preparedness___Disaster_Recovery/Disaster_Preparedness/Water_Safety/WouldYouKnowWhattodo.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Quem está em perigo pode parecer que 'está brincando', e por isso nunca se deve presumir que o nadador está só se divertindo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "American Red Cross: Would You Know What to Do? (PDF)",
+            "url": "https://www.redcross.org/content/dam/redcross/atg/PDF_s/Preparedness___Disaster_Recovery/Disaster_Preparedness/Water_Safety/WouldYouKnowWhattodo.pdf"
+          },
+          {
+            "titulo": "Divers Alert Network: What Drowning Really Looks Like",
+            "url": "https://dan.org/alert-diver/article/what-drowning-really-looks-like/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

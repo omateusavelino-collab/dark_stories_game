@@ -1,0 +1,181 @@
+{
+  "id": "DS-D-0002",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "As roupas na neve",
+  "enigma": "Numa manhã de inverno, uma equipe de busca encontrou um homem morto na neve, sem casaco e sem sapatos, com as roupas espalhadas atrás dele. Não havia pegadas de mais ninguém, e a carteira continuava no bolso da calça. Um colega o tinha visto, horas antes, com todo o agasalho.",
+  "solucao": "O homem se perdeu numa caminhada e passou horas no frio, até a temperatura do corpo cair a níveis de hipotermia severa. A explicação mais aceita para o que veio depois é que, nessa fase, os vasos sanguíneos da pele deixam de se contrair e o sangue mais quente do centro do corpo inunda a pele, causando uma sensação intensa e falsa de calor. Convencido de que estava com calor, ele tirou o casaco, os sapatos e outras peças, e morreu logo depois. Esse comportamento, chamado despir paradoxal, é conhecido na medicina legal e já levou investigadores a suspeitar de crime em casos de hipotermia.",
+  "solucao_resumo": "Com hipotermia severa, ele sentiu um calor falso e tirou a própria roupa, o chamado despir paradoxal.",
+  "dificuldade": {
+    "nota": 8,
+    "saltos": 4,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 25
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Ele estava sozinho: ninguém o atacou nem o despiu."
+    },
+    {
+      "id": "f2",
+      "texto": "Ele morreu de frio (hipotermia)."
+    },
+    {
+      "id": "f3",
+      "texto": "Ele mesmo tirou a própria roupa."
+    },
+    {
+      "id": "f4",
+      "texto": "Antes de morrer, sentiu um calor intenso e falso."
+    },
+    {
+      "id": "f5",
+      "texto": "Esse comportamento é um fenômeno conhecido, o despir paradoxal, que já enganou investigadores."
+    }
+  ],
+  "dicas": [
+    "A cena parece obra de outra pessoa, mas não foi.",
+    "O frio que o matou fez o corpo dele sentir o contrário do que acontecia.",
+    "Perto do fim, ele sentiu um calor falso e tirou a própria roupa."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém atacou ou assaltou o homem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele foi envenenado?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele morreu de frio?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Ele estava sozinho quando morreu?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ele mesmo tirou a própria roupa?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Ele sentiu calor antes de morrer?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Esse comportamento é conhecido pela medicina?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Casos parecidos já levaram a polícia a suspeitar de crime?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Ele tirou a roupa por uma escolha lúcida e racional?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um animal selvagem o atacou?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele estava bêbado?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A confusão mental teve algum papel na cena?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "Ele morreu em poucos minutos de exposição ao frio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A carteira intacta indica que não foi um assalto?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Ele estava ao ar livre quando morreu?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Roupas espalhadas e descalço na neve sugerem que alguém o despiu, mas ele fez isso sozinho.",
+    "Carteira intacta e sem pegadas sugerem um crime bem planejado, mas não houve crime.",
+    "Estar sem casaco sugere que ele não sentia frio, mas era o contrário."
+  ],
+  "tags": [
+    "floresta",
+    "viagem"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em fenômeno descrito na literatura de medicina legal (despir paradoxal na hipotermia). Cena e personagem inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em hipotermia grave a pessoa pode tirar a própria roupa (despir paradoxal).",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Rothschild e Schneider (1995): Terminal burrowing behaviour, a phenomenon of lethal hypothermia",
+            "url": "https://scholars.mssm.edu/en/publications/terminal-burrowing-behaviour-a-phenomenon-of-lethal-hypothermia-3/"
+          },
+          {
+            "titulo": "Wikipedia: Hypothermia",
+            "url": "https://en.wikipedia.org/wiki/Hypothermia"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A explicação mais citada para o despir paradoxal é a vasodilatação periférica, que produz uma sensação de calor.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Rothschild e Schneider (1995): Terminal burrowing behaviour, a phenomenon of lethal hypothermia",
+            "url": "https://scholars.mssm.edu/en/publications/terminal-burrowing-behaviour-a-phenomenon-of-lethal-hypothermia-3/"
+          },
+          {
+            "titulo": "Biology Insights: What Is Paradoxical Undressing in Hypothermia?",
+            "url": "https://biologyinsights.com/what-is-paradoxical-undressing-in-hypothermia/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Cenas de morte por hipotermia com despir paradoxal já levaram investigadores a suspeitar de crime.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "IFLScience: Paradoxical Undressing, why people get naked in the final stages of hypothermia",
+            "url": "https://www.iflscience.com/paradoxical-undressing-why-people-get-naked-in-the-final-stages-of-hypothermia-69658"
+          },
+          {
+            "titulo": "Biology Insights: What Is Paradoxical Undressing in Hypothermia?",
+            "url": "https://biologyinsights.com/what-is-paradoxical-undressing-in-hypothermia/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

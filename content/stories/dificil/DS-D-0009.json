@@ -1,0 +1,222 @@
+{
+  "id": "DS-D-0009",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "A manhã gelada",
+  "enigma": "Num dia gelado de janeiro de 1986, um foguete levou sete tripulantes ao espaço sob transmissão ao vivo, e 73 segundos depois o veículo se desintegrou. Na noite anterior, os engenheiros da empresa que fazia uma das peças tinham sido contra o lançamento, por causa da temperatura, e a decisão final foi tomada por outras pessoas, que não sabiam de tudo. O defeito estava numa peça de borracha, e o frio fez dela um perigo.",
+  "solucao": "O veículo se desintegrou porque o gás quente vazou por uma junta do propulsor sólido direito. Os anéis de vedação de borracha (O-rings) dessa junta não vedaram, porque a manhã estava com temperaturas recordes de frio, e o frio endurece a borracha e reduz a vedação. O gás queimou o suporte e depois o tanque externo, e a estrutura se rompeu. Na véspera, os engenheiros do fornecedor tinham recomendado não lançar abaixo de 53 °F, mas a gerência da empresa reverteu depois de questionamentos da NASA. A Comissão Rogers concluiu que a decisão de lançar foi falha: houve falhas de comunicação, conflito entre dados de engenharia e julgamento gerencial, e uma estrutura que permitia que problemas de segurança contornassem os gerentes principais.",
+  "solucao_resumo": "O frio endureceu os anéis de borracha, o gás vazou e destruiu o veículo, num lançamento aprovado contra a recomendação dos engenheiros.",
+  "dificuldade": {
+    "nota": 8,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 24
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O veículo se desintegrou 73 segundos após o lançamento."
+    },
+    {
+      "id": "f2",
+      "texto": "A causa imediata foi a falha de anéis de vedação de borracha numa junta do propulsor."
+    },
+    {
+      "id": "f3",
+      "texto": "O frio recorde da manhã endureceu a borracha e reduziu a vedação."
+    },
+    {
+      "id": "f4",
+      "texto": "Engenheiros do fornecedor tinham recomendado não lançar com frio, e a gerência reverteu a recomendação."
+    },
+    {
+      "id": "f5",
+      "texto": "A comissão apontou falhas de comunicação e uma estrutura que deixava a segurança contornar os gerentes."
+    }
+  ],
+  "dicas": [
+    "A causa era uma peça simples, e não uma complexa.",
+    "O tempo, e não a máquina, deixou a peça vulnerável.",
+    "A decisão de lançar não tinha todas as informações."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O veículo explodiu por um erro de navegação?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Foi um ataque?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O veículo se desintegrou pouco mais de um minuto depois do lançamento?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A causa imediata foi uma falha na vedação de uma junta?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A peça de vedação era de borracha?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A temperatura da manhã teve papel?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O frio deixou a borracha mais dura e menos capaz de vedar?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Alguém tinha alertado contra o lançamento na véspera?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A recomendação dos engenheiros foi mantida?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A decisão de lançar foi tomada com todas as informações disponíveis?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Houve falhas de comunicação na decisão?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O motor principal falhou?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve um erro dos tripulantes?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O lançamento tinha sido adiado antes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A culpa pode ser atribuída só à peça de borracha?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome de um dos tripulantes é necessário para resolver?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma desintegração em voo sugere falha do motor principal.",
+    "Um lançamento ao vivo sugere que tudo foi checado.",
+    "O frio sugere que o problema foi gelo no combustível."
+  ],
+  "tags": [
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "tempo_e_ordem",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do ônibus espacial Challenger (1986), investigado pela Comissão Rogers e descrito pela NASA e pela Wikipedia. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 28 de janeiro de 1986, o ônibus espacial Challenger se desintegrou 73 segundos após o lançamento, matando os sete tripulantes.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Space Shuttle Challenger disaster",
+            "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+          },
+          {
+            "titulo": "Wikipedia: Rogers Commission Report",
+            "url": "https://en.wikipedia.org/wiki/Rogers_Commission_Report"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A causa imediata foi a falha dos anéis de vedação (O-rings) de uma junta do propulsor sólido direito, e o frio recorde da manhã endureceu a borracha e reduziu a capacidade de vedar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Space Shuttle Challenger disaster",
+            "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+          },
+          {
+            "titulo": "Wikipedia: Rogers Commission Report",
+            "url": "https://en.wikipedia.org/wiki/Rogers_Commission_Report"
+          },
+          {
+            "titulo": "NASA NTRS: Report of the Presidential Commission, Volume 1 (resumo)",
+            "url": "https://ntrs.nasa.gov/search.jsp?R=19860015255"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Gás quente vazou pela junta e queimou o suporte que ligava o propulsor ao tanque externo, e depois o próprio tanque.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Space Shuttle Challenger disaster",
+            "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster"
+          },
+          {
+            "titulo": "Wikipedia: Rogers Commission Report",
+            "url": "https://en.wikipedia.org/wiki/Rogers_Commission_Report"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Na véspera, engenheiros da empresa fornecedora recomendaram não lançar abaixo de 53 °F (cerca de 12 °C), mas a gerência da empresa reverteu a recomendação depois de questionamentos da NASA.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Rogers Commission Report",
+            "url": "https://en.wikipedia.org/wiki/Rogers_Commission_Report"
+          },
+          {
+            "titulo": "NASA: Report of the Presidential Commission on the Space Shuttle Challenger Accident, Chapter V",
+            "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A comissão concluiu que a decisão de lançar foi falha, por falhas de comunicação, conflito entre dados de engenharia e julgamento gerencial e uma estrutura que deixava problemas de segurança contornarem os gerentes principais.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: Report of the Presidential Commission on the Space Shuttle Challenger Accident, Chapter V",
+            "url": "https://www.nasa.gov/history/rogersrep/v1ch5.htm"
+          },
+          {
+            "titulo": "NASA NTRS: Report of the Presidential Commission, Volume 1 (resumo)",
+            "url": "https://ntrs.nasa.gov/search.jsp?R=19860015255"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

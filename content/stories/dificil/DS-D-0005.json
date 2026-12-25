@@ -1,0 +1,264 @@
+{
+  "id": "DS-D-0005",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "A dose a mais",
+  "enigma": "Entre 1985 e 1987, pacientes tratados com uma máquina de radioterapia nova saíram com ferimentos gravíssimos, e alguns morreram, embora cada sessão tivesse corrido como as outras. O fabricante tentou reproduzir o problema e não conseguiu, declarou o aparelho muito mais seguro, e os acidentes continuaram. Só depois de muita investigação se descobriu que o erro dependia da velocidade com que o operador digitava, e não de uma peça quebrada.",
+  "solucao": "A máquina era um acelerador de radioterapia controlado por computador, o Therac-25. Diferente do modelo anterior, ele confiava muito mais em software do que em travas de hardware para impedir uma dose perigosa. O software tinha erros de concorrência: duas tarefas disputavam os mesmos dados, e quando um operador experiente digitava e corrigia a configuração depressa, a máquina podia ficar num estado errado e liberar uma dose enorme. Cada overdose foi de várias vezes a dose normal, com lesões graves e mortes. O fabricante, que não conseguia reproduzir o erro, supôs falha de hardware, fez pequenas correções e declarou o sistema muito mais seguro, mas os acidentes continuaram. O caso é hoje um estudo clássico sobre confiança excessiva no software.",
+  "solucao_resumo": "Um erro de concorrência no software, que só aparecia com edição rápida, liberava overdoses numa máquina sem as travas de hardware do modelo anterior.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 28
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A máquina era um aparelho de radioterapia controlado por computador."
+    },
+    {
+      "id": "f2",
+      "texto": "A segurança dependia mais do software, com menos travas de hardware."
+    },
+    {
+      "id": "f3",
+      "texto": "O erro de concorrência aparecia quando um operador editava os dados com rapidez."
+    },
+    {
+      "id": "f4",
+      "texto": "O paciente recebia uma dose de radiação muitas vezes maior que a normal."
+    },
+    {
+      "id": "f5",
+      "texto": "O fabricante, sem reproduzir o erro, supôs falha de hardware e declarou o sistema seguro, e os acidentes continuaram."
+    }
+  ],
+  "dicas": [
+    "O problema não estava num cabo nem numa peça: estava na lógica.",
+    "A máquina de antes era mais simples, e mais segura.",
+    "O erro dependia de como as pessoas digitavam, e testes lentos não o achavam."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O aparelho quebrou fisicamente, por uma peça defeituosa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve sabotagem de alguém do hospital?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A máquina era um aparelho médico?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ela era controlada por computador?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A máquina anterior do mesmo fabricante tinha mais travas de hardware?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A segurança do modelo novo dependia mais do software?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O erro aparecia mais quando o operador digitava rápido?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Duas tarefas do programa disputavam o mesmo dado?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os pacientes receberam uma dose de radiação muito acima do normal?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Foi uma dose um pouco acima do planejado?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O fabricante achou o erro logo na primeira reclamação?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O fabricante supôs, no início, que o problema era de hardware?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Os acidentes pararam depois da primeira correção?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Só um hospital teve acidentes?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O operador errou sempre sozinho, sem culpa do software?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O ano do primeiro acidente é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A cor do aparelho importa?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Os acidentes aconteceram ao longo de mais de um ano?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Mais de um paciente foi atingido?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O caso virou estudo em cursos de engenharia de software e ética?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Pacientes com queimaduras graves sugerem erro de dose por enfermeiros.",
+    "Falhas sem causa sugerem defeito num componente elétrico.",
+    "O fabricante dizer que o sistema era mais seguro sugere que o problema era de uso."
+  ],
+  "tags": [
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada nos acidentes reais do Therac-25 (1985 a 1987), documentados por Leveson e Turner (IEEE Computer, 1993), pelo Online Ethics Center, pela Wikipedia e pelo CodeHistory. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Entre junho de 1985 e janeiro de 1987, o Therac-25, uma máquina de radioterapia controlada por computador, esteve envolvido em pelo menos seis acidentes com overdoses maciças de radiação, com mortes e ferimentos graves.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Leveson e Turner (1993): An Investigation of the Therac-25 Accidents (MIT)",
+            "url": "https://web.mit.edu/6.033/2004/wwwdocs/papers/Therac_1.html"
+          },
+          {
+            "titulo": "Online Ethics Center: An Investigation of the Therac-25 Accidents (resumo)",
+            "url": "https://onlineethics.virginia.edu/cases/therac-25/investigation-therac-25-accidents-abstract"
+          },
+          {
+            "titulo": "Wikipedia: Therac-25",
+            "url": "https://en.wikipedia.org/wiki/Therac-25"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O Therac-25 dependia mais de software e menos de travas de hardware do que o modelo anterior, o Therac-20, que tinha circuitos de proteção independentes e travas mecânicas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Online Ethics Center: An Investigation of the Therac-25 Accidents (resumo)",
+            "url": "https://onlineethics.virginia.edu/cases/therac-25/investigation-therac-25-accidents-abstract"
+          },
+          {
+            "titulo": "Wikipedia: Therac-25",
+            "url": "https://en.wikipedia.org/wiki/Therac-25"
+          },
+          {
+            "titulo": "CodeHistory: Therac-25 and the Software Safety Failure",
+            "url": "https://www.codehistory.org/medical-healthcare-software-failures/_therac-25-the-race-condition-that-turned-a-medical-accelerator-deadly/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O software tinha erros de concorrência (condições de corrida), em que tarefas acessavam dados compartilhados ao mesmo tempo, e certas sequências rápidas de edição pelo operador deixavam a máquina numa configuração errada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Online Ethics Center: An Investigation of the Therac-25 Accidents (resumo)",
+            "url": "https://onlineethics.virginia.edu/cases/therac-25/investigation-therac-25-accidents-abstract"
+          },
+          {
+            "titulo": "Wikipedia: Therac-25",
+            "url": "https://en.wikipedia.org/wiki/Therac-25"
+          },
+          {
+            "titulo": "CodeHistory: Therac-25 and the Software Safety Failure",
+            "url": "https://www.codehistory.org/medical-healthcare-software-failures/_therac-25-the-race-condition-that-turned-a-medical-accelerator-deadly/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Cada overdose foi de várias vezes a dose terapêutica normal, e o resultado foi lesão grave ou morte.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Online Ethics Center: An Investigation of the Therac-25 Accidents (resumo)",
+            "url": "https://onlineethics.virginia.edu/cases/therac-25/investigation-therac-25-accidents-abstract"
+          },
+          {
+            "titulo": "Wikipedia: Therac-25",
+            "url": "https://en.wikipedia.org/wiki/Therac-25"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ao receber os relatos, o fabricante não conseguiu reproduzir o problema, supôs falha de hardware, fez correções menores e declarou a máquina muito mais segura, mas os acidentes continuaram.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Online Ethics Center: An Investigation of the Therac-25 Accidents (resumo)",
+            "url": "https://onlineethics.virginia.edu/cases/therac-25/investigation-therac-25-accidents-abstract"
+          },
+          {
+            "titulo": "Wikipedia: Therac-25",
+            "url": "https://en.wikipedia.org/wiki/Therac-25"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O caso virou um estudo clássico em engenharia de software e ética, ligado à confiança excessiva no software.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Leveson e Turner (1993): An Investigation of the Therac-25 Accidents (MIT)",
+            "url": "https://web.mit.edu/6.033/2004/wwwdocs/papers/Therac_1.html"
+          },
+          {
+            "titulo": "Wikipedia: Therac-25",
+            "url": "https://en.wikipedia.org/wiki/Therac-25"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

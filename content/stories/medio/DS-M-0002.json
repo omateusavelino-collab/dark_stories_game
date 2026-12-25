@@ -1,0 +1,175 @@
+{
+  "id": "DS-M-0002",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "O ensopado do Ártico",
+  "enigma": "Dezenove homens de uma expedição ao Ártico jantaram o mesmo ensopado, feito com o animal que haviam caçado no dia anterior. Horas depois, todos passavam mal, com sono e dor de cabeça forte. No segundo dia, a pele do rosto de vários começou a descamar. Ninguém quis envenená-los, e o animal parecia saudável.",
+  "solucao": "Os homens haviam caçado um urso-polar e jantaram um ensopado feito com fígado, coração e rins dele. O fígado do urso-polar acumula vitamina A em quantidade tóxica para o ser humano, porque o urso está no topo da cadeia alimentar do Ártico e armazena essa vitamina. Uma refeição grande causa hipervitaminose A: sonolência, dor de cabeça forte, vômito e, a partir do segundo dia, descamação da pele. Não houve veneno, bactéria nem carne estragada: o dano veio da vitamina, em dose enorme e de uma só vez. Os povos do Ártico conhecem o perigo e evitam o fígado, mesmo comendo a carne.",
+  "solucao_resumo": "Eles comeram fígado de urso-polar, que tem vitamina A em dose tóxica, e a pele descamou.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 16
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O animal caçado era um urso-polar."
+    },
+    {
+      "id": "f2",
+      "texto": "A parte perigosa do ensopado era o fígado."
+    },
+    {
+      "id": "f3",
+      "texto": "O fígado tem vitamina A em nível tóxico para humanos."
+    },
+    {
+      "id": "f4",
+      "texto": "A doença veio de uma dose única enorme, e não de bactéria nem de veneno colocado por alguém."
+    }
+  ],
+  "dicas": [
+    "Pense em qual animal eles caçaram, e não em como cozinharam.",
+    "Uma parte específica desse animal concentra algo que, em excesso, faz mal ao ser humano.",
+    "Uma vitamina, em dose gigante, descamou a pele deles."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém colocou veneno na comida de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O animal que eles caçaram era um urso?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A parte do animal que fez mal foi o fígado?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O fígado desse animal acumula uma vitamina em nível perigoso para humanos?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A quantidade que eles comeram teve papel na doença?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Eles ficaram doentes porque a comida estava estragada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma bactéria ou parasita causou a doença?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma porção pequena de fígado teria feito o mesmo estrago?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O urso atacou algum dos homens?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A primeira reação apareceu poucas horas depois do jantar?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A água que eles beberam estava contaminada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O ensopado inteiro estava contaminado?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O tipo de panela usada importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O animal estava visivelmente doente antes de ser caçado?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Muita gente doente depois de uma refeição sugere carne estragada ou envenenamento, mas a causa estava no próprio animal.",
+    "Pele descamando sugere queimadura de frio ou doença de pele, mas veio da comida."
+  ],
+  "tags": [
+    "comida",
+    "viagem",
+    "historia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no caso de intoxicação por fígado de urso-polar relatado por J. Lindhard (1913, Groenlândia) e resumido na revista Polar Record (1943): 19 homens comeram um ensopado de fígado, coração e rins de um urso que parecia saudável, e todos adoeceram. Texto e narrativa escritos do zero para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O fígado de urso-polar contém vitamina A em nível tóxico, e comer muito dele causa doença com sonolência, dor de cabeça forte, vômito e descamação da pele.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Polar Record: Toxicity of Polar-bear and Seal Liver (resumo de Rodahl e Moore, 1943)",
+            "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/8A55807B14452BEF1DAB672D0D1C4A7C/S0032247400041747a.pdf/toxicity_of_polarbear_and_seal_liver.pdf"
+          },
+          {
+            "titulo": "JAMA 1972: Bear Meat and Hypervitaminosis A",
+            "url": "https://jamanetwork.com/journals/jama/fullarticle/345414"
+          },
+          {
+            "titulo": "HowStuffWorks: Will I die if I eat polar bear liver?",
+            "url": "https://animals.howstuffworks.com/mammals/eat-polar-bear-liver.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os povos nativos do Ártico evitam comer o fígado do urso-polar, embora comam a carne.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HowStuffWorks: Will I die if I eat polar bear liver?",
+            "url": "https://animals.howstuffworks.com/mammals/eat-polar-bear-liver.htm"
+          },
+          {
+            "titulo": "Science History Institute: Death by Nutrition",
+            "url": "https://www.sciencehistory.org/stories/disappearing-pod/death-by-nutrition/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os efeitos tóxicos aparecem quando se come grande quantidade de fígado, e a gravidade depende de quanto foi consumido.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Polar Record: Toxicity of Polar-bear and Seal Liver (resumo de Rodahl e Moore, 1943)",
+            "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/8A55807B14452BEF1DAB672D0D1C4A7C/S0032247400041747a.pdf/toxicity_of_polarbear_and_seal_liver.pdf"
+          },
+          {
+            "titulo": "HowStuffWorks: Will I die if I eat polar bear liver?",
+            "url": "https://animals.howstuffworks.com/mammals/eat-polar-bear-liver.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

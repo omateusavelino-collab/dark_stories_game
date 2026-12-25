@@ -1,0 +1,187 @@
+{
+  "id": "DS-F-0025",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Lanche natural",
+  "enigma": "Depois de ler num site que as amêndoas do centro do caroço do damasco eram um lanche natural e saudável, um homem comeu uma tigela cheia delas, mastigando bem. Em poucas horas teve dor de cabeça forte, enjoo, fraqueza e dores pelo corpo, e foi levado ao hospital. Ele comia damasco com polpa havia anos e nunca tinha passado mal.",
+  "solucao": "As sementes de dentro do caroço do damasco contêm amigdalina, que, ao ser mastigada ou triturada, vira cianeto, um veneno de alta toxicidade aguda. A autoridade europeia de segurança dos alimentos (EFSA) estima que um adulto pode comer só cerca de três sementes pequenas de uma vez sem passar do limite seguro, e menos de meia semente grande já pode passar. Uma tigela cheia foi uma dose muitas vezes maior, e ele teve sintomas de intoxicação por cianeto. O risco que as autoridades descrevem é o das sementes de dentro do caroço, e não o da polpa da fruta.",
+  "solucao_resumo": "Ele comeu muitas sementes de damasco, que liberam cianeto ao serem mastigadas; o risco está nas sementes, e não na polpa.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O que ele comeu foi a semente do caroço, e não a fruta."
+    },
+    {
+      "id": "f2",
+      "texto": "A semente tem amigdalina, que vira cianeto ao ser mastigada e ingerida."
+    },
+    {
+      "id": "f3",
+      "texto": "A quantidade segura é minúscula, cerca de três sementes pequenas."
+    },
+    {
+      "id": "f4",
+      "texto": "O risco está na semente, e não na polpa da fruta."
+    }
+  ],
+  "dicas": [
+    "O problema não era a fruta que ele comia havia anos.",
+    "Algo escondido dentro do caroço é perigoso em quantidade.",
+    "A semente do damasco, mastigada, libera cianeto."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A fruta com a polpa causou o problema?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O que ele comeu estava dentro do caroço?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O que ele comeu eram sementes do damasco?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Esse alimento libera um veneno quando é mastigado e ingerido?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O veneno é o cianeto?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Uma única semente pequena já seria perigosa para um adulto?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A quantidade segura para um adulto é de poucas sementes de uma vez?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Alguém colocou algo na tigela?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "As sementes estavam mofadas?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele tinha alergia a frutas?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele passou mal dentro de um dia depois de comer?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A quantidade que ele comeu teve influência?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O perigo existe só se a semente for mastigada ou triturada?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do site que ele leu importa para a solução?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Passar mal depois de comer algo 'saudável' sugere alergia ou comida estragada."
+  ],
+  "tags": [
+    "comida",
+    "casa"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em avaliações da EFSA e da ANSES sobre sementes de damasco. Homem e cena inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A semente de dentro do caroço do damasco contém amigdalina, que se transforma em cianeto depois de mastigada ou triturada e ingerida.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "EFSA: Apricot kernels pose risk of cyanide poisoning",
+            "url": "https://www.efsa.europa.eu/en/press/news/160427"
+          },
+          {
+            "titulo": "EFSA Journal 2016: Acute health risks related to cyanogenic glycosides in raw apricot kernels",
+            "url": "https://efsa.onlinelibrary.wiley.com/doi/pdf/10.2903/j.efsa.2016.4424"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Mais de cerca de três sementes pequenas numa porção podem passar do nível seguro para um adulto, e menos de meia semente grande já pode passar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "EFSA: Apricot kernels pose risk of cyanide poisoning",
+            "url": "https://www.efsa.europa.eu/en/press/news/160427"
+          },
+          {
+            "titulo": "EFSA Journal 2016: Acute health risks related to cyanogenic glycosides in raw apricot kernels",
+            "url": "https://efsa.onlinelibrary.wiley.com/doi/pdf/10.2903/j.efsa.2016.4424"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A avaliação de risco das autoridades trata das sementes de dentro do caroço do damasco, e não da polpa da fruta.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "EFSA: Apricot kernels pose risk of cyanide poisoning",
+            "url": "https://www.efsa.europa.eu/en/press/news/160427"
+          },
+          {
+            "titulo": "ANSES (França): Bitter apricot kernels, to be consumed in strict moderation",
+            "url": "https://www.anses.fr/en/system/files?file=VigilansesN5_AmandesEN.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os sintomas de intoxicação incluem dor de cabeça, enjoo, letargia e dores musculares, e doses altas podem causar convulsões e perda de consciência.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "EFSA: Apricot kernels pose risk of cyanide poisoning",
+            "url": "https://www.efsa.europa.eu/en/press/news/160427"
+          },
+          {
+            "titulo": "ANSES (França): Bitter apricot kernels, to be consumed in strict moderation",
+            "url": "https://www.anses.fr/en/system/files?file=VigilansesN5_AmandesEN.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

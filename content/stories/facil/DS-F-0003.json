@@ -1,0 +1,189 @@
+{
+  "id": "DS-F-0003",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "A sopa do parque",
+  "enigma": "Uma família que acabara de se mudar de país colheu cogumelos num parque da cidade nova. Eram idênticos aos que colhia na terra de origem, e a sopa ficou deliciosa, fervida por duas horas. Oito horas depois, todos tinham cólica e vômito. No dia seguinte pareciam melhores e ninguém procurou ajuda. Poucos dias depois estavam todos no hospital, e um deles não resistiu.",
+  "solucao": "Os cogumelos eram de uma espécie mortal, a Amanita phalloides, que se parece com cogumelos comestíveis. A toxina dela, a amatoxina, não é destruída pelo calor, então ferver a sopa por duas horas não ajudou. Os sintomas demoram horas para aparecer, e a melhora do segundo dia foi enganosa: enquanto a família se sentia bem, o veneno já destruía o fígado. Quando procuraram o hospital, o dano estava feito.",
+  "solucao_resumo": "Eles comeram um cogumelo mortal parecido com um comestível; a fervura não tira o veneno e a melhora do segundo dia foi falsa.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 11
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Os cogumelos eram uma espécie mortal parecida com um comestível."
+    },
+    {
+      "id": "f2",
+      "texto": "O veneno não é destruído pelo cozimento."
+    },
+    {
+      "id": "f3",
+      "texto": "Os sintomas demoram horas e depois há uma melhora enganosa."
+    },
+    {
+      "id": "f4",
+      "texto": "O órgão mais atingido foi o fígado."
+    }
+  ],
+  "dicas": [
+    "O problema estava no que eles colheram, não em como cozinharam.",
+    "Ferver não adiantou: o veneno aguenta calor.",
+    "A melhora do segundo dia foi falsa; o veneno já atacava o fígado."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém colocou veneno de propósito na sopa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os cogumelos eram de uma espécie venenosa parecida com uma comestível?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Eles acreditavam que eram os mesmos cogumelos que colhiam antes?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ferver a sopa por mais tempo teria resolvido o problema?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O veneno resiste ao calor do cozimento?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Os sintomas apareceram nos primeiros minutos depois da refeição?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A melhora do segundo dia enganou a família?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O fígado foi o órgão mais atingido?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A sopa estava estragada por falta de refrigeração?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Algum deles tinha alergia a cogumelos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os cogumelos eram idênticos em tudo aos que eles colhiam no país de origem?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A cor do chapéu do cogumelo é necessária para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O parque estava contaminado com produtos químicos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A família demorou a procurar ajuda por causa da melhora aparente?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Várias pessoas passando mal depois de uma sopa sugerem comida estragada ou envenenamento proposital."
+  ],
+  "tags": [
+    "comida",
+    "familia",
+    "floresta"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em surtos reais de intoxicação por cogumelos Amanita relatados pelo CDC. Família, cena e texto inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Cogumelos do gênero Amanita, como o Amanita phalloides, parecem cogumelos comestíveis e já foram confundidos por quem colhe cogumelos silvestres, inclusive pessoas habituadas a colher espécies semelhantes em outros países.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CDC MMWR: Amanita Species Mushroom Poisonings, Northern California, 2025-2026",
+            "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm"
+          },
+          {
+            "titulo": "BC Centre for Disease Control: Death Cap Mushrooms (ficha de espécie)",
+            "url": "https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Fruit%20and%20Veg/Death%20Cap%20Mushrooms%20Final%20Profile%20Ministry%20of%20Forests%20March%202018.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As toxinas desses cogumelos (amatoxinas) não são inativadas pelo cozimento.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "BC Centre for Disease Control: Death Cap Mushrooms (ficha de espécie)",
+            "url": "https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Fruit%20and%20Veg/Death%20Cap%20Mushrooms%20Final%20Profile%20Ministry%20of%20Forests%20March%202018.pdf"
+          },
+          {
+            "titulo": "Royal Botanic Gardens Victoria: Death Cap",
+            "url": "https://www.rbg.vic.gov.au/science/herbarium/death-cap/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os sintomas demoram de 6 a 12 horas (até 24 a 36) para aparecer, podem dar uma melhora e depois vem a falência de órgãos, principalmente do fígado.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "BC Centre for Disease Control: Death Cap Mushrooms (ficha de espécie)",
+            "url": "https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Fruit%20and%20Veg/Death%20Cap%20Mushrooms%20Final%20Profile%20Ministry%20of%20Forests%20March%202018.pdf"
+          },
+          {
+            "titulo": "Royal Botanic Gardens Victoria: Death Cap",
+            "url": "https://www.rbg.vic.gov.au/science/herbarium/death-cap/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A toxina ataca principalmente o fígado e pode levar à morte ou ao transplante.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CDC MMWR: Amanita Species Mushroom Poisonings, Northern California, 2025-2026",
+            "url": "https://www.cdc.gov/mmwr/volumes/75/wr/mm7520a2.htm"
+          },
+          {
+            "titulo": "BC Centre for Disease Control: Death Cap Mushrooms (ficha de espécie)",
+            "url": "https://www.bccdc.ca/resource-gallery/Documents/Educational%20Materials/EH/FPS/Fruit%20and%20Veg/Death%20Cap%20Mushrooms%20Final%20Profile%20Ministry%20of%20Forests%20March%202018.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

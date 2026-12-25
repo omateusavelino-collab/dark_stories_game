@@ -1,0 +1,196 @@
+{
+  "id": "DS-F-0005",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Peixe do dia",
+  "enigma": "Durante uma pescaria, um homem fritou na hora o peixe que acabara de pegar e que ninguém ali sabia identificar. Vinte minutos depois, seus lábios ficaram dormentes. Nas horas seguintes o corpo todo parou de obedecer, até ele não conseguir mais se mexer nem falar. Ele ouviu tudo o que as pessoas diziam ao redor até o fim.",
+  "solucao": "O peixe era um baiacu. O baiacu guarda tetrodotoxina, um veneno potente que se concentra nas vísceras, na pele e nas gônadas e bloqueia os sinais dos nervos. A dormência nos lábios é o primeiro sintoma; depois vem a paralisia, que acaba atingindo os músculos da respiração. A fritura não adiantou, porque a toxina resiste ao calor. E, como o veneno não afeta a consciência, o homem ficou lúcido até quase o fim.",
+  "solucao_resumo": "Ele comeu baiacu: o veneno resiste ao calor, paralisa o corpo e deixa a pessoa consciente.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O peixe era um baiacu, que contém um veneno potente."
+    },
+    {
+      "id": "f2",
+      "texto": "O veneno não é destruído pela fritura nem pelo cozimento."
+    },
+    {
+      "id": "f3",
+      "texto": "O veneno paralisa os músculos, inclusive os da respiração."
+    },
+    {
+      "id": "f4",
+      "texto": "Ele ficou consciente durante a paralisia."
+    }
+  ],
+  "dicas": [
+    "O problema estava no tipo de peixe, e não em como foi frito.",
+    "O veneno desse peixe aguenta o calor e bloqueia os nervos.",
+    "A paralisia chega a tudo, mas a mente continua funcionando."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O peixe estava estragado por falta de gelo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O peixe tinha um veneno natural no próprio corpo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O peixe era um baiacu?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Fritar bem o peixe teria tirado o veneno?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O veneno suporta o calor?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A dormência nos lábios foi o primeiro sinal do envenenamento?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O veneno paralisa os músculos, inclusive os usados para respirar?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Ele ficou lúcido enquanto estava paralisado?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Alguém o envenenou de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Foi uma reação alérgica comum a peixe?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os companheiros de pescaria dele também comeram o peixe?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A isca usada na pescaria importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Ele foi picado ou mordido pelo peixe?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A região onde ele pescava importa para a solução?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Dormência depois de comer peixe sugere alergia ou intoxicação por peixe estragado."
+  ],
+  "tags": [
+    "mar",
+    "comida",
+    "viagem"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em intoxicação por tetrodotoxina descrita pela vigilância sanitária paulista e pelo Manual MSD. Pescador e cena inventados."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O baiacu contém tetrodotoxina, neurotoxina potente concentrada principalmente em gônadas, fígado, intestinos e pele.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CVE São Paulo: Tetrodotoxina (toxina do baiacu)",
+            "url": "https://saude.sp.gov.br/resources/cve-centro-de-vigilancia-epidemiologica/areas-de-vigilancia/doencas-transmitidas-por-agua-e-alimentos/doc/toxinas/tetrodoxina.pdf"
+          },
+          {
+            "titulo": "Estadão: Peixe baiacu, Espírito Santo investiga caso de morte por intoxicação",
+            "url": "https://www.estadao.com.br/brasil/peixe-baiacu-espirito-santo-investiga-caso-de-morte-por-intoxicacao-entenda-os-riscos-nprm/"
+          },
+          {
+            "titulo": "Centre for Food Safety (Hong Kong): Tetrodotoxin, the Deadly Poison in Puffer Fish",
+            "url": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_178_02.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A tetrodotoxina é estável ao calor: fritar ou cozinhar não a destrói.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CVE São Paulo: Tetrodotoxina (toxina do baiacu)",
+            "url": "https://saude.sp.gov.br/resources/cve-centro-de-vigilancia-epidemiologica/areas-de-vigilancia/doencas-transmitidas-por-agua-e-alimentos/doc/toxinas/tetrodoxina.pdf"
+          },
+          {
+            "titulo": "Manuais MSD: Intoxicação por peixe e mariscos",
+            "url": "https://www.msdmanuals.com/pt/casa/les%C3%B5es-e-envenenamentos/envenenamento/intoxica%C3%A7%C3%A3o-por-peixe-e-mariscos"
+          },
+          {
+            "titulo": "Centre for Food Safety (Hong Kong): Tetrodotoxin, the Deadly Poison in Puffer Fish",
+            "url": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_178_02.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os primeiros sintomas são dormência nos lábios e na língua, que evoluem para paralisia, e a morte ocorre por paralisia dos músculos respiratórios.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CVE São Paulo: Tetrodotoxina (toxina do baiacu)",
+            "url": "https://saude.sp.gov.br/resources/cve-centro-de-vigilancia-epidemiologica/areas-de-vigilancia/doencas-transmitidas-por-agua-e-alimentos/doc/toxinas/tetrodoxina.pdf"
+          },
+          {
+            "titulo": "Manuais MSD: Intoxicação por peixe e mariscos",
+            "url": "https://www.msdmanuals.com/pt/casa/les%C3%B5es-e-envenenamentos/envenenamento/intoxica%C3%A7%C3%A3o-por-peixe-e-mariscos"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A pessoa envenenada permanece consciente e lúcida até perto da morte.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CVE São Paulo: Tetrodotoxina (toxina do baiacu)",
+            "url": "https://saude.sp.gov.br/resources/cve-centro-de-vigilancia-epidemiologica/areas-de-vigilancia/doencas-transmitidas-por-agua-e-alimentos/doc/toxinas/tetrodoxina.pdf"
+          },
+          {
+            "titulo": "Centre for Food Safety (Hong Kong): Tetrodotoxin, the Deadly Poison in Puffer Fish",
+            "url": "https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_178_02.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

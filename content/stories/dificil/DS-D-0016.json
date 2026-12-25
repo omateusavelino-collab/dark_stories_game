@@ -1,0 +1,261 @@
+{
+  "id": "DS-D-0016",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Três circuitos, um estilhaço",
+  "enigma": "Numa tarde de 1989, um jato de passageiros com três motores ouviu um estrondo em cruzeiro. Um motor falhou, e os pilotos começaram a rotina de desligá-lo quando viram que os indicadores de pressão dos sistemas que movem os comandos marcavam zero. Eram três sistemas, feitos justamente para o caso de um falhar, e os três estavam sem pressão. Os comandos não respondiam. Mesmo assim, o avião chegou a uma pista. A causa estava numa peça do motor e num detalhe de inspeção que ninguém notou.",
+  "solucao": "O motor da cauda falhou de forma catastrófica porque o disco do ventilador se partiu e os estilhaços foram lançados com energia e distribuição acima do que o projeto previa. O avião tinha três sistemas hidráulicos para os comandos, mas todos passavam pela cauda e os estilhaços destruíram os três. Os indicadores marcaram zero e o avião não respondia aos pilotos. A tripulação conseguiu manter o avião minimamente controlável usando potência assimétrica nos motores e o levou até Sioux City, onde houve um pouso violento, com 111 mortos entre 296 a bordo. A causa provável foi uma trinca de fadiga no disco, vinda de um defeito metalúrgico que a oficina de revisão não detectou, por falhas de fatores humanos na inspeção.",
+  "solucao_resumo": "Um disco de ventilador com uma trinca não detectada se partiu, os estilhaços destruíram os três sistemas hidráulicos, e os pilotos guiaram o avião só pelos motores.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 32
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O motor da cauda falhou e o disco do ventilador se partiu no cruzeiro."
+    },
+    {
+      "id": "f2",
+      "texto": "Os estilhaços destruíram os três sistemas hidráulicos dos comandos de voo."
+    },
+    {
+      "id": "f3",
+      "texto": "Os indicadores marcaram zero e o avião não respondia aos comandos."
+    },
+    {
+      "id": "f4",
+      "texto": "Os pilotos controlaram o avião minimamente ajustando a potência dos motores."
+    },
+    {
+      "id": "f5",
+      "texto": "A trinca de fadiga num defeito do disco não foi detectada na inspeção."
+    },
+    {
+      "id": "f6",
+      "texto": "Os fragmentos superaram a proteção prevista no projeto hidráulico."
+    }
+  ],
+  "dicas": [
+    "Os três sistemas, que deveriam se cobrir, tinham um ponto em comum.",
+    "Sem comandos, restaram os motores.",
+    "A origem estava numa inspeção que não via o que procurava."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O avião foi atingido por uma bomba?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um dos motores falhou em cruzeiro?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Uma peça do motor se partiu e foi lançada?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os sistemas hidráulicos dos comandos foram danificados?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Os três sistemas foram atingidos pelo mesmo evento?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os indicadores de pressão hidráulica marcavam zero?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O avião respondia aos comandos normais dos pilotos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os pilotos usaram os motores para guiar o avião?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A trinca no disco não foi detectada em inspeção?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A trinca era de fadiga, nascida de um defeito metalúrgico?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os fragmentos superaram a proteção prevista no projeto?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "O avião chegou a um aeroporto?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve sobreviventes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O pouso foi suave?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A causa foi erro dos pilotos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A inspeção do motor foi a única falha?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da cidade de destino é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Houve falta de combustível?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Perder os comandos sugere falha elétrica ou erro de manutenção.",
+    "Uma queda sugere perda total de energia ou sabotagem."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do voo 232 da United (Sioux City, 19 de julho de 1989), descrito pelo NTSB, pela FAA e pelo relatório NTSB/AAR-90/06. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 19 de julho de 1989, o motor número 2, na cauda de um DC-10, falhou de forma catastrófica durante o cruzeiro, com a separação e fragmentação do rotor do primeiro estágio do ventilador.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: United Airlines Flight 232, página da investigação (DCA89MA063)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA89MA063.aspx"
+          },
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas DC-10 (United 232)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N1819U"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os estilhaços destruíram os três sistemas hidráulicos que movimentavam os comandos de voo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: United Airlines Flight 232, página da investigação (DCA89MA063)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA89MA063.aspx"
+          },
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas DC-10 (United 232)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N1819U"
+          },
+          {
+            "titulo": "NTSB: Aircraft Accident Report NTSB/AAR-90/06 (resumo)",
+            "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR-90-06.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A tripulação notou que os indicadores de pressão hidráulica marcavam zero, e o avião não respondia aos comandos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas DC-10 (United 232)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N1819U"
+          },
+          {
+            "titulo": "NTSB: United Airlines Flight 232, página da investigação (DCA89MA063)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA89MA063.aspx"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A tripulação teve enorme dificuldade para controlar o avião, que ficou minimamente controlável por empuxo assimétrico, ajustando a potência dos motores.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: United Airlines Flight 232, página da investigação (DCA89MA063)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA89MA063.aspx"
+          },
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas DC-10 (United 232)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N1819U"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os pilotos levaram o avião até Sioux City, onde ele caiu na tentativa de pouso; houve 111 mortos entre 296 a bordo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas DC-10 (United 232)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N1819U"
+          },
+          {
+            "titulo": "NTSB: United Airlines Flight 232, página da investigação (DCA89MA063)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA89MA063.aspx"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A causa provável foi a falta de atenção aos limites de fatores humanos nos procedimentos de inspeção e controle de qualidade da oficina de revisão do motor, que deixaram de detectar uma trinca de fadiga originada de um defeito metalúrgico no disco do ventilador.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: United Airlines Flight 232, página da investigação (DCA89MA063)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA89MA063.aspx"
+          },
+          {
+            "titulo": "NTSB: Aircraft Accident Report NTSB/AAR-90/06 (resumo)",
+            "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR-90-06.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os fragmentos tinham distribuição e energia maiores do que a proteção prevista no projeto dos sistemas hidráulicos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: United Airlines Flight 232, página da investigação (DCA89MA063)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA89MA063.aspx"
+          },
+          {
+            "titulo": "NTSB: Aircraft Accident Report NTSB/AAR-90/06 (resumo)",
+            "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR-90-06.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

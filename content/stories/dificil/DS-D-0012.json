@@ -1,0 +1,264 @@
+{
+  "id": "DS-D-0012",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "A frase no meio do ruído",
+  "enigma": "Numa tarde de domingo, dois jumbos cheios de passageiros em férias, desviados de seu destino por uma bomba num aeroporto que nada tinha a ver com eles, se chocaram numa pista de uma pequena ilha, no pior acidente da história da aviação. Nenhum dos dois aviões tinha problema técnico. A pista estava coberta de névoa em partes, os dois aviões usavam a mesma pista para taxiar, e uma frase dita ao mesmo tempo que outra deixou o aviso sem sentido.",
+  "solucao": "Os dois aviões foram desviados de Las Palmas por uma bomba, e o pequeno aeroporto de Tenerife ficou lotado, o que fez com que aviões tivessem de taxiar pela própria pista. Névoa densa reduzia muito a visibilidade para pilotos e torre. O comandante do avião da KLM, depois de receber uma autorização de rota, entendeu que podia decolar e iniciou a corrida sem a autorização de decolagem. A torre disse 'stand by for take-off, I will call you', no mesmo instante em que o outro avião dizia que ainda taxiava na pista, e a transmissão simultânea gerou um ruído estridente que abafou a mensagem na cabine da KLM. O engenheiro de voo perguntou se o outro avião já estava fora da pista, e o comandante respondeu 'sim', de modo enfático. Os dois colidiram, e 583 pessoas morreram.",
+  "solucao_resumo": "Névoa, pista usada como via de táxi, uma autorização de rota entendida como de decolagem e transmissões simultâneas levaram dois jumbos a se chocar.",
+  "dificuldade": {
+    "nota": 8,
+    "saltos": 6,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Os aviões foram desviados por uma bomba em outro aeroporto, e o pequeno aeroporto ficou lotado."
+    },
+    {
+      "id": "f2",
+      "texto": "Aviões taxiavam pela própria pista, e havia névoa densa."
+    },
+    {
+      "id": "f3",
+      "texto": "O comandante da KLM começou a decolar sem autorização de decolagem."
+    },
+    {
+      "id": "f4",
+      "texto": "Duas transmissões ao mesmo tempo geraram ruído, e a mensagem de espera foi perdida."
+    },
+    {
+      "id": "f5",
+      "texto": "Um engenheiro de voo duvidou, e o comandante respondeu 'sim' enfaticamente."
+    },
+    {
+      "id": "f6",
+      "texto": "Os dois aviões colidiram, e 583 pessoas morreram."
+    }
+  ],
+  "dicas": [
+    "Nenhum avião tinha problema técnico; o problema era o que acontecia em volta.",
+    "Uma frase cortada por outra mudou o que se entendeu.",
+    "Quem duvidou foi tranquilizado por quem comandava."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Um dos aviões tinha problema técnico?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve uma bomba no aeroporto onde o acidente aconteceu?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os aviões foram desviados por causa de uma bomba em outro aeroporto?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O aeroporto onde pousaram estava lotado?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Os dois aviões estavam usando a mesma pista?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A visibilidade era ruim por causa da névoa?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O comandante da KLM tinha autorização de decolagem?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Ele tinha recebido uma autorização de rota?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Duas pessoas falaram ao mesmo tempo no rádio?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A frase que mandava esperar foi bem ouvida na cabine da KLM?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Alguém na cabine duvidou de que a pista estivesse livre?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O comandante tranquilizou a dúvida com um 'sim' enfático?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A colisão foi a mais mortal da história da aviação?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "Os controladores trabalhavam com radar de solo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O erro foi só de um tripulante, sem outros fatores?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "Os aviões eram de companhias do mesmo país?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O nome da ilha é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A cor dos aviões importa?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Houve sobreviventes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Todos os sobreviventes estavam no avião da Pan Am?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Dois jumbos que se chocam sugerem defeito técnico ou ataque.",
+    "Uma bomba sugere que o acidente foi um atentado.",
+    "Uma frase de rádio sugere que a torre mandou decolar."
+  ],
+  "tags": [
+    "viagem",
+    "historia",
+    "tecnologia"
+  ],
+  "mecanismo": "engano_deliberado",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real de Tenerife (1977), documentado pela FAA, pela Wikipedia, pela Learn ATC e pela transcrição do gravador de voz. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 27 de março de 1977, dois Boeing 747 (KLM 4805 e Pan Am 1736) colidiram na pista do aeroporto Los Rodeos, em Tenerife, matando 583 pessoas, no pior acidente da história da aviação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Tenerife airport disaster",
+            "url": "https://en.wikipedia.org/wiki/Tenerife_airport_disaster"
+          },
+          {
+            "titulo": "FAA Lessons Learned: Boeing 747-206B e 747-121 (Tenerife)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/PH-BUF"
+          },
+          {
+            "titulo": "Learn ATC: Tenerife airport disaster, a radio communication case study",
+            "url": "https://www.learn-atc.com/blog/tenerife-airport-disaster-radio-communication-case-study"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os dois aviões tinham sido desviados de Las Palmas por uma bomba, e o pequeno aeroporto ficou congestionado, o que obrigou aviões a taxiar pela própria pista.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Tenerife airport disaster",
+            "url": "https://en.wikipedia.org/wiki/Tenerife_airport_disaster"
+          },
+          {
+            "titulo": "FAA Lessons Learned: Boeing 747-206B e 747-121 (Tenerife)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/PH-BUF"
+          },
+          {
+            "titulo": "Learn ATC: Tenerife airport disaster, a radio communication case study",
+            "url": "https://www.learn-atc.com/blog/tenerife-airport-disaster-radio-communication-case-study"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Névoa densa em trechos reduzia muito a visibilidade para pilotos e torre.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Tenerife airport disaster",
+            "url": "https://en.wikipedia.org/wiki/Tenerife_airport_disaster"
+          },
+          {
+            "titulo": "Learn ATC: Tenerife airport disaster, a radio communication case study",
+            "url": "https://www.learn-atc.com/blog/tenerife-airport-disaster-radio-communication-case-study"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O comandante da KLM iniciou a decolagem sem autorização de decolagem e sem a pista livre, depois de receber uma autorização de rota.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Boeing 747-206B e 747-121 (Tenerife)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/PH-BUF"
+          },
+          {
+            "titulo": "Tailstrike: KLM 4805 CVR Transcript",
+            "url": "https://tailstrike.com/database/27-march-1977-klm-4805/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A torre disse 'stand by for take-off, I will call you' no mesmo instante em que a Pan Am dizia que ainda taxiava na pista, e a transmissão simultânea gerou um ruído estridente na cabine da KLM.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Tailstrike: KLM 4805 CVR Transcript",
+            "url": "https://tailstrike.com/database/27-march-1977-klm-4805/"
+          },
+          {
+            "titulo": "Learn ATC: Tenerife airport disaster, a radio communication case study",
+            "url": "https://www.learn-atc.com/blog/tenerife-airport-disaster-radio-communication-case-study"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O engenheiro de voo da KLM perguntou se a Pan Am já estava fora da pista, e o comandante respondeu 'sim' de forma enfática.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Tailstrike: KLM 4805 CVR Transcript",
+            "url": "https://tailstrike.com/database/27-march-1977-klm-4805/"
+          },
+          {
+            "titulo": "FAA Lessons Learned: Boeing 747-206B e 747-121 (Tenerife)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/PH-BUF"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

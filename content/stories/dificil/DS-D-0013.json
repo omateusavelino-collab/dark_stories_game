@@ -1,0 +1,299 @@
+{
+  "id": "DS-D-0013",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "A lâmpada apagada",
+  "enigma": "Numa madrugada de 1979, numa usina nuclear americana, uma falha comum numa parte sem radiação desligou tudo como previsto. Nos primeiros segundos, cada equipamento fez o que devia. Depois, operadores treinados e atentos tomaram, uma a uma, decisões que o treinamento mandava, e o reator derreteu parcialmente. Ninguém na usina ou fora dela teve uma lesão por radiação detectável, mas o sistema de energia nuclear mudou. A pergunta foi o que a equipe pôde saber naquelas horas.",
+  "solucao": "A bomba de água do circuito secundário parou e a turbina e o reator se desligaram sozinhos. Uma válvula de alívio no topo do pressurizador abriu para aliviar a pressão, como previsto, mas ficou presa aberta. O painel mostrava a válvula como fechada, porque a lâmpada refletia o comando enviado, e não a posição real. Água de resfriamento escapava e a equipe não percebia, ao mesmo tempo em que válvulas da água de emergência, deixadas fechadas depois de uma manutenção, passaram oito minutos despercebidas. O nível do pressurizador parecia cheio e os operadores, treinados para evitar isso, desligaram as bombas de emergência e, mais tarde, as de refrigeração. O núcleo ficou descoberto e fundiu parcialmente. O acidente mudou treinamento, fatores humanos, planejamento de emergência e fiscalização.",
+  "solucao_resumo": "Uma lâmpada que mostrava o comando e não a posição escondeu uma válvula presa aberta, e a equipe desligou a água que salvaria o núcleo.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A falha começou numa parte comum e sem radiação, e os sistemas automáticos reagiram como previsto."
+    },
+    {
+      "id": "f2",
+      "texto": "Uma válvula de alívio ficou presa aberta, e a água de resfriamento escapava."
+    },
+    {
+      "id": "f3",
+      "texto": "O painel mostrava o comando, e não a posição real, e a lâmpada dizia que estava fechada."
+    },
+    {
+      "id": "f4",
+      "texto": "Válvulas de água de emergência tinham ficado fechadas depois de uma manutenção."
+    },
+    {
+      "id": "f5",
+      "texto": "Os operadores desligaram as bombas de emergência por causa do nível aparentemente cheio."
+    },
+    {
+      "id": "f6",
+      "texto": "O núcleo fundiu parcialmente, e o acidente mudou o treinamento e a engenharia de fatores humanos."
+    }
+  ],
+  "dicas": [
+    "O que a equipe viu e o que acontecia eram duas coisas diferentes.",
+    "O treinamento mandava evitar o que, naquele dia, era o certo a fazer.",
+    "Nenhum equipamento deixou de existir: o que faltou foi saber o estado de cada um."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve uma explosão da usina?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A falha inicial aconteceu na parte não nuclear?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Os sistemas automáticos reagiram como previsto no começo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma válvula ficou presa aberta?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Água de resfriamento escapava por ela?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O painel mostrava corretamente a posição real da válvula?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A lâmpada mostrava o comando enviado, e não a posição real?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Havia válvulas da água de emergência fechadas por esquecimento?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Isso passou despercebido por alguns minutos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os operadores desligaram bombas de emergência?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O nível do pressurizador parecia cheio?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O núcleo do reator fundiu parcialmente?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "O acidente mudou o treinamento de operadores?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve mortes por radiação na época?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve liberação grande de radiação para o ambiente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os operadores agiram contra o treinamento que receberam?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do rio da região é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Um terremoto contribuiu para o acidente?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Um reator que derrete sugere uma falha dos equipamentos principais.",
+    "Operadores que desligam bombas sugerem negligência ou sabotagem.",
+    "Uma usina nuclear sugere radiação como causa de mortes."
+  ],
+  "tags": [
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "engano_deliberado",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real de Three Mile Island (EUA, 28 de março de 1979), descrito pela NRC, pelo Smithsonian NMAH, pela Dickinson College, pelo Final Vestige, pelo HCI Museum e pelo Reactor Atlas. Sem nomes de operadores."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 28 de março de 1979, o reator da unidade 2 de Three Mile Island, na Pensilvânia, sofreu uma fusão parcial, o acidente mais grave da história da energia nuclear comercial dos EUA, e as pequenas liberações de radiação não tiveram efeitos detectáveis na saúde.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NRC: Backgrounder on the Three Mile Island Accident",
+            "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident"
+          },
+          {
+            "titulo": "Final Vestige: Three Mile Island, The Indicator That Wasn't the Valve",
+            "url": "https://finalvestige.com/2026/08/19/the-light-said-closed-three-mile-island/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Tudo começou por volta das 4 horas, com uma falha no circuito secundário: as bombas de água de alimentação pararam, a turbina e depois o reator desligaram automaticamente.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NRC: Backgrounder on the Three Mile Island Accident",
+            "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident"
+          },
+          {
+            "titulo": "Dickinson College: Three Mile Island, What Went Wrong?",
+            "url": "https://tmi.dickinson.edu/what-went-wrong/"
+          },
+          {
+            "titulo": "Smithsonian NMAH: Three Mile Island, The Inside Story",
+            "url": "https://americanhistory.si.edu/tmi/tmi03.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Uma válvula de alívio no topo do pressurizador (PORV) abriu como previsto para reduzir a pressão, mas ficou presa aberta quando devia fechar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NRC: Backgrounder on the Three Mile Island Accident",
+            "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident"
+          },
+          {
+            "titulo": "Smithsonian NMAH: Three Mile Island, The Inside Story",
+            "url": "https://americanhistory.si.edu/tmi/tmi03.htm"
+          },
+          {
+            "titulo": "Dickinson College: Three Mile Island, What Went Wrong?",
+            "url": "https://tmi.dickinson.edu/what-went-wrong/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O painel de controle mostrava que a válvula estava fechada, porque a lâmpada refletia o comando enviado e não a posição real da válvula.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Dickinson College: Three Mile Island, What Went Wrong?",
+            "url": "https://tmi.dickinson.edu/what-went-wrong/"
+          },
+          {
+            "titulo": "HCI Museum: Three Mile Island TMI-2 Control Room",
+            "url": "https://interfacemuseum.com/exhibits/tmi-2-control-room/"
+          },
+          {
+            "titulo": "Final Vestige: Three Mile Island, The Indicator That Wasn't the Valve",
+            "url": "https://finalvestige.com/2026/08/19/the-light-said-closed-three-mile-island/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A equipe não percebeu que perdia água de resfriamento, o que é um acidente de perda de refrigerante.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NRC: Backgrounder on the Three Mile Island Accident",
+            "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident"
+          },
+          {
+            "titulo": "Smithsonian NMAH: Three Mile Island, The Inside Story",
+            "url": "https://americanhistory.si.edu/tmi/tmi03.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Válvulas de água de emergência tinham sido deixadas fechadas depois de uma manutenção, e ninguém notou por cerca de oito minutos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Reactor Atlas: The Three Mile Island accident, step by step",
+            "url": "https://reactoratlas.com/en/wiki/accidents/three-mile-island"
+          },
+          {
+            "titulo": "Dickinson College: Three Mile Island, What Went Wrong?",
+            "url": "https://tmi.dickinson.edu/what-went-wrong/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O nível do pressurizador parecia cheio por causa do vapor, e os operadores, treinados para evitar isso, desligaram as bombas de injeção de emergência.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Smithsonian NMAH: Three Mile Island, The Inside Story",
+            "url": "https://americanhistory.si.edu/tmi/tmi03.htm"
+          },
+          {
+            "titulo": "Dickinson College: Three Mile Island, What Went Wrong?",
+            "url": "https://tmi.dickinson.edu/what-went-wrong/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Cerca de 100 minutos depois, com as bombas de refrigeração vibrando, os operadores as desligaram também, e o núcleo ficou descoberto e começou a derreter.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Dickinson College: Three Mile Island, What Went Wrong?",
+            "url": "https://tmi.dickinson.edu/what-went-wrong/"
+          },
+          {
+            "titulo": "Smithsonian NMAH: Three Mile Island, The Inside Story",
+            "url": "https://americanhistory.si.edu/tmi/tmi03.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As mudanças que se seguiram atingiram o treinamento de operadores, a engenharia de fatores humanos, o planejamento de emergências e a fiscalização da NRC.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NRC: Backgrounder on the Three Mile Island Accident",
+            "url": "https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident"
+          },
+          {
+            "titulo": "Final Vestige: Three Mile Island, The Indicator That Wasn't the Valve",
+            "url": "https://finalvestige.com/2026/08/19/the-light-said-closed-three-mile-island/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

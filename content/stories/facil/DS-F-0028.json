@@ -1,0 +1,171 @@
+{
+  "id": "DS-F-0028",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "A xícara de chá",
+  "enigma": "Uma mulher esquentou uma xícara de água pura no micro-ondas por vários minutos. A água estava parada, sem uma única bolha, e a xícara era nova e lisa. Quando ela tirou a xícara e pôs uma colher de café solúvel dentro, a água saltou para fora e queimou a mão e o rosto dela. O micro-ondas funcionava normalmente e a xícara não quebrou.",
+  "solucao": "A água ficou superaquecida: passou da temperatura de ebulição sem ferver, porque numa xícara lisa e limpa não havia pontos onde as bolhas pudessem se formar. Esse estado é instável. Quando ela mexeu na xícara e colocou o café, a perturbação deu às bolhas um ponto de partida e a água ferveu de uma vez, jogando água quente para fora. Não é uma explosão química, e sim uma fervura que acontece toda de uma vez. Para evitar, siga o manual do aparelho e não aqueça água por mais tempo do que ele recomenda.",
+  "solucao_resumo": "A água superaquecida ferveu de uma vez quando ela mexeu na xícara, e espirrou queimando-a.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 8
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A água passou do ponto de ebulição sem ferver (superaquecimento)."
+    },
+    {
+      "id": "f2",
+      "texto": "A xícara lisa e limpa não tinha onde formar bolhas."
+    },
+    {
+      "id": "f3",
+      "texto": "Mexer ou pôr algo na água a fez ferver de uma vez."
+    },
+    {
+      "id": "f4",
+      "texto": "O problema foi a fervura súbita, e não um defeito do aparelho."
+    }
+  ],
+  "dicas": [
+    "A água parecia calma, mas guardava calor demais.",
+    "A xícara perfeita foi parte do problema.",
+    "O café solúvel deu às bolhas o gatilho que faltava."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O micro-ondas estava com defeito?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A água estava acima do ponto de fervura sem ferver?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A água estava parada, sem bolhas, antes de mexerem?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A xícara lisa e limpa teve algum papel?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Faltavam pontos onde as bolhas pudessem se formar?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A colher de café solúvel foi o gatilho da fervura súbita?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A água ferveu aos poucos, ao longo de vários minutos?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Foi uma explosão química?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A xícara tinha uma rachadura?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Havia um líquido inflamável na xícara?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela deixou a xícara cair no chão?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O micro-ondas emitiu radiação que atingiu o rosto dela?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Isso acontece só com água?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A cor da xícara importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Água que salta de uma xícara sugere defeito do aparelho ou líquido inflamável."
+  ],
+  "tags": [
+    "casa",
+    "tecnologia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no fenômeno físico do superaquecimento, descrito na Wikipedia e em orientações da FDA e do USDA FSIS (citadas pelo HowPremium). Mulher e cena inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Superaquecimento é quando um líquido passa da temperatura de ebulição sem ferver, o que pode ocorrer ao aquecer água num recipiente liso e limpo, sem pontos de nucleação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Superheating",
+            "url": "https://en.wikipedia.org/wiki/Superheating"
+          },
+          {
+            "titulo": "HowPremium: Why Water Can Explode After You Microwave It (cita FDA e USDA FSIS)",
+            "url": "https://howpremium.com/why-water-can-explode-after-you-microwave-it-and-how-to-prevent-it/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Perturbar a água superaquecida (mexer, tirar do aparelho, colocar algo nela) pode causar uma erupção de água quente e queimaduras.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Superheating",
+            "url": "https://en.wikipedia.org/wiki/Superheating"
+          },
+          {
+            "titulo": "HowPremium: Why Water Can Explode After You Microwave It (cita FDA e USDA FSIS)",
+            "url": "https://howpremium.com/why-water-can-explode-after-you-microwave-it-and-how-to-prevent-it/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O perigo é a água quente que espirra, e não uma explosão por radiação do aparelho; a orientação é seguir o manual e não aquecer por mais tempo que o recomendado.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HowPremium: Why Water Can Explode After You Microwave It (cita FDA e USDA FSIS)",
+            "url": "https://howpremium.com/why-water-can-explode-after-you-microwave-it-and-how-to-prevent-it/"
+          },
+          {
+            "titulo": "Wikipedia: Superheating",
+            "url": "https://en.wikipedia.org/wiki/Superheating"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

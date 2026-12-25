@@ -1,0 +1,193 @@
+{
+  "id": "DS-M-0009",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "O mel do mar Negro",
+  "enigma": "Um exército de mercenários, voltando por uma costa de mar, encontrou muitas colmeias e comeu o mel à vontade. Pouco depois, os soldados estavam caídos pelo chão, vomitando e delirando, incapazes de ficar em pé, como se tivessem perdido uma batalha, embora nenhum inimigo estivesse por perto. Quem comeu pouco parecia bêbado, quem comeu muito parecia enlouquecido. Em poucos dias, todos marchavam de novo.",
+  "solucao": "O mel veio de colmeias da região do Mar Negro, onde abelhas coletam o néctar de rododendros. Esse néctar contém grayanotoxina, uma toxina que passa para o mel. Os soldados gregos, na retirada dos Dez Mil, em 401 a.C., comeram o mel à vontade e tiveram vômito, diarreia e incapacidade de ficar em pé. O efeito dependeu da dose: quem comeu pouco parecia embriagado, e quem comeu muito parecia louco ou à beira da morte. Ninguém morreu, e eles se recuperaram em poucos dias. Hoje esse mel é conhecido como 'mel louco', e a Turquia registra muitos casos.",
+  "solucao_resumo": "O mel tinha grayanotoxina do néctar de rododendros e deixou o exército caído, em graus conforme a dose, sem mortes.",
+  "dificuldade": {
+    "nota": 5,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 14
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O mel veio de colmeias da região, e as abelhas coletaram néctar de rododendros."
+    },
+    {
+      "id": "f2",
+      "texto": "O mel continha uma toxina, a grayanotoxina."
+    },
+    {
+      "id": "f3",
+      "texto": "O efeito dependeu da dose: de embriaguez a delírio e quase morte."
+    },
+    {
+      "id": "f4",
+      "texto": "Ninguém morreu: a recuperação levou de um dia a poucos dias."
+    }
+  ],
+  "dicas": [
+    "O perigo veio das flores que as abelhas visitaram.",
+    "A quantidade comida decidiu quão mal cada soldado ficou.",
+    "Era um veneno natural, e ninguém morreu."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Um inimigo atacou os soldados?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O mel tinha sido envenenado por alguém?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "As abelhas visitaram flores de uma planta específica?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Era uma planta como o rododendro?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O mel continha uma toxina natural?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A toxina é a grayanotoxina?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Quem comeu mais ficou pior?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Quem comeu pouco ficou parecendo embriagado?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Muitos soldados morreram?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Eles se recuperaram em poucos dias?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A água que eles beberam estava contaminada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Esse tipo de mel ainda causa casos hoje?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Todo mel das abelhas daquela região é perigoso?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do comandante é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A hora do dia em que comeram importa para a solução?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um exército caído ao mesmo tempo sugere um ataque ou veneno colocado de propósito.",
+    "Quem comeu pouco e quem comeu muito terem reações diferentes sugere doenças diferentes."
+  ],
+  "tags": [
+    "comida",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no relato de Xenofonte (401 a.C.) sobre mel tóxico, descrito na Wikipedia e em artigo da Wilderness & Environmental Medicine. Texto escrito do zero."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 401 a.C., durante a retirada dos Dez Mil, soldados gregos comeram mel perto de Trebizonda, no Mar Negro, e passaram mal, com vômito, diarreia e incapacidade de ficar em pé.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Mad honey",
+            "url": "https://en.wikipedia.org/wiki/Mad_honey"
+          },
+          {
+            "titulo": "Wilderness & Environmental Medicine (2011): The Honey, The Poison, The Weapon",
+            "url": "https://journals.sagepub.com/doi/pdf/10.1016/j.wem.2011.01.006"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O efeito dependeu da dose: quem comeu pouco parecia embriagado, e quem comeu muito parecia louco ou à beira da morte.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Mad honey",
+            "url": "https://en.wikipedia.org/wiki/Mad_honey"
+          },
+          {
+            "titulo": "Wilderness & Environmental Medicine (2011): The Honey, The Poison, The Weapon",
+            "url": "https://journals.sagepub.com/doi/pdf/10.1016/j.wem.2011.01.006"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A toxina é a grayanotoxina, que vem do néctar de rododendros e passa para o mel.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Mad honey",
+            "url": "https://en.wikipedia.org/wiki/Mad_honey"
+          },
+          {
+            "titulo": "Wilderness & Environmental Medicine (2011): The Honey, The Poison, The Weapon",
+            "url": "https://journals.sagepub.com/doi/pdf/10.1016/j.wem.2011.01.006"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ninguém morreu, e os soldados voltaram a si em cerca de um dia e se levantaram em poucos dias.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Mad honey",
+            "url": "https://en.wikipedia.org/wiki/Mad_honey"
+          },
+          {
+            "titulo": "Wilderness & Environmental Medicine (2011): The Honey, The Poison, The Weapon",
+            "url": "https://journals.sagepub.com/doi/pdf/10.1016/j.wem.2011.01.006"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

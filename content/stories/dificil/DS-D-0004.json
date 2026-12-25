@@ -1,0 +1,262 @@
+{
+  "id": "DS-D-0004",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "A luz que não acendeu",
+  "enigma": "Numa noite sem lua, um avião de passageiros novo, sem falha de motor e com três pilotos experientes na cabine, bateu num pântano a poucos minutos do aeroporto de destino, com o tempo limpo. Os pilotos estavam concentrados num problema minúsculo, que no fim era uma peça barata. Não houve explosão, pane de motor, sequestro nem erro dos controladores. Os investigadores disseram que o avião estava funcionando e que os instrumentos mostravam o que acontecia.",
+  "solucao": "Na aproximação, a luz verde que confirma que o trem de pouso do nariz está baixado e travado não acendeu. Era só uma lâmpada queimada, mas a tripulação não sabia. Abortaram o pouso, subiram a 2.000 pés com o piloto automático e passaram a investigar o problema, os três pilotos e mais um ocupante da cabine, todos concentrados na luz. Em algum momento, um toque na coluna de controle desligou o modo de manutenção de altitude, e o avião começou a descer de forma tão suave que ninguém sentiu. Durante cerca de quatro minutos ninguém olhou os instrumentos, e, de noite, sobre o pântano, nada no escuro mostrava o chão. O avião bateu nos Everglades, em condição de voo normal. O acidente foi um dos que fundaram o treinamento de gerenciamento de recursos da tripulação (CRM).",
+  "solucao_resumo": "Três pilotos olharam para uma lâmpada queimada enquanto o piloto automático, sem querer, desengatava e o avião descia até o pântano.",
+  "dificuldade": {
+    "nota": 8,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 24
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O que prendeu a atenção foi uma luz do trem de pouso que não acendeu, e a causa era uma lâmpada queimada."
+    },
+    {
+      "id": "f2",
+      "texto": "Os pilotos e mais um ocupante da cabine se concentraram no problema."
+    },
+    {
+      "id": "f3",
+      "texto": "Um toque nos controles desligou o modo de manter a altitude do piloto automático."
+    },
+    {
+      "id": "f4",
+      "texto": "O avião desceu devagar, durante cerca de quatro minutos, sem ninguém monitorar."
+    },
+    {
+      "id": "f5",
+      "texto": "A noite sem lua e o pântano escuro não davam horizonte que alertasse a tripulação."
+    }
+  ],
+  "dicas": [
+    "O avião estava bem; o foco da tripulação não estava no avião.",
+    "Algo bem pequeno ocupou todas as cabeças.",
+    "O piloto automático deixou de fazer o que todos achavam que fazia."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Um motor falhou?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve um sequestro ou uma bomba?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O mau tempo causou o acidente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma luz de aviso na cabine teve papel central?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A luz estava ligada ao trem de pouso?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O problema da luz era só uma lâmpada queimada?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A tripulação inteira se concentrou no problema da luz?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Alguém estava pilotando e monitorando o avião nesse momento?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O piloto automático foi desligado sem ninguém perceber?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Foi um toque nos controles que desengatou um modo do piloto automático?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O avião caiu de repente, em poucos segundos?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O avião foi descendo suavemente por alguns minutos?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A noite escura teve papel em ninguém perceber a descida?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Os controladores de voo deram uma ordem errada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O acidente ajudou a criar o treinamento de trabalho em equipe na cabine?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A tripulação era inexperiente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O trem de pouso estava de fato travado?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da companhia aérea é necessário para resolver?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um avião que cai com três pilotos experientes sugere pane grave ou sabotagem.",
+    "Uma queda perto do aeroporto sugere falta de combustível.",
+    "Mau tempo à noite sugere tempestade."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do voo 401 da Eastern (1972), documentado pelo NTSB, pela FAA, pela Wikipedia e pela MiGFlug. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 29 de dezembro de 1972, um L-1011 da Eastern Air Lines caiu nos Everglades, na aproximação a Miami, e 101 das 176 pessoas a bordo morreram.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Eastern Air Lines Flight 401",
+            "url": "https://en.wikipedia.org/wiki/Eastern_Air_Lines_Flight_401"
+          },
+          {
+            "titulo": "NTSB: Aircraft Accident Report, Eastern Air Lines L-1011 N310EA (NTSB-AAR-73-14)",
+            "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR7314.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ao baixar o trem de pouso, a luz verde que confirma o trem do nariz travado não acendeu, e a causa era uma lâmpada queimada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Lockheed Model L-1011 (Eastern 401)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N310EA"
+          },
+          {
+            "titulo": "Wikipedia: Eastern Air Lines Flight 401",
+            "url": "https://en.wikipedia.org/wiki/Eastern_Air_Lines_Flight_401"
+          },
+          {
+            "titulo": "MiGFlug: Eastern Air Lines Flight 401, The Bulb That Crashed a Jet",
+            "url": "https://migflug.com/afterburner/eastern-air-lines-401-everglades-crm-1972/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A tripulação abortou o pouso, subiu a 2.000 pés e seguiu para oeste, e os três pilotos e mais um ocupante da cabine se concentraram no problema.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: Aircraft Accident Report, Eastern Air Lines L-1011 N310EA (NTSB-AAR-73-14)",
+            "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR7314.pdf"
+          },
+          {
+            "titulo": "MiGFlug: Eastern Air Lines Flight 401, The Bulb That Crashed a Jet",
+            "url": "https://migflug.com/afterburner/eastern-air-lines-401-everglades-crm-1972/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Um toque na coluna de controle desengajou o modo de manutenção de altitude do piloto automático sem que a tripulação percebesse.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Lockheed Model L-1011 (Eastern 401)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N310EA"
+          },
+          {
+            "titulo": "Wikipedia: Eastern Air Lines Flight 401",
+            "url": "https://en.wikipedia.org/wiki/Eastern_Air_Lines_Flight_401"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O avião desceu suavemente durante cerca de quatro minutos, sem que a tripulação monitorasse os instrumentos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: Aircraft Accident Report, Eastern Air Lines L-1011 N310EA (NTSB-AAR-73-14)",
+            "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR7314.pdf"
+          },
+          {
+            "titulo": "MiGFlug: Eastern Air Lines Flight 401, The Bulb That Crashed a Jet",
+            "url": "https://migflug.com/afterburner/eastern-air-lines-401-everglades-crm-1972/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A noite não tinha lua e o terreno não dava um horizonte iluminado que alertasse a tripulação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Lockheed Model L-1011 (Eastern 401)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N310EA"
+          },
+          {
+            "titulo": "MiGFlug: Eastern Air Lines Flight 401, The Bulb That Crashed a Jet",
+            "url": "https://migflug.com/afterburner/eastern-air-lines-401-everglades-crm-1972/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O acidente foi um dos que levaram à adoção, em toda a indústria, do treinamento de gerenciamento de recursos da tripulação (CRM).",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Lockheed Model L-1011 (Eastern 401)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N310EA"
+          },
+          {
+            "titulo": "MiGFlug: Eastern Air Lines Flight 401, The Bulb That Crashed a Jet",
+            "url": "https://migflug.com/afterburner/eastern-air-lines-401-everglades-crm-1972/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

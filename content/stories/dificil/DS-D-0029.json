@@ -1,0 +1,316 @@
+{
+  "id": "DS-D-0029",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Mil e quatrocentos",
+  "enigma": "Numa noite de abril de 2010, numa plataforma no Golfo do México, uma equipe fez um teste para provar que o poço estava selado. Um dos medidores subiu a um valor que não devia subir, e outro marcou zero. Os engenheiros discutiram, acharam uma explicação e deram o teste como aprovado. Menos de duas horas depois, o poço explodiu, onze pessoas morreram e o petróleo vazou por oitenta e sete dias. Segundo os investigadores, o teste tinha avisado, e a plataforma tinha, ainda, mais uma barreira, que também falhou.",
+  "solucao": "A equipe fez um teste de pressão negativa, que serve para provar que o cimento do fundo do poço o sela antes de deixá-lo: troca-se a lama pesada do topo por água do mar, o que tira peso do fundo, e se o cimento aguenta, a pressão fica em zero. No tubo de perfuração a pressão subiu a cerca de 1.400 psi, e outra linha marcou zero. A equipe atribuiu a pressão a um efeito bexiga, que os investigadores dizem não existir, e aceitou o teste por volta das 20h. Em seguida passou a trocar a lama por água do mar, e menos de duas horas depois o poço entrou em erupção: o gás subiu, incendiou-se e matou 11 pessoas. O preventor de erupção fechou, mas parte do tubo ficou fora do alcance das lâminas, e o poço continuou fluindo por 87 dias. Uma decisão judicial concluiu que a interpretação errada do teste foi uma causa substancial do desastre.",
+  "solucao_resumo": "A pressão do teste mostrou que o cimento falhou, a equipe a explicou com um efeito que não existe, tirou a lama e o poço entrou em erupção.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O teste servia para provar que o cimento selava o poço, trocando a lama pesada do topo por água do mar."
+    },
+    {
+      "id": "f2",
+      "texto": "No tubo de perfuração a pressão chegou a cerca de 1.400 psi, e outra linha marcou zero."
+    },
+    {
+      "id": "f3",
+      "texto": "A equipe atribuiu a pressão a um efeito bexiga, que os investigadores dizem não existir, e aceitou o teste."
+    },
+    {
+      "id": "f4",
+      "texto": "Aceito o teste, a equipe trocou a lama por água do mar, e em menos de duas horas houve a erupção."
+    },
+    {
+      "id": "f5",
+      "texto": "A interpretação errada do teste foi apontada como causa central do desastre."
+    },
+    {
+      "id": "f6",
+      "texto": "O preventor de erupção fechou, mas parte do tubo ficou fora do alcance das lâminas, e o poço continuou a fluir."
+    }
+  ],
+  "dicas": [
+    "O teste existia para dar um aviso, e deu.",
+    "A explicação que a equipe aceitou não existe na física que os investigadores aceitam.",
+    "A última barreira também não conseguiu fechar o poço."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A explosão foi causada por um ataque?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A equipe fez um teste para verificar a vedação do poço?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O teste servia para provar que o cimento selava o poço?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O teste troca uma lama pesada por água do mar?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um dos medidores mostrou uma pressão alta?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Outro medidor marcou zero?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os dois medidores concordaram?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A equipe encontrou uma explicação para a diferença?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A explicação se chamava efeito bexiga?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O efeito bexiga, segundo os investigadores, existe?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O teste foi aceito como aprovado?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Depois do teste, a equipe trocou a lama por água do mar?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A erupção veio em menos de duas horas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma decisão judicial apontou a interpretação do teste como causa?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O preventor de erupção fechou o poço por completo?",
+      "resposta": "nao",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "Parte do tubo ficou fora do alcance das lâminas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Morreram onze pessoas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O petróleo vazou por mais de dois meses?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A causa foi apenas um erro na interpretação do teste?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da empresa dona do poço é necessário para resolver?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma explosão numa plataforma sugere falha do equipamento principal.",
+    "Um teste aprovado sugere que o poço estava seguro.",
+    "Um preventor de erupção sugere que o poço seria fechado a tempo."
+  ],
+  "tags": [
+    "mar",
+    "trabalho",
+    "tecnologia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real da plataforma Deepwater Horizon (Golfo do México, 20 de abril de 2010), descrito por um estudo do PSAM 14, pelo Departamento do Interior dos EUA, pela Guarda Costeira dos EUA e por três sites de análise de falhas. O relatório do Chief Counsel e os relatórios da CSB, do BOEMRE e da Guarda Costeira não foram lidos na íntegra. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 20 de abril de 2010, na plataforma Deepwater Horizon, no poço Macondo, do Golfo do México, um influxo de hidrocarbonetos não detectado virou erupção por volta das 21h50, o gás subiu, incendiou-se em duas explosões, 11 pessoas morreram e 16 ficaram feridas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "U.S. Department of the Interior: Gulf Coast Oil Spill Investigation Report (depoimento de 2011)",
+            "url": "https://www.doi.gov/ocl/hearings/112/OilSpillInvestigation_101311"
+          },
+          {
+            "titulo": "U.S. Coast Guard (OCSNCOE): Deepwater Horizon, Macondo Well Blow-Out",
+            "url": "https://www.dco.uscg.mil/OCSNCOE/Accidents-Investigations/DWH-Macondo/"
+          },
+          {
+            "titulo": "Trace the Failure: Deepwater Horizon, Why a Failed Pressure Test Was Called a Pass",
+            "url": "https://tracethefailure.com/articles/deepwater-horizon-failed-pressure-test/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O petróleo vazou por 87 dias, cerca de 4,9 milhões de barris, e a plataforma afundou em 22 de abril.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "U.S. Department of the Interior: Gulf Coast Oil Spill Investigation Report (depoimento de 2011)",
+            "url": "https://www.doi.gov/ocl/hearings/112/OilSpillInvestigation_101311"
+          },
+          {
+            "titulo": "U.S. Coast Guard (OCSNCOE): Deepwater Horizon, Macondo Well Blow-Out",
+            "url": "https://www.dco.uscg.mil/OCSNCOE/Accidents-Investigations/DWH-Macondo/"
+          },
+          {
+            "titulo": "Trace the Failure: Deepwater Horizon, Why a Failed Pressure Test Was Called a Pass",
+            "url": "https://tracethefailure.com/articles/deepwater-horizon-failed-pressure-test/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Naquela noite, a equipe fez um teste de pressão negativa para provar que o cimento do fundo selava o poço antes de deixá-lo; no teste, a lama pesada do topo do poço é trocada por água do mar, o que tira peso do fundo, e se o cimento aguenta, a pressão fica em zero.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Trace the Failure: Deepwater Horizon, Why a Failed Pressure Test Was Called a Pass",
+            "url": "https://tracethefailure.com/articles/deepwater-horizon-failed-pressure-test/"
+          },
+          {
+            "titulo": "The Repository, Root Cause: Deepwater Horizon, The Pressure Test Read as a Pass",
+            "url": "https://therepository.org/forense/ep29-deepwater-horizon-the-pressure-test-read-as-a-pass/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O teste de pressão negativa é um procedimento crítico para verificar a integridade de um poço, e naquele dia era a única verificação do cimento do fundo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Tabibzadeh et al. (PSAM 14): A Case Study to Analyze Negative Pressure Test Interpretation in Offshore Drilling",
+            "url": "https://iapsam.org/psam14/proceedings/paper/paper_420_1.pdf"
+          },
+          {
+            "titulo": "The Repository, Root Cause: Deepwater Horizon, The Pressure Test Read as a Pass",
+            "url": "https://therepository.org/forense/ep29-deepwater-horizon-the-pressure-test-read-as-a-pass/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "No teste, o tubo de perfuração mostrou cerca de 1.400 psi, e a linha de matar (kill line) mostrou zero.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Trace the Failure: Deepwater Horizon, Why a Failed Pressure Test Was Called a Pass",
+            "url": "https://tracethefailure.com/articles/deepwater-horizon-failed-pressure-test/"
+          },
+          {
+            "titulo": "The Repository, Root Cause: Deepwater Horizon, The Pressure Test Read as a Pass",
+            "url": "https://therepository.org/forense/ep29-deepwater-horizon-the-pressure-test-read-as-a-pass/"
+          },
+          {
+            "titulo": "PatternDB: Deepwater Horizon Macondo, Negative Pressure Test Rationalization and BOP Shear Failure",
+            "url": "https://patterns.systemores.com/manifestations/deepwater-horizon-macondo-bop-hydraulic-rupture"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A equipe atribuiu a pressão a um efeito bexiga (bladder effect), e o teste foi aceito por volta das 20h; os investigadores dizem que esse efeito não existe.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Repository, Root Cause: Deepwater Horizon, The Pressure Test Read as a Pass",
+            "url": "https://therepository.org/forense/ep29-deepwater-horizon-the-pressure-test-read-as-a-pass/"
+          },
+          {
+            "titulo": "PatternDB: Deepwater Horizon Macondo, Negative Pressure Test Rationalization and BOP Shear Failure",
+            "url": "https://patterns.systemores.com/manifestations/deepwater-horizon-macondo-bop-hydraulic-rupture"
+          },
+          {
+            "titulo": "Trace the Failure: Deepwater Horizon, Why a Failed Pressure Test Was Called a Pass",
+            "url": "https://tracethefailure.com/articles/deepwater-horizon-failed-pressure-test/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Uma decisão judicial, citada num artigo acadêmico, concluiu que a interpretação errada do teste foi uma causa substancial da erupção, e análises das investigações descrevem a leitura do teste como uma falha central.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Tabibzadeh et al. (PSAM 14): A Case Study to Analyze Negative Pressure Test Interpretation in Offshore Drilling",
+            "url": "https://iapsam.org/psam14/proceedings/paper/paper_420_1.pdf"
+          },
+          {
+            "titulo": "The Repository, Root Cause: Deepwater Horizon, The Pressure Test Read as a Pass",
+            "url": "https://therepository.org/forense/ep29-deepwater-horizon-the-pressure-test-read-as-a-pass/"
+          },
+          {
+            "titulo": "PatternDB: Deepwater Horizon Macondo, Negative Pressure Test Rationalization and BOP Shear Failure",
+            "url": "https://patterns.systemores.com/manifestations/deepwater-horizon-macondo-bop-hydraulic-rupture"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Depois de o teste ser aceito, a equipe passou a trocar a lama por água do mar, e em menos de duas horas houve a erupção.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Trace the Failure: Deepwater Horizon, Why a Failed Pressure Test Was Called a Pass",
+            "url": "https://tracethefailure.com/articles/deepwater-horizon-failed-pressure-test/"
+          },
+          {
+            "titulo": "The Repository, Root Cause: Deepwater Horizon, The Pressure Test Read as a Pass",
+            "url": "https://therepository.org/forense/ep29-deepwater-horizon-the-pressure-test-read-as-a-pass/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O preventor de erupção (BOP) fechou, mas parte do tubo de perfuração ficou fora do alcance das lâminas, e o poço continuou a fluir.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Trace the Failure: Deepwater Horizon, Why a Failed Pressure Test Was Called a Pass",
+            "url": "https://tracethefailure.com/articles/deepwater-horizon-failed-pressure-test/"
+          },
+          {
+            "titulo": "PatternDB: Deepwater Horizon Macondo, Negative Pressure Test Rationalization and BOP Shear Failure",
+            "url": "https://patterns.systemores.com/manifestations/deepwater-horizon-macondo-bop-hydraulic-rupture"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

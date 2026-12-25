@@ -1,0 +1,165 @@
+{
+  "id": "DS-F-0002",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "O bote",
+  "enigma": "Três náufragos ficaram à deriva num bote, cercados de água por todos os lados. Dois deles morreram de sede antes do resgate, embora tenham bebido o tempo todo. O terceiro sobreviveu.",
+  "solucao": "Os náufragos não tinham água doce e os dois que morreram beberam água do mar. A água do mar tem cerca de quatro vezes mais sal do que o sangue. Os rins só conseguem fazer urina menos salgada que a água do mar, então, para eliminar o sal, o corpo gasta mais água do que a bebida trouxe. Cada gole os deixava mais desidratados e com mais sede. O terceiro náufrago resistiu a beber água do mar e aguentou até o resgate.",
+  "solucao_resumo": "Eles beberam água do mar, que desidrata mais do que hidrata.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 8
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A água que eles bebiam era do mar."
+    },
+    {
+      "id": "f2",
+      "texto": "A água do mar tem muito mais sal do que o corpo humano suporta."
+    },
+    {
+      "id": "f3",
+      "texto": "Para eliminar o sal, o corpo perdia mais água do que a bebida fornecia."
+    },
+    {
+      "id": "f4",
+      "texto": "O sobrevivente resistiu a beber a água do mar."
+    }
+  ],
+  "dicas": [
+    "O problema estava no que eles bebiam, não em faltar algo para beber.",
+    "Havia algo dissolvido naquela água que o corpo não consegue eliminar de graça.",
+    "Eles bebiam água do mar, e cada gole os desidratava mais."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Eles tinham água doce para beber?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A água que eles bebiam vinha do mar?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A água era bem mais salgada do que o corpo humano aguenta?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O corpo deles perdia mais água do que ganhava com aquela bebida?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O sobrevivente se recusou a beber essa água?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Eles sentiam mais sede depois de beber?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Algum deles foi atacado por um animal marinho?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Eles morreram de fome?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O bote estava furado ou afundando?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O calor do sol foi a causa principal das mortes?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A água do mar foi a única causa das mortes?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O resgate chegou tarde demais para os dois?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A cor do bote importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Sede num bote cercado de água sugere que faltou água, mas o problema foi o que eles beberam."
+  ],
+  "tags": [
+    "mar",
+    "viagem"
+  ],
+  "mecanismo": "lugar_ou_escala",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em fato científico bem estabelecido (desidratação por água do mar). Cena e personagens escritos do zero para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Beber água do mar pode matar por desidratação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NOAA National Ocean Service: Can humans drink seawater?",
+            "url": "https://oceanservice.noaa.gov/facts/drinksw.html"
+          },
+          {
+            "titulo": "Mental Floss: What Would Actually Happen If You Drank Saltwater?",
+            "url": "https://www.mentalfloss.com/science/biology/what-actually-happens-if-you-drink-saltwater"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A água do mar tem cerca de 35 g de sal por litro, contra cerca de 9 g no sangue, ou seja, quase quatro vezes mais.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Mental Floss: What Would Actually Happen If You Drank Saltwater?",
+            "url": "https://www.mentalfloss.com/science/biology/what-actually-happens-if-you-drink-saltwater"
+          },
+          {
+            "titulo": "Biology Insights: Can You Drink Seawater? The Science of Salt and Dehydration",
+            "url": "https://biologyinsights.com/can-you-drink-seawater-the-science-of-salt-and-dehydration/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os rins só fazem urina menos salgada que a água do mar, então eliminar o sal consome mais água do que a bebida trouxe, e o resultado é perda líquida de água.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NOAA National Ocean Service: Can humans drink seawater?",
+            "url": "https://oceanservice.noaa.gov/facts/drinksw.html"
+          },
+          {
+            "titulo": "Biology Insights: Can You Drink Seawater? The Science of Salt and Dehydration",
+            "url": "https://biologyinsights.com/can-you-drink-seawater-the-science-of-salt-and-dehydration/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

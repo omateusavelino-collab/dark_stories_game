@@ -1,0 +1,322 @@
+{
+  "id": "DS-D-0020",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Seis camadas de proteção",
+  "enigma": "Numa noite de 1984, perto de uma fábrica de pesticidas, a maior parte de uma cidade dormia. A fábrica tinha, no papel, várias camadas de proteção contra um vazamento de gás tóxico. Quando um tanque começou a esquentar, nenhuma funcionou como devia: uma estava desligada para economizar, outra era pequena demais, outra estava em manutenção. Uma nuvem mais pesada que o ar desceu sobre as casas coladas na cerca da fábrica. Não havia sirene para a população nem plano para o hospital. Foram milhares de mortos.",
+  "solucao": "A fábrica guardava MIC, um intermediário muito tóxico e reativo com água, em grandes tanques, em quantidade muito maior do que o processo precisava. Água entrou num dos tanques, e como o ponto exato de entrada é disputado, uma lavagem de tubulações sem disco cego é a hipótese mais citada. A reação com a água esquentou o MIC, a pressão subiu e a válvula de alívio abriu, soltando cerca de 40 toneladas de gás por cerca de duas horas. As proteções falharam: a refrigeração estava desligada havia meses, o lavador de gases estava em espera e era pequeno demais, a tocha estava fora de serviço e as cortinas de água não alcançavam a altura da saída. O gás, mais pesado que o ar, desceu sobre bairros colados à fábrica, sem aviso à população e com hospitais sem informação. Mais de 500.000 foram expostos e milhares morreram.",
+  "solucao_resumo": "Água entrou num tanque de MIC, e as camadas de proteção estavam desligadas ou eram inadequadas, o gás cobriu uma cidade sem aviso, e milhares morreram.",
+  "dificuldade": {
+    "nota": 10,
+    "saltos": 6,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 40
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A fábrica guardava em grandes tanques um intermediário muito tóxico e reativo com água."
+    },
+    {
+      "id": "f2",
+      "texto": "Água entrou num tanque, e a reação elevou a temperatura e a pressão até a válvula de alívio abrir."
+    },
+    {
+      "id": "f3",
+      "texto": "A refrigeração, o lavador de gases e a tocha estavam desligados ou inadequados."
+    },
+    {
+      "id": "f4",
+      "texto": "O gás, mais pesado que o ar, cobriu bairros densamente povoados por cerca de duas horas."
+    },
+    {
+      "id": "f5",
+      "texto": "Não havia aviso nem plano de emergência, e os hospitais não sabiam como tratar."
+    },
+    {
+      "id": "f6",
+      "texto": "Mais de 500.000 pessoas foram expostas, e milhares morreram."
+    }
+  ],
+  "dicas": [
+    "Cada camada de proteção existia no papel, e nenhuma funcionou no momento.",
+    "O que escapou desceu, em vez de subir.",
+    "A cidade encostava na cerca da fábrica."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A fábrica explodiu por um incêndio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A fábrica guardava uma substância muito tóxica em grandes tanques?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Essa substância reage com a água?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Água entrou num tanque?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A pressão e a temperatura do tanque subiram?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A refrigeração do tanque estava funcionando?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O lavador de gases dava conta do volume que escapou?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A tocha de queima estava fora de serviço?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O gás era mais leve que o ar?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O gás cobriu bairros colados à fábrica?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Havia um aviso à população?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Os hospitais sabiam como tratar as vítimas?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Mais de 500.000 pessoas foram expostas?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "Morreram milhares de pessoas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O ponto exato de entrada da água é conhecido com certeza?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A fábrica estava num país em guerra?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O desastre foi causado por um único erro?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do dono da fábrica é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Aconteceu de madrugada?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Um vazamento de gás sugere uma explosão.",
+    "Uma fábrica com camadas de proteção sugere que o risco era controlado.",
+    "Um desastre industrial sugere um acidente súbito e imprevisível."
+  ],
+  "tags": [
+    "cidade",
+    "trabalho",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no desastre real de Bhopal (Índia, 2 e 3 de dezembro de 1984), descrito pelo CHEMM, pelo HSE do Reino Unido, pela PharmaChemE, pelo International Campaign for Justice in Bhopal e por um artigo de segurança de processos. O número exato de mortos varia entre as fontes e não é usado como dado único."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Na noite de 2 para 3 de dezembro de 1984, cerca de 40 toneladas de isocianato de metila (MIC) escaparam de uma fábrica de pesticidas da Union Carbide, em Bhopal, na Índia, sobre bairros densamente povoados.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CHEMM (HHS): The Bhopal Methyl Isocyanate Disaster",
+            "url": "https://chemm.hhs.gov/practice/case-studies/the-bhopal-methyl-isocyanate-disaster"
+          },
+          {
+            "titulo": "PharmaChemE: Bhopal Gas Tragedy 1984, Case Study",
+            "url": "https://www.pharmacheme.in/process-safety/case-studies/bhopal-1984/"
+          },
+          {
+            "titulo": "ResearchGate (Coker): The Bhopal Disaster, A Stark Reminder of Process Safety Failures",
+            "url": "https://www.researchgate.net/profile/Akintunde-Coker/publication/390305803_The_Bhopal_Disaster_The_World's_Deadliest_Industrial_Accident_A_Stark_Reminder_of_Process_Safety_Failures/links/67e8913d49e91c0feac6e25f/The-Bhopal-Disaster-The-Worlds-Deadliest-Industrial-Accident-A-Stark-Reminder-of-Process-Safety-Failures.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A água entrou num tanque de armazenamento de MIC, e a reação exotérmica elevou a temperatura e a pressão, o que fez a válvula de alívio abrir.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PharmaChemE: Bhopal Gas Tragedy 1984, Case Study",
+            "url": "https://www.pharmacheme.in/process-safety/case-studies/bhopal-1984/"
+          },
+          {
+            "titulo": "HSE (Reino Unido): Union Carbide India Ltd, Bhopal, 3 December 1984",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm"
+          },
+          {
+            "titulo": "CHEMM (HHS): The Bhopal Methyl Isocyanate Disaster",
+            "url": "https://chemm.hhs.gov/practice/case-studies/the-bhopal-methyl-isocyanate-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A forma como a água entrou é disputada: uma lavagem de tubulações sem disco cego, uma linha de ligação improvisada ou introdução deliberada, e o ponto exato de entrada não é certo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PharmaChemE: Bhopal Gas Tragedy 1984, Case Study",
+            "url": "https://www.pharmacheme.in/process-safety/case-studies/bhopal-1984/"
+          },
+          {
+            "titulo": "HSE (Reino Unido): Union Carbide India Ltd, Bhopal, 3 December 1984",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm"
+          },
+          {
+            "titulo": "International Campaign for Justice in Bhopal: What Triggered the Disaster?",
+            "url": "https://www.bhopal.net/what-happened/that-night-december-3-1984/what-triggered-the-disaster/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A refrigeração que mantinha o MIC perto de 0 °C estava desligada havia meses.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Union Carbide India Ltd, Bhopal, 3 December 1984",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm"
+          },
+          {
+            "titulo": "PharmaChemE: Bhopal Gas Tragedy 1984, Case Study",
+            "url": "https://www.pharmacheme.in/process-safety/case-studies/bhopal-1984/"
+          },
+          {
+            "titulo": "International Campaign for Justice in Bhopal: What Triggered the Disaster?",
+            "url": "https://www.bhopal.net/what-happened/that-night-december-3-1984/what-triggered-the-disaster/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O lavador de gases estava em espera ou sem soda cáustica e era pequeno demais para uma reação descontrolada, e a tocha de queima estava fora de serviço.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PharmaChemE: Bhopal Gas Tragedy 1984, Case Study",
+            "url": "https://www.pharmacheme.in/process-safety/case-studies/bhopal-1984/"
+          },
+          {
+            "titulo": "HSE (Reino Unido): Union Carbide India Ltd, Bhopal, 3 December 1984",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm"
+          },
+          {
+            "titulo": "ResearchGate (Coker): The Bhopal Disaster, A Stark Reminder of Process Safety Failures",
+            "url": "https://www.researchgate.net/profile/Akintunde-Coker/publication/390305803_The_Bhopal_Disaster_The_World's_Deadliest_Industrial_Accident_A_Stark_Reminder_of_Process_Safety_Failures/links/67e8913d49e91c0feac6e25f/The-Bhopal-Disaster-The-Worlds-Deadliest-Industrial-Accident-A-Stark-Reminder-of-Process-Safety-Failures.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As cortinas de água não alcançavam a altura da liberação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PharmaChemE: Bhopal Gas Tragedy 1984, Case Study",
+            "url": "https://www.pharmacheme.in/process-safety/case-studies/bhopal-1984/"
+          },
+          {
+            "titulo": "International Campaign for Justice in Bhopal: What Triggered the Disaster?",
+            "url": "https://www.bhopal.net/what-happened/that-night-december-3-1984/what-triggered-the-disaster/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O MIC é mais pesado que o ar e se acumula em áreas baixas, e o gás cobriu a cidade por cerca de duas horas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CHEMM (HHS): The Bhopal Methyl Isocyanate Disaster",
+            "url": "https://chemm.hhs.gov/practice/case-studies/the-bhopal-methyl-isocyanate-disaster"
+          },
+          {
+            "titulo": "PharmaChemE: Bhopal Gas Tragedy 1984, Case Study",
+            "url": "https://www.pharmacheme.in/process-safety/case-studies/bhopal-1984/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Não havia aviso à comunidade nem plano de evacuação, e os hospitais não sabiam que gás era nem como tratar as vítimas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Union Carbide India Ltd, Bhopal, 3 December 1984",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseuncarbide84.htm"
+          },
+          {
+            "titulo": "PharmaChemE: Bhopal Gas Tragedy 1984, Case Study",
+            "url": "https://www.pharmacheme.in/process-safety/case-studies/bhopal-1984/"
+          },
+          {
+            "titulo": "CHEMM (HHS): The Bhopal Methyl Isocyanate Disaster",
+            "url": "https://chemm.hhs.gov/practice/case-studies/the-bhopal-methyl-isocyanate-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Foram expostas mais de 500.000 pessoas, e milhares morreram, sendo que o governo local confirmou 3.787 mortes e outras estimativas são bem maiores.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PharmaChemE: Bhopal Gas Tragedy 1984, Case Study",
+            "url": "https://www.pharmacheme.in/process-safety/case-studies/bhopal-1984/"
+          },
+          {
+            "titulo": "ResearchGate (Coker): The Bhopal Disaster, A Stark Reminder of Process Safety Failures",
+            "url": "https://www.researchgate.net/profile/Akintunde-Coker/publication/390305803_The_Bhopal_Disaster_The_World's_Deadliest_Industrial_Accident_A_Stark_Reminder_of_Process_Safety_Failures/links/67e8913d49e91c0feac6e25f/The-Bhopal-Disaster-The-Worlds-Deadliest-Industrial-Accident-A-Stark-Reminder-of-Process-Safety-Failures.pdf"
+          },
+          {
+            "titulo": "CHEMM (HHS): The Bhopal Methyl Isocyanate Disaster",
+            "url": "https://chemm.hhs.gov/practice/case-studies/the-bhopal-methyl-isocyanate-disaster"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

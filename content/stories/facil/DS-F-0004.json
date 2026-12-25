@@ -1,0 +1,186 @@
+{
+  "id": "DS-F-0004",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "A roça amarga",
+  "enigma": "Um casal da cidade visitou um sítio e almoçou raízes recém-colhidas no roçado, só descascadas e cozidas. A dona do sítio, que conhecia a roça melhor que ninguém, não comeu e murmurou: 'essas não são pra mesa'. Pouco depois, os dois passavam mal, com tontura e enjoo.",
+  "solucao": "As raízes eram de mandioca brava, a variedade amarga. Toda mandioca tem compostos que, ao serem rompidos, liberam ácido cianídrico, mas a brava tem muito mais. Por isso ela nunca vai direto da roça para a panela: precisa do preparo tradicional (ralar, deixar descansar, prensar, torrar ou ferver), que é o que torna segura a farinha e o tucupi. O casal comeu a raiz só descascada e cozida, sem o preparo que remove o cianeto. O certo seria usar a variedade mansa, vendida como aipim ou macaxeira.",
+  "solucao_resumo": "Eles comeram mandioca brava sem o preparo que remove o cianeto.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "As raízes eram de uma variedade amarga, feita para ser processada antes de virar comida."
+    },
+    {
+      "id": "f2",
+      "texto": "Essa raiz tem compostos que liberam ácido cianídrico, o cianeto."
+    },
+    {
+      "id": "f3",
+      "texto": "O preparo tradicional é o que remove o veneno, e eles não o fizeram."
+    },
+    {
+      "id": "f4",
+      "texto": "Existe uma variedade de mesa, a mansa, própria para cozinhar."
+    }
+  ],
+  "dicas": [
+    "O problema estava na raiz, não na água nem na panela.",
+    "A dona do sítio sabia que aquela raiz pedia outro preparo.",
+    "A variedade amarga guarda cianeto, que o preparo da farinha remove."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A dona do sítio colocou veneno de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "As raízes eram de um tipo amargo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A raiz contém uma substância que pode liberar cianeto?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Só descascar e cozer essa raiz basta para torná-la segura?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O preparo tradicional da farinha remove o veneno?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Existe uma variedade da mesma planta própria para o almoço comum?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A comida estava estragada ou com mofo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os dois tinham alergia à raiz?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A dona do sítio sabia que aquelas raízes não eram para comer daquele jeito?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A quantidade que comeram influenciou no resultado?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A cor da panela usada importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O sítio ficava perto de uma fábrica ou de um lixão?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O casal já tinha comido essa mesma raiz antes sem problema?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Eles comeram algum cogumelo no almoço?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Passar mal depois de um almoço no sítio sugere água contaminada ou comida estragada."
+  ],
+  "tags": [
+    "comida",
+    "casa",
+    "viagem"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em fatos documentados pela Embrapa sobre mandioca brava e cianeto. Casal, sítio e cena inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A mandioca brava tem sabor amargo e alto teor de glicosídeos cianogênicos, e só deve ser consumida depois de processada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Embrapa: Avaliação de acessos de mandioca quanto ao teor de ácido cianídrico",
+            "url": "https://www.embrapa.br/busca-de-publicacoes/-/publicacao/1059979/avaliacao-de-acessos-de-mandioca-quanto-ao-teor-de-acido-cianidrico-em-raizes-frescas"
+          },
+          {
+            "titulo": "Food Safety Brazil: O que fazer quando a mandioca é brava",
+            "url": "https://foodsafetybrazil.org/o-que-fazer-quando-mandioca-e-brava/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Quando a estrutura celular da raiz se rompe (ao ralar ou moer), esses compostos liberam ácido cianídrico, substância tóxica.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Embrapa: Teor de ácido cianídrico e avaliação bromatológica de mandiocas crioulas (Poconé, MT)",
+            "url": "https://www.embrapa.br/busca-de-publicacoes/-/publicacao/1088800/teor-de-acido-cianidrico-e-avaliacao-bromatologica-de-mandiocas-crioulas-da-comunidade-quilombola-sao-benedito-pocone-mato-grosso-brasil"
+          },
+          {
+            "titulo": "Embrapa: Vídeo ilustra a química da liberação do cianeto nos produtos da mandioca",
+            "url": "https://www.embrapa.br/busca-de-noticias/-/noticia/54456762/video-ilustra-a-quimica-da-liberacao-do-cianeto-nos-produtos-da-mandioca"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O preparo tradicional (descanso, mistura com água, fervura, torra, como na farinha e no tucupi) remove o cianeto e torna o alimento seguro.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Embrapa: Vídeo ilustra a química da liberação do cianeto nos produtos da mandioca",
+            "url": "https://www.embrapa.br/busca-de-noticias/-/noticia/54456762/video-ilustra-a-quimica-da-liberacao-do-cianeto-nos-produtos-da-mandioca"
+          },
+          {
+            "titulo": "Food Safety Brazil: O que fazer quando a mandioca é brava",
+            "url": "https://foodsafetybrazil.org/o-que-fazer-quando-mandioca-e-brava/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As variedades mansas (aipim, macaxeira, mandioca de mesa) são as indicadas para consumo cozido em casa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Food Safety Brazil: O que fazer quando a mandioca é brava",
+            "url": "https://foodsafetybrazil.org/o-que-fazer-quando-mandioca-e-brava/"
+          },
+          {
+            "titulo": "Embrapa Ater+: Cultivares de mandioca (mansas e bravas)",
+            "url": "https://www.atermaisdigital.cnptia.embrapa.br/web/mandioca/cultivares"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

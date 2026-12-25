@@ -1,0 +1,186 @@
+{
+  "id": "DS-F-0024",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "O silo",
+  "enigma": "Numa fazenda, um rapaz de dezoito anos entrou num silo cheio de milho, com a máquina de descarga ligada, só para soltar uns grãos que grudavam na parede. Afundou até os joelhos e, em poucos segundos, cada vez mais. Os colegas, lá fora, correram para puxá-lo e não conseguiram. No silo não havia gás, água, fogo nem desabamento da estrutura.",
+  "solucao": "O milho em movimento se comporta como areia movediça. Com a máquina de descarga ligada, os grãos escoam pelo fundo do silo, e o peso de quem está em cima faz o grão em volta escoar ainda mais rápido, então a pessoa afunda em poucos segundos. Soterrado, o rapaz sufocou. Os colegas não conseguiram puxá-lo porque o grão não flutua como a água e prende o corpo, e tirar alguém soterrado exige muito mais força do que tirar da água. Por isso a regra é nunca entrar num silo com a máquina ligada.",
+  "solucao_resumo": "O milho em movimento agiu como areia movediça, soterrou o rapaz em segundos e ele sufocou.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 9
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O grão em movimento age como areia movediça."
+    },
+    {
+      "id": "f2",
+      "texto": "A máquina ligada fez o grão escoar e ele afundou em poucos segundos."
+    },
+    {
+      "id": "f3",
+      "texto": "Soterrado, ele morreu sufocado."
+    },
+    {
+      "id": "f4",
+      "texto": "Tirar alguém soterrado é muito difícil, porque o grão não flutua."
+    }
+  ],
+  "dicas": [
+    "O silo não tinha nada de estranho no ar; o perigo estava no chão.",
+    "Milho em movimento não se comporta como milho parado.",
+    "Os grãos agiram como areia movediça enquanto a máquina descarregava."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Havia gás perigoso no silo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O silo desabou?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O milho em movimento se comporta como areia movediça?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A máquina de descarga ligada teve papel no acidente?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Ele afundou devagar, ao longo de vários minutos?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Ele morreu sufocado?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os colegas tinham como puxá-lo com facilidade?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Tirar alguém soterrado em grão exige mais força do que tirar da água?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Ele foi atacado por animais dentro do silo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve incêndio ou explosão de poeira?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Se a máquina estivesse desligada, ainda existiria algum risco de soterramento?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O tipo de grão (milho ou soja) é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A idade do rapaz importa para a solução?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Ele foi obrigado por alguém a entrar no silo?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Quem morre dentro de um silo sugere gás tóxico ou desabamento."
+  ],
+  "tags": [
+    "trabalho",
+    "tecnologia"
+  ],
+  "mecanismo": "objeto_uso_inesperado",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em alertas de segurança da OSHA (EUA) sobre soterramento em silos de grãos. Rapaz e fazenda inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Grão em movimento se comporta como areia movediça e pode soterrar uma pessoa em segundos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "OSHA: Hazard Alert, Dangers of Engulfment and Suffocation in Grain Bins",
+            "url": "https://www.osha.gov/sites/default/files/publications/HAZARD-ALERT_GRAIN_BINS.pdf"
+          },
+          {
+            "titulo": "OSHA: Grain Handling (visão geral)",
+            "url": "https://www.osha.gov/grain-handling"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Quando a máquina de descarga (rosca) está ligada, o grão escoa para a saída e o peso de quem está em cima faz o grão escoar ainda mais depressa, e a pessoa afunda.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "OSHA: Hazard Alert, Dangers of Engulfment and Suffocation in Grain Bins",
+            "url": "https://www.osha.gov/sites/default/files/publications/HAZARD-ALERT_GRAIN_BINS.pdf"
+          },
+          {
+            "titulo": "Oregon OSHA: Hazard Alert, Engulfment and suffocation in grain bins",
+            "url": "https://osha.oregon.gov/OSHAPubs/hazard/2993-27.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A sufocação por soterramento é uma das principais causas de morte em silos de grãos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "OSHA: Hazard Alert, Dangers of Engulfment and Suffocation in Grain Bins",
+            "url": "https://www.osha.gov/sites/default/files/publications/HAZARD-ALERT_GRAIN_BINS.pdf"
+          },
+          {
+            "titulo": "OSHA: Grain Handling (visão geral)",
+            "url": "https://www.osha.gov/grain-handling"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Retirar alguém soterrado em grão exige muito mais força do que tirar alguém da água, porque o grão não flutua, e a força humana costuma não bastar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Oregon OSHA: Hazard Alert, Engulfment and suffocation in grain bins",
+            "url": "https://osha.oregon.gov/OSHAPubs/hazard/2993-27.pdf"
+          },
+          {
+            "titulo": "HSE Blog: Grain Silo Engulfment Hazards (cita Great Plains Center for Agricultural Health e Univ. de Minnesota)",
+            "url": "https://www.hseblog.com/grain-silo-engulfment-hazards/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

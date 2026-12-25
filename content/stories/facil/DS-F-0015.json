@@ -1,0 +1,181 @@
+{
+  "id": "DS-F-0015",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Doce na chupeta",
+  "enigma": "Um bebê de cinco meses, até então saudável, ficou mole, parou de mamar direito, passou a chorar fraco e a ter as pálpebras caídas, e foi internado. Os exames não mostraram infecção de ouvido, de garganta nem de pulmão. Os pais, que comiam a mesma comida da casa, estavam ótimos, e nenhum outro bebê da família adoeceu.",
+  "solucao": "A avó, querendo acalmar o bebê, passou um pouco de mel na chupeta dele. O mel pode conter esporos de uma bactéria, a Clostridium botulinum. Em adultos e crianças com mais de 1 ano, o intestino mais maduro impede que os esporos se desenvolvam. No bebê pequeno, eles germinam e a bactéria produz uma toxina que afeta os nervos e os músculos, e daí vêm a moleza, o choro fraco, a dificuldade de mamar e as pálpebras caídas. Essa doença se chama botulismo infantil. O tratamento é feito no hospital e, quanto mais cedo começa, melhores os resultados. Por isso a regra é não dar mel antes de 1 ano, nem na chupeta.",
+  "solucao_resumo": "Mel na chupeta causou botulismo infantil: o intestino do bebê deixa os esporos do mel crescerem.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O bebê recebeu mel, que a família come sem problema."
+    },
+    {
+      "id": "f2",
+      "texto": "O mel pode conter esporos de uma bactéria perigosa."
+    },
+    {
+      "id": "f3",
+      "texto": "O intestino de um bebê pequeno deixa esses esporos crescerem, o de adultos e de crianças maiores não."
+    },
+    {
+      "id": "f4",
+      "texto": "A bactéria produz uma toxina que afeta nervos e músculos, e causa fraqueza."
+    }
+  ],
+  "dicas": [
+    "O problema veio de algo que os adultos da casa comem sem risco.",
+    "Alguém tentou acalmar o bebê com algo doce.",
+    "O mel pode guardar esporos de uma bactéria, e o intestino do bebê ainda não os barra."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Uma infecção comum de ouvido, garganta ou pulmão causou o quadro?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O bebê recebeu mel?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O mel foi passado na chupeta para acalmá-lo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O mel pode carregar esporos de uma bactéria perigosa?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O mel estava estragado ou fermentado?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um adulto saudável que comesse o mesmo mel teria a mesma doença?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O intestino de um bebê pequeno ainda não impede a bactéria de crescer?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A bactéria produz uma toxina que afeta nervos e músculos?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A moleza e o choro fraco fazem parte dos sinais da doença?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma criança de cinco anos teria o mesmo risco com esse mel?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O bebê pegou a doença de outra criança?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Só o mel pode causar esse quadro num bebê?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O tratamento hospitalar mais cedo costuma dar melhores resultados?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A marca do mel importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O bebê tinha alergia a leite?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Bebê fraco e pais saudáveis sugerem infecção contagiosa ou intoxicação por algo que só ele tenha provado."
+  ],
+  "tags": [
+    "familia",
+    "comida",
+    "casa"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "crianca_em_risco",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em orientação de saúde pública sobre botulismo infantil e mel. Família e cena inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Mel dado a crianças menores de 12 meses pode causar botulismo, e não se deve colocar mel na comida, na água, na fórmula nem na chupeta do bebê.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CDC: Foods and Drinks to Avoid or Limit (alimentação de bebês)",
+            "url": "https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html"
+          },
+          {
+            "titulo": "UF/IFAS Extension: Infant Botulism and Honey",
+            "url": "https://ask.ifas.ufl.edu/publication/AA142/pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O mel pode conter esporos de Clostridium botulinum; em adultos e crianças com mais de 1 ano o intestino mais maduro impede que eles se desenvolvam, e no bebê pequeno eles podem germinar e produzir toxina que bloqueia a transmissão dos nervos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "UF/IFAS Extension: Infant Botulism and Honey",
+            "url": "https://ask.ifas.ufl.edu/publication/AA142/pdf"
+          },
+          {
+            "titulo": "Pediatric Associates: Infant Botulism, FAQ for Parents",
+            "url": "https://www.pediatricassociates.net/wp-content/uploads/2025/11/Botulism.pdf"
+          },
+          {
+            "titulo": "Cleveland Clinic: Infant Botulism, Causes, Symptoms & Treatment",
+            "url": "https://my.clevelandclinic.org/health/diseases/infant-botulism"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os sinais incluem constipação, dificuldade de mamar, choro fraco, pálpebras caídas e moleza, em geral sem febre e com o bebê alerta; o tratamento é hospitalar e, quando a doença é detectada e tratada cedo, a criança costuma se recuperar totalmente.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Cleveland Clinic: Infant Botulism, Causes, Symptoms & Treatment",
+            "url": "https://my.clevelandclinic.org/health/diseases/infant-botulism"
+          },
+          {
+            "titulo": "MedlinePlus: Infant botulism",
+            "url": "https://medlineplus.gov/ency/article/001384.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

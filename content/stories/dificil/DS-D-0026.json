@@ -1,0 +1,200 @@
+{
+  "id": "DS-D-0026",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "A última da lista",
+  "enigma": "Em 1978, quando a varíola já tinha acabado na natureza, uma mulher morreu da doença na Inglaterra, a última pessoa do mundo a morrer dela. Ela trabalhava num prédio universitário onde se estudava o vírus. Ninguém sabia como ele tinha chegado a ela. Uma comissão fez um relatório, e o relatório demorou quase dois anos para ser publicado. A pergunta principal nunca teve resposta.",
+  "solucao": "O último caso natural de varíola foi em 1977, na Somália. Em 1978, um vírus de laboratório escapou da Escola de Medicina da Universidade de Birmingham e causou dois casos no Reino Unido, um deles fatal: uma fotógrafa que trabalhava no prédio adoeceu e morreu depois. A comissão de investigação não chegou a uma conclusão definitiva sobre como o vírus escapou, e o modo da fuga seguiu sem explicação, com novas hipóteses depois. O relatório foi entregue em dezembro de 1978 e só foi publicado em julho de 1980, depois de superado um obstáculo legal.",
+  "solucao_resumo": "Um vírus de laboratório escapou em 1978 e matou uma fotógrafa, e o modo exato da fuga nunca foi esclarecido.",
+  "dificuldade": {
+    "nota": 8,
+    "saltos": 4,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 26
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A varíola já tinha acabado na natureza, e o último caso natural foi em 1977."
+    },
+    {
+      "id": "f2",
+      "texto": "Em 1978, o vírus escapou de um laboratório universitário e causou dois casos."
+    },
+    {
+      "id": "f3",
+      "texto": "Uma fotógrafa que trabalhava no prédio morreu da doença."
+    },
+    {
+      "id": "f4",
+      "texto": "O relatório não concluiu como o vírus escapou, e só foi publicado quase dois anos depois."
+    }
+  ],
+  "dicas": [
+    "A doença não veio da rua, e sim de um laboratório.",
+    "A vítima não trabalhava com o vírus.",
+    "A pergunta principal ficou sem resposta."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A doença veio de um surto natural?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O último caso natural foi em 1977?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A doença já era considerada erradicada na natureza?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O vírus escapou de um laboratório universitário?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Houve mais de um caso em 1978?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A vítima fatal era fotógrafa?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Ela trabalhava no prédio da universidade?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O relatório oficial chegou a uma conclusão definitiva?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O relatório foi publicado logo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A forma exata da fuga ficou sem resposta?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A doença se espalhou amplamente pela região?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A vítima viajou ao exterior antes de adoecer?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve mais de um caso no Reino Unido depois do último natural?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A doença é a varíola?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A causa foi apenas um erro de um único cientista?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da cidade vizinha é necessário para resolver?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Houve comissão de investigação?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma morte por varíola em 1978 sugere um surto natural ou uma importação.",
+    "Uma universidade com pesquisa sugere cuidado máximo.",
+    "Um relatório oficial sugere que o mistério foi resolvido."
+  ],
+  "tags": [
+    "historia",
+    "cidade",
+    "trabalho"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no surto real de varíola de Birmingham (1978), descrito pelo relatório oficial britânico, por uma resenha na revista Epidemiology and Infection e por um registro da época (LBC/IRN). Os nomes da vítima e dos cientistas não aparecem no jogo. O modo exato da fuga nunca foi esclarecido, e a história diz isso."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O último caso natural de varíola ocorreu na Somália, em 1977, mas, em 1978, a fuga de um vírus de laboratório na Escola de Medicina da Universidade de Birmingham causou mais dois casos no Reino Unido, um deles fatal.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "PMC (Epidemiology and Infection, 2018): The Last Days of Smallpox, Tragedy in Birmingham (resenha)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6518479/"
+          },
+          {
+            "titulo": "LBC/IRN (1978): Smallpox outbreak in Birmingham",
+            "url": "https://learningonscreen.ac.uk/lbc/search/index.php/segment/0010300370007"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Uma fotógrafa que trabalhava no prédio da universidade adoeceu de varíola e morreu depois.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "LBC/IRN (1978): Smallpox outbreak in Birmingham",
+            "url": "https://learningonscreen.ac.uk/lbc/search/index.php/segment/0010300370007"
+          },
+          {
+            "titulo": "PMC (Epidemiology and Infection, 2018): The Last Days of Smallpox, Tragedy in Birmingham (resenha)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6518479/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O relatório da investigação não chegou a uma conclusão definitiva sobre como o surto ocorreu, e o modo da fuga seguiu sem explicação, com novas hipóteses depois.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NLM: Report of the investigation into the cause of the 1978 Birmingham smallpox occurrence (texto)",
+            "url": "https://www.nlm.nih.gov/nichsr/esmallpox/report_1978_london.pdf"
+          },
+          {
+            "titulo": "PMC (Epidemiology and Infection, 2018): The Last Days of Smallpox, Tragedy in Birmingham (resenha)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6518479/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O relatório foi entregue ao governo em dezembro de 1978 e só foi publicado em julho de 1980, depois de superado um obstáculo legal.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NLM: Report of the investigation into the cause of the 1978 Birmingham smallpox occurrence (texto)",
+            "url": "https://www.nlm.nih.gov/nichsr/esmallpox/report_1978_london.pdf"
+          },
+          {
+            "titulo": "GOV.UK: Report of the investigation into the cause of the 1978 Birmingham smallpox occurrence",
+            "url": "https://www.gov.uk/government/publications/report-of-the-investigation-into-the-cause-of-the-1978-birmingham-smallpox-occurrence"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

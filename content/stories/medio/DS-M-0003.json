@@ -1,0 +1,220 @@
+{
+  "id": "DS-M-0003",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "O lago que sumiu",
+  "enigma": "Numa manhã de novembro de 1980, um lago de lazer com cerca de três metros de profundidade desapareceu em poucas horas, levando uma plataforma de trabalho, onze barcaças e parte da margem. O rio que costumava escoar o lago passou a correr de volta para dentro dele, formando uma cachoeira que não existia. A equipe da plataforma ouviu estalos, sentiu o chão inclinar e conseguiu escapar. Não houve terremoto, represa rompida nem explosão.",
+  "solucao": "Uma sonda de petróleo, contratada pela Texaco, perfurava o fundo do lago e atravessou o teto de uma mina de sal que funcionava embaixo dele. A água doce entrou pelo furo, formou um redemoinho e começou a dissolver o sal, o que alargou o buraco. O lago escoou para dentro da mina em poucas horas e levou a plataforma, onze barcaças, um rebocador, árvores e dezenas de hectares de terra. O canal que normalmente levava a água do lago para o golfo passou a correr ao contrário e formou, por pouco tempo, a maior cachoeira do estado. O lago depois ficou salobro e se tornou o mais fundo da Louisiana.",
+  "solucao_resumo": "A broca de uma sonda furou o teto de uma mina de sal sob o lago, e o lago escoou para dentro dela.",
+  "dificuldade": {
+    "nota": 5,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 14
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Uma sonda de petróleo perfurava o fundo do lago."
+    },
+    {
+      "id": "f2",
+      "texto": "Embaixo do lago havia uma mina de sal em operação, e a broca furou o teto dela."
+    },
+    {
+      "id": "f3",
+      "texto": "A água doce dissolveu o sal, alargou o buraco e o lago escoou para a mina."
+    },
+    {
+      "id": "f4",
+      "texto": "O canal que levava a água do lago passou a correr ao contrário."
+    }
+  ],
+  "dicas": [
+    "Havia outra atividade humana no mesmo lugar, escondida debaixo da água.",
+    "O furo na superfície abriu caminho para um espaço enorme embaixo.",
+    "A água doce dissolveu o sal e foi alargando o buraco até o lago inteiro escoar."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve um terremoto?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma represa se rompeu?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Alguém fazia uma perfuração no lago?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Era uma perfuração em busca de petróleo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Havia algo escavado pelo homem sob o fundo do lago?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A broca atingiu o teto de uma mina de sal?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A água do lago entrou na mina?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A água doce dissolveu o sal e aumentou o buraco?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O rio de saída do lago passou a correr em sentido contrário?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A plataforma de trabalho foi engolida?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve uma explosão de gás?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O lago voltou a ser de água doce depois do acidente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A equipe da plataforma percebeu sinais antes de a plataforma afundar?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O erro foi só da equipe da plataforma?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do estado é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um lago que some sugere terremoto ou rompimento de barragem.",
+    "Uma cachoeira inesperada sugere uma obra de engenharia no leito do rio."
+  ],
+  "tags": [
+    "agua",
+    "trabalho"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em acidente real (Lago Peigneur, Louisiana, 1980), descrito por Wikipedia, Geoscopy e WorldWik. Texto escrito do zero."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 20 de novembro de 1980, uma sonda de petróleo contratada pela Texaco perfurou o teto de uma mina de sal em operação sob o Lago Peigneur, na Louisiana.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lake Peigneur",
+            "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+          },
+          {
+            "titulo": "WorldWik: The Lake Peigneur Disaster, When a Drill Drained a Lake",
+            "url": "https://www.worldwik.com/articles/lake-peigneur-drilling-disaster-1980/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O furo gerou um redemoinho que drenou o lago para dentro da mina, e a água doce dissolveu o sal e alargou o buraco.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lake Peigneur",
+            "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+          },
+          {
+            "titulo": "WorldWik: The Lake Peigneur Disaster, When a Drill Drained a Lake",
+            "url": "https://www.worldwik.com/articles/lake-peigneur-drilling-disaster-1980/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O lago tinha cerca de 3 metros de profundidade, e o buraco engoliu a plataforma, 11 barcaças, um rebocador, árvores e cerca de 26 hectares de terra.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lake Peigneur",
+            "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+          },
+          {
+            "titulo": "WorldWik: The Lake Peigneur Disaster, When a Drill Drained a Lake",
+            "url": "https://www.worldwik.com/articles/lake-peigneur-drilling-disaster-1980/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O canal Delcambre, que normalmente escoa o lago, correu ao contrário e formou por pouco tempo a maior cachoeira da Louisiana.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lake Peigneur",
+            "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+          },
+          {
+            "titulo": "Geoscopy: The Lake Peigneur Disaster, How a Drill Bit Drained a Lake",
+            "url": "https://geoscopy.com/the-lake-peigneur-disaster-how-a-drill-bit-drained-a-lake/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A equipe da plataforma ouviu estalos, sentiu a estrutura tremer e conseguiu fugir para a margem.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Geoscopy: The Lake Peigneur Disaster, How a Drill Bit Drained a Lake",
+            "url": "https://geoscopy.com/the-lake-peigneur-disaster-how-a-drill-bit-drained-a-lake/"
+          },
+          {
+            "titulo": "WorldWik: The Lake Peigneur Disaster, When a Drill Drained a Lake",
+            "url": "https://www.worldwik.com/articles/lake-peigneur-drilling-disaster-1980/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Depois do acidente o lago passou de água doce a água salobra e se tornou o mais profundo da Louisiana.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Lake Peigneur",
+            "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+          },
+          {
+            "titulo": "WorldWik: The Lake Peigneur Disaster, When a Drill Drained a Lake",
+            "url": "https://www.worldwik.com/articles/lake-peigneur-drilling-disaster-1980/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

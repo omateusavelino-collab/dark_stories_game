@@ -1,0 +1,306 @@
+{
+  "id": "DS-D-0022",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "O oitavo servidor",
+  "enigma": "Numa manhã de 2012, a bolsa abriu como sempre, e uma grande corretora automática começou a comprar caro e vender barato, milhões de vezes, em cento e cinquenta ações. Em quarenta e cinco minutos, ela tinha perdido centenas de milhões de dólares. Não houve queda de mercado, operador desonesto ou ataque. Os técnicos tinham instalado, dias antes, um programa novo, num procedimento rotineiro. Um servidor entre oito ficou para trás.",
+  "solucao": "A empresa preparava um novo código para o roteador automático, para participar de um programa da bolsa de Nova York. A instalação era manual, e um dos oito servidores não recebeu o código novo. Esse servidor ainda continha uma função antiga e obsoleta, abandonada havia anos mas deixada no roteador. O novo código reaproveitava um indicador de configuração que antes servia a essa função. Nos sete servidores atualizados, o indicador chamava o código novo, e no oitavo ele reativou o código antigo, que não reconhecia quando uma ordem já tinha sido preenchida e continuava mandando ordens. Em 45 minutos foram milhões de ordens, mais de 397 milhões de ações negociadas e uma perda de centenas de milhões. A SEC multou a empresa por falta de controles, e um aporte de cerca de 400 milhões a salvou.",
+  "solucao_resumo": "Um servidor sem o código novo reativou, por um indicador reaproveitado, uma função antiga que não parava, e a empresa perdeu centenas de milhões em 45 minutos.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Em 45 minutos, o roteador enviou milhões de ordens ao processar só 212 ordens de clientes."
+    },
+    {
+      "id": "f2",
+      "texto": "A empresa instalou código novo à mão, e um dos oito servidores ficou sem ele."
+    },
+    {
+      "id": "f3",
+      "texto": "Esse servidor tinha uma função antiga e abandonada, que não devia ser usada."
+    },
+    {
+      "id": "f4",
+      "texto": "O novo código reaproveitou um indicador antigo, que reativou a função obsoleta."
+    },
+    {
+      "id": "f5",
+      "texto": "A função não reconhecia ordens preenchidas e continuava enviando ordens."
+    },
+    {
+      "id": "f6",
+      "texto": "A SEC multou a empresa, e um aporte a salvou, apagando o valor dos acionistas."
+    }
+  ],
+  "dicas": [
+    "Uma peça de software que ninguém usava continuou existindo.",
+    "Um sinal de configuração passou a ter um segundo significado.",
+    "O que parou o dano foi desligar uma configuração, e não um botão de emergência."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Um operador desonesto causou o prejuízo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve um ataque de hackers?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A perda aconteceu em menos de uma hora?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O roteador enviou milhões de ordens por poucas ordens de clientes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A instalação do código novo foi feita à mão?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Um dos servidores ficou sem o código novo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Esse servidor tinha uma função antiga?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A função antiga deveria estar sendo usada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um indicador de configuração foi reaproveitado?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O indicador reativou a função antiga no servidor sem o código novo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A função antiga reconhecia quando uma ordem estava preenchida?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Ela continuava enviando ordens?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A SEC multou a empresa?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "A empresa foi salva por um aporte de investidores?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O mercado inteiro caiu naquele dia por outro motivo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A verificação da instalação era automática?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A causa foi só o servidor esquecido?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da bolsa é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Houve mortes?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma perda assim sugere fraude ou ataque.",
+    "Muitas ordens sugerem uma estratégia agressiva do operador.",
+    "Um programa rotineiro sugere que tudo foi testado."
+  ],
+  "tags": [
+    "tecnologia",
+    "trabalho",
+    "cidade"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no incidente real da Knight Capital (1º de agosto de 2012), descrito pela SEC, pelo CodeHistory, pelo BrokenRepo, pelo Market Histories e pelo Investing With Purpose. Sem mortes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 1º de agosto de 2012, o roteador automático de ordens da Knight Capital enviou milhões de ordens ao mercado em 45 minutos ao processar 212 pequenas ordens de clientes, com mais de 4 milhões de execuções em 154 ações, num total de mais de 397 milhões de ações.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SEC: Order in the Matter of Knight Capital Americas LLC (Release 70694)",
+            "url": "https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf"
+          },
+          {
+            "titulo": "SEC: SEC Charges Knight Capital With Violations of Market Access Rule (2013)",
+            "url": "https://www.sec.gov/newsroom/press-releases/2013-222"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A empresa ficou com posições compradas de cerca de 3,5 bilhões de dólares e vendidas de cerca de 3,15 bilhões, e perdeu centenas de milhões de dólares, estimados entre 440 e 460 milhões.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SEC: Order in the Matter of Knight Capital Americas LLC (Release 70694)",
+            "url": "https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf"
+          },
+          {
+            "titulo": "SEC: SEC Charges Knight Capital With Violations of Market Access Rule (2013)",
+            "url": "https://www.sec.gov/newsroom/press-releases/2013-222"
+          },
+          {
+            "titulo": "Market Histories: Knight Capital Meltdown, 45 Minutes, Bad Code, $440 Million",
+            "url": "https://www.markethistories.com/en/the-knight-capital-meltdown-how-45-minutes-of-bad-code-cost-440-million-2012"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A empresa instalou novo código para participar de um programa da bolsa de Nova York, e em um de oito servidores o código novo não foi instalado.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CodeHistory: Knight Capital 2012, The Deployment Mistake",
+            "url": "https://www.codehistory.org/banking-trading-financial-software-failures/_knight-capital-2012-the-deployment-mistake-that-lost-440-million-in-45-minutes/"
+          },
+          {
+            "titulo": "BrokenRepo: Knight Capital (2012), debugging case study",
+            "url": "https://brokenrepo.tech/incidents/knight-capital"
+          },
+          {
+            "titulo": "Market Histories: Knight Capital Meltdown, 45 Minutes, Bad Code, $440 Million",
+            "url": "https://www.markethistories.com/en/the-knight-capital-meltdown-how-45-minutes-of-bad-code-cost-440-million-2012"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Esse servidor ainda continha uma função antiga e abandonada, ligada ao Power Peg, que continuava no roteador, embora não devesse ser usada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SEC: SEC Charges Knight Capital With Violations of Market Access Rule (2013)",
+            "url": "https://www.sec.gov/newsroom/press-releases/2013-222"
+          },
+          {
+            "titulo": "CodeHistory: Knight Capital 2012, The Deployment Mistake",
+            "url": "https://www.codehistory.org/banking-trading-financial-software-failures/_knight-capital-2012-the-deployment-mistake-that-lost-440-million-in-45-minutes/"
+          },
+          {
+            "titulo": "BrokenRepo: Knight Capital (2012), debugging case study",
+            "url": "https://brokenrepo.tech/incidents/knight-capital"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O novo código reaproveitou um indicador de configuração que antes servia à função antiga, e no servidor sem o código novo ele ativou a função obsoleta.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CodeHistory: Knight Capital 2012, The Deployment Mistake",
+            "url": "https://www.codehistory.org/banking-trading-financial-software-failures/_knight-capital-2012-the-deployment-mistake-that-lost-440-million-in-45-minutes/"
+          },
+          {
+            "titulo": "BrokenRepo: Knight Capital (2012), debugging case study",
+            "url": "https://brokenrepo.tech/incidents/knight-capital"
+          },
+          {
+            "titulo": "Market Histories: Knight Capital Meltdown, 45 Minutes, Bad Code, $440 Million",
+            "url": "https://www.markethistories.com/en/the-knight-capital-meltdown-how-45-minutes-of-bad-code-cost-440-million-2012"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A função antiga não reconhecia quando uma ordem já tinha sido preenchida, e por isso continuava mandando ordens.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SEC: SEC Charges Knight Capital With Violations of Market Access Rule (2013)",
+            "url": "https://www.sec.gov/newsroom/press-releases/2013-222"
+          },
+          {
+            "titulo": "CodeHistory: Knight Capital 2012, The Deployment Mistake",
+            "url": "https://www.codehistory.org/banking-trading-financial-software-failures/_knight-capital-2012-the-deployment-mistake-that-lost-440-million-in-45-minutes/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A implantação era feita à mão, sem verificação automática de que todos os servidores tinham a mesma versão.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CodeHistory: Knight Capital 2012, The Deployment Mistake",
+            "url": "https://www.codehistory.org/banking-trading-financial-software-failures/_knight-capital-2012-the-deployment-mistake-that-lost-440-million-in-45-minutes/"
+          },
+          {
+            "titulo": "BrokenRepo: Knight Capital (2012), debugging case study",
+            "url": "https://brokenrepo.tech/incidents/knight-capital"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A SEC multou a empresa em 12 milhões de dólares, na primeira ação com base na regra de acesso ao mercado, por falta de controles adequados.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "SEC: SEC Charges Knight Capital With Violations of Market Access Rule (2013)",
+            "url": "https://www.sec.gov/newsroom/press-releases/2013-222"
+          },
+          {
+            "titulo": "SEC: Order in the Matter of Knight Capital Americas LLC (Release 70694)",
+            "url": "https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A empresa foi salva por um aporte de cerca de 400 milhões de dólares, que apagou a maior parte do valor dos acionistas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "BrokenRepo: Knight Capital (2012), debugging case study",
+            "url": "https://brokenrepo.tech/incidents/knight-capital"
+          },
+          {
+            "titulo": "Investing With Purpose: Knight Capital Glitch, $440M Lost in 45 Minutes",
+            "url": "https://iwpfinance.com/case-studies/knight-capital-glitch-2012"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

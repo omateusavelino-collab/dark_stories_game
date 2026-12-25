@@ -1,0 +1,227 @@
+{
+  "id": "DS-D-0006",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "A doença do tremor",
+  "enigma": "Nos anos 1950, num vale remoto da Nova Guiné, um povo via seus membros começarem a tremer e a perder a coordenação, até morrerem. A doença atingia sobretudo mulheres e crianças, e a causa era um mistério. A chave estava num costume de respeito aos mortos, e a descoberta mudou a medicina.",
+  "solucao": "A doença se chamava kuru, que significa 'tremer'. Ela era causada por príons, proteínas infecciosas, e se espalhava por canibalismo funerário: como forma de respeito, os parentes mortos eram cozidos e comidos, e mulheres e crianças em geral comiam o cérebro, onde os príons se concentram. Por isso elas adoeciam mais. O pesquisador que investigou o caso desconfiou de um costume cultural, e demonstrou que a doença era transmissível ao inocular extrato de cérebro de doentes em chimpanzés, o que lhe rendeu o Nobel de 1976. O kuru foi a primeira doença humana por príons conhecida e ajudou a entender a doença de Creutzfeldt-Jakob e a relação da doença da vaca louca com os humanos.",
+  "solucao_resumo": "O kuru era uma doença por príons que se espalhava por canibalismo funerário, e sua descoberta abriu o campo das doenças priônicas.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "A doença causava tremores e morte, e era uma doença do sistema nervoso."
+    },
+    {
+      "id": "f2",
+      "texto": "O agente era um príon, e não um vírus nem uma bactéria."
+    },
+    {
+      "id": "f3",
+      "texto": "A transmissão se dava por um costume funerário em que se comia o cérebro dos mortos."
+    },
+    {
+      "id": "f4",
+      "texto": "Mulheres e crianças adoeciam mais, porque em geral comiam o cérebro."
+    },
+    {
+      "id": "f5",
+      "texto": "A transmissão foi provada em chimpanzés, e o kuru foi a primeira doença humana por príons."
+    }
+  ],
+  "dicas": [
+    "A causa não estava na água, nem no ar, nem em feitiço.",
+    "Um costume de respeito aos mortos explicava quem adoecia mais.",
+    "O agente não era um vírus nem uma bactéria."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A doença era causada por feitiçaria?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Era uma doença do sistema nervoso?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ela causava tremores?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O agente era um vírus ou uma bactéria?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O agente era uma proteína infecciosa chamada príon?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A transmissão acontecia por um costume do povo?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O costume envolvia os mortos?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O costume incluía comer partes do corpo dos mortos?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A parte do corpo mais perigosa era o cérebro?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Mulheres e crianças adoeciam mais do que homens adultos?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A transmissão foi demonstrada em animais de laboratório?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Essa descoberta rendeu um prêmio importante?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O kuru foi a primeira doença humana desse tipo conhecida?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A água do vale estava contaminada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os sintomas apareciam logo depois do funeral?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Essa descoberta ajudou a entender outras doenças semelhantes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A doença ainda é comum hoje?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O nome do vale é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O costume era visto pelo povo como uma forma de respeito?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Muitos doentes numa mesma comunidade sugerem veneno na água ou na comida.",
+    "Uma doença que atinge mulheres e crianças sugere algo ligado ao trabalho delas.",
+    "Um tremor sugere uma doença genética."
+  ],
+  "tags": [
+    "historia",
+    "familia",
+    "comida"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada na doença real chamada kuru (Papua-Nova Guiné), descrita por Wikipedia, artigos de revisão em PMC e NIH. Sem nomes de pesquisadores ou vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O kuru foi uma doença neurodegenerativa, incurável e fatal, que afetava o povo Fore, de Papua-Nova Guiné, e causava tremores e perda de coordenação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Kuru (disease)",
+            "url": "https://en.wikipedia.org/wiki/Kuru_%28disease%29"
+          },
+          {
+            "titulo": "MedLink Neurology Blog: kuru e doenças priônicas (blog, sem revisão editorial)",
+            "url": "https://www.medlink.com/news/from-the-jungles-to-nobel-to-incarceration-carleton-gajdusek-and-prion-diseases"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A doença era causada por príons e se espalhava pelo canibalismo funerário: parentes mortos eram cozidos e comidos, e mulheres e crianças em geral comiam o cérebro, onde os príons se concentram.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Kuru (disease)",
+            "url": "https://en.wikipedia.org/wiki/Kuru_%28disease%29"
+          },
+          {
+            "titulo": "NIH Office of History: biografia do pesquisador que demonstrou a transmissão do kuru",
+            "url": "https://history.nih.gov/illustrated-histories/nih-biographies-plus/gajdusek-d-carleton-19232008"
+          },
+          {
+            "titulo": "MedLink Neurology Blog: kuru e doenças priônicas (blog, sem revisão editorial)",
+            "url": "https://www.medlink.com/news/from-the-jungles-to-nobel-to-incarceration-carleton-gajdusek-and-prion-diseases"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A transmissibilidade foi demonstrada ao se inocular extrato de cérebro de pacientes em chimpanzés, o que rendeu um Prêmio Nobel em 1976.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Liberski et al. (2019, PMC): Kuru, the First Human Prion Disease",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6466359/"
+          },
+          {
+            "titulo": "Liberski (2013, PMC): Kuru, A Journey Back in Time from Papua New Guinea to the Neanderthals' Extinction",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4235695/"
+          },
+          {
+            "titulo": "NIH Office of History: biografia do pesquisador que demonstrou a transmissão do kuru",
+            "url": "https://history.nih.gov/illustrated-histories/nih-biographies-plus/gajdusek-d-carleton-19232008"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O kuru foi a primeira doença humana por príons conhecida e abriu caminho para entender outras, como a doença de Creutzfeldt-Jakob e a ligação da encefalopatia espongiforme bovina com humanos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Liberski et al. (2019, PMC): Kuru, the First Human Prion Disease",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6466359/"
+          },
+          {
+            "titulo": "Liberski (2013, PMC): Kuru, A Journey Back in Time from Papua New Guinea to the Neanderthals' Extinction",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4235695/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

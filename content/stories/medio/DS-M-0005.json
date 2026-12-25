@@ -1,0 +1,225 @@
+{
+  "id": "DS-M-0005",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Sem combustível a 12 mil metros",
+  "enigma": "Em 1983, um avião de passageiros novo perdeu os dois motores no meio de um voo, a mais de doze quilômetros de altura, e pousou planando numa pista abandonada onde acontecia um evento de kart, sem nenhuma morte. Não houve ataque, falha de motor, tempestade nem erro de rota. O defeito que começou tudo era um medidor quebrado, mas o erro de verdade veio de um cálculo feito à mão antes da decolagem.",
+  "solucao": "O avião ficou sem combustível. O indicador eletrônico de combustível estava com defeito, então a quantidade tinha de ser calculada à mão: mediam o volume com uma vareta e convertiam em peso. Era um dos primeiros aviões da companhia a usar o sistema métrico, e a equipe usou o fator de libras (1,77 por litro) em vez do de quilos (0,8 por litro). Por isso o avião decolou com cerca de 45% do combustível necessário. A cerca de 41 mil pés, os motores pararam, e os pilotos planaram até uma antiga base aérea em Gimli, que virara pista de corridas, onde pousaram sem mortes. O avião ficou conhecido como Gimli Glider.",
+  "solucao_resumo": "Um erro de conversão entre libras e quilos deixou o avião com menos da metade do combustível, e ele pousou planando.",
+  "dificuldade": {
+    "nota": 5,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 14
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O avião ficou sem combustível no meio do voo."
+    },
+    {
+      "id": "f2",
+      "texto": "O medidor eletrônico estava com defeito, e o combustível foi calculado à mão."
+    },
+    {
+      "id": "f3",
+      "texto": "Confundiram libras e quilos na conversão, e decolaram com menos da metade do necessário."
+    },
+    {
+      "id": "f4",
+      "texto": "Os pilotos planaram e pousaram numa antiga base aérea, sem mortes."
+    }
+  ],
+  "dicas": [
+    "O avião não falhou: faltou o que o fazia andar.",
+    "O problema começou com uma conta, e não com uma peça quebrada.",
+    "Uma unidade de medida trocada deixou o tanque pela metade."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve ataque ou sequestro?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um motor falhou por defeito próprio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O avião ficou sem combustível?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O combustível acabou antes de o avião chegar ao destino?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Um medidor estava com defeito?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A quantidade de combustível foi calculada à mão?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Houve confusão entre duas unidades de medida?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O avião decolou com menos da metade do combustível necessário?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os pilotos conseguiram pousar o avião?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Todos a bordo sobreviveram?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Houve uma tempestade no caminho?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O erro de conta foi descoberto antes da decolagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Foi um erro de um único profissional, sem outras falhas envolvidas?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "Havia uma corrida de carros na pista onde pousaram?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O nome da cidade de destino é necessário para resolver?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Dois motores parando sugerem falha técnica grave ou sabotagem.",
+    "Uma pista de corrida sugere um pouso planejado."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em acidente real (Air Canada 143, 1983), descrito por Wikipedia, Sonya Klasma, Times of India e Economic Times. Texto escrito do zero."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 23 de julho de 1983, o voo 143 da Air Canada, um Boeing 767, ficou sem combustível a cerca de 41.000 pés e pousou sem motores numa antiga base aérea em Gimli, com todos os 69 a bordo sobrevivendo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Gimli Glider",
+            "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+          },
+          {
+            "titulo": "Times of India: In 1983, an Air Canada Boeing 767 ran out of fuel at 41,000 feet",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/in-1983-an-air-canada-boeing-767-ran-out-of-fuel-at-41000-feet-because-fuel-was-calculated-in-pounds-instead-of-kilograms-the-pilots-glided-it-onto-a-disused-air-base-runway-in-gimli-and-all-69-on-board-survived/articleshow/135609781.cms"
+          },
+          {
+            "titulo": "Economic Times: Air Canada Flight 143 ran out of fuel mid-air after ground crews used pounds instead of kilograms",
+            "url": "https://economictimes.indiatimes.com/world/us/air-canada-flight-143-bound-for-edmonton-ran-out-of-fuel-mid-air-after-ground-crews-used-pounds-instead-of-kilograms-while-calculating-its-load-pilots-glided-the-powerless-boeing-767-to-safety-but-faced-consequences/articleshow/134958258.cms"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O indicador eletrônico de combustível estava com defeito, então a quantidade foi medida à mão, com uma vareta, e convertida em peso.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Gimli Glider",
+            "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+          },
+          {
+            "titulo": "Times of India: In 1983, an Air Canada Boeing 767 ran out of fuel at 41,000 feet",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/in-1983-an-air-canada-boeing-767-ran-out-of-fuel-at-41000-feet-because-fuel-was-calculated-in-pounds-instead-of-kilograms-the-pilots-glided-it-onto-a-disused-air-base-runway-in-gimli-and-all-69-on-board-survived/articleshow/135609781.cms"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A equipe usou o fator de conversão em libras (1,77 por litro) em vez do fator em quilos (0,8 por litro) exigido pelo novo 767.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Times of India: In 1983, an Air Canada Boeing 767 ran out of fuel at 41,000 feet",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/in-1983-an-air-canada-boeing-767-ran-out-of-fuel-at-41000-feet-because-fuel-was-calculated-in-pounds-instead-of-kilograms-the-pilots-glided-it-onto-a-disused-air-base-runway-in-gimli-and-all-69-on-board-survived/articleshow/135609781.cms"
+          },
+          {
+            "titulo": "Economic Times: Air Canada Flight 143 ran out of fuel mid-air after ground crews used pounds instead of kilograms",
+            "url": "https://economictimes.indiatimes.com/world/us/air-canada-flight-143-bound-for-edmonton-ran-out-of-fuel-mid-air-after-ground-crews-used-pounds-instead-of-kilograms-while-calculating-its-load-pilots-glided-the-powerless-boeing-767-to-safety-but-faced-consequences/articleshow/134958258.cms"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O avião decolou com cerca de 45% do combustível necessário para chegar a Edmonton.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Gimli Glider",
+            "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+          },
+          {
+            "titulo": "Times of India: In 1983, an Air Canada Boeing 767 ran out of fuel at 41,000 feet",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/in-1983-an-air-canada-boeing-767-ran-out-of-fuel-at-41000-feet-because-fuel-was-calculated-in-pounds-instead-of-kilograms-the-pilots-glided-it-onto-a-disused-air-base-runway-in-gimli-and-all-69-on-board-survived/articleshow/135609781.cms"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O 767 era o primeiro avião da companhia a usar o sistema métrico, enquanto os outros trabalhavam em libras.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Times of India: In 1983, an Air Canada Boeing 767 ran out of fuel at 41,000 feet",
+            "url": "https://timesofindia.indiatimes.com/world/rest-of-world/in-1983-an-air-canada-boeing-767-ran-out-of-fuel-at-41000-feet-because-fuel-was-calculated-in-pounds-instead-of-kilograms-the-pilots-glided-it-onto-a-disused-air-base-runway-in-gimli-and-all-69-on-board-survived/articleshow/135609781.cms"
+          },
+          {
+            "titulo": "Economic Times: Air Canada Flight 143 ran out of fuel mid-air after ground crews used pounds instead of kilograms",
+            "url": "https://economictimes.indiatimes.com/world/us/air-canada-flight-143-bound-for-edmonton-ran-out-of-fuel-mid-air-after-ground-crews-used-pounds-instead-of-kilograms-while-calculating-its-load-pilots-glided-the-powerless-boeing-767-to-safety-but-faced-consequences/articleshow/134958258.cms"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A pista de Gimli era de uma antiga base militar, convertida em pista de corridas, e havia uma atividade de kart no dia.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Gimli Glider",
+            "url": "https://en.wikipedia.org/wiki/Gimli_Glider"
+          },
+          {
+            "titulo": "Economic Times: Air Canada Flight 143 ran out of fuel mid-air after ground crews used pounds instead of kilograms",
+            "url": "https://economictimes.indiatimes.com/world/us/air-canada-flight-143-bound-for-edmonton-ran-out-of-fuel-mid-air-after-ground-crews-used-pounds-instead-of-kilograms-while-calculating-its-load-pilots-glided-the-powerless-boeing-767-to-safety-but-faced-consequences/articleshow/134958258.cms"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

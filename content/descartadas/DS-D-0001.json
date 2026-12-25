@@ -1,0 +1,111 @@
+{
+  "id": "DS-D-0001",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "O mergulhador na floresta",
+  "enigma": "Depois de um grande incêndio florestal, os bombeiros encontraram um mergulhador morto no meio das árvores queimadas, a muitos quilômetros do mar. O cilindro de ar dele ainda estava cheio, e o corpo não tinha sinais de afogamento.",
+  "solucao": "O mergulhador estava no mar, explorando a costa. Um avião de combate a incêndios, que reabastece o tanque raspando a superfície da água em voo, sugou o mergulhador junto com a água. O avião seguiu até o incêndio e despejou a carga sobre a floresta, e ele caiu junto com ela. Por isso o ar do cilindro estava cheio: a morte veio da queda, não da falta de ar nem do afogamento.",
+  "solucao_resumo": "Um avião de combate a incêndios sugou o mergulhador do mar e o largou sobre a floresta junto com a água.",
+  "dificuldade": {
+    "nota": 8,
+    "saltos": 4,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 28
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O mergulhador não foi levado até a floresta a pé nem por criminosos."
+    },
+    {
+      "id": "f2",
+      "texto": "Ele estava no mar quando algo o tirou da água."
+    },
+    {
+      "id": "f3",
+      "texto": "O que o levou foi um avião que recolhe água em voo."
+    },
+    {
+      "id": "f4",
+      "texto": "Ele morreu pela queda, e não por afogamento ou falta de ar."
+    }
+  ],
+  "dicas": [
+    "O corpo não chegou à floresta por terra.",
+    "Algo que trabalha no incêndio também trabalha no mar.",
+    "O que apagou o fogo também carregou o mergulhador."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém matou o mergulhador de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele morreu afogado?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Ele foi levado até a floresta por um veículo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O veículo tinha relação com o incêndio?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Ele estava na água quando tudo começou?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O incêndio matou o mergulhador?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele estava usando o equipamento corretamente?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "O cilindro cheio sugere morte súbita ou crime, mas só prova que ele não ficou sem ar."
+  ],
+  "tags": [
+    "mar",
+    "floresta",
+    "acidente"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "folclore_reescrito",
+    "nota": "Lenda urbana de domínio comum sobre aviões de combate a incêndios; texto escrito do zero. Antes de publicar, confirmar que a redação não está próxima de nenhuma fonte."
+  },
+  "status": "reprovado",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": "Fisicamente impossível: as tomadas de água dos aviões e baldes são pequenas e protegidas por grades; nenhum caso real foi encontrado. Snopes classifica como Falso.",
+    "afirmacoes": [
+      {
+        "texto": "Um mergulhador pode ser sugado por um avião de combate a incêndio.",
+        "resultado": "mito",
+        "fontes": [
+          {
+            "titulo": "Dead Scuba Diver in Tree (Snopes)",
+            "url": "https://www.snopes.com/fact-check/corpus-crispy/"
+          },
+          {
+            "titulo": "7 Scuba Diving Urban Legends (PADI)",
+            "url": "https://www.padi.com/us/en/blog/7-scuba-diving-urban-legends"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "id": "DS-D-0017",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Peças usadas",
+  "enigma": "Dez minutos depois de decolar de Miami, num céu claro, os pilotos de um jato reportaram fumaça e tentaram voltar. Em poucos minutos o avião estava no pântano, sem sobreviventes. Na carga, havia peças aposentadas de outro avião, entregues por uma oficina, que ninguém trataria como perigosas. Não houve explosão de motor, falha dos pilotos, tempestade ou ataque. Foi o relatório oficial que listou um encadeamento de omissões.",
+  "solucao": "A oficina de manutenção tinha removido geradores químicos de oxigênio vencidos de outros aviões, e os entregou à companhia, sem prepará-los, embalá-los e identificá-los direito. Eles foram carregados como carga comum no compartimento dianteiro. Um deles foi ativado e iniciou um incêndio alimentado a oxigênio, que se espalhou depressa e tornou o avião incontrolável. O compartimento de carga, de classe D, não tinha detecção de fumaça nem supressão de incêndio, porque a FAA não exigia. A ValuJet não fiscalizou bem a manutenção terceirizada e a FAA falhou em monitorá-la.",
+  "solucao_resumo": "Geradores de oxigênio vencidos viajaram como carga comum, um deles disparou e o fogo a oxigênio tornou o avião incontrolável, num compartimento sem detecção.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O avião caiu cerca de 10 minutos depois de decolar, depois de um incêndio no compartimento de carga."
+    },
+    {
+      "id": "f2",
+      "texto": "O fogo foi iniciado por geradores químicos de oxigênio transportados de forma imprópria."
+    },
+    {
+      "id": "f3",
+      "texto": "Esses geradores fazem parte do sistema de oxigênio das máscaras dos passageiros."
+    },
+    {
+      "id": "f4",
+      "texto": "A oficina não preparou nem identificou os geradores direito, e a companhia não fiscalizou bem a manutenção terceirizada."
+    },
+    {
+      "id": "f5",
+      "texto": "O compartimento não tinha detecção de fumaça nem supressão, porque a FAA não exigia."
+    }
+  ],
+  "dicas": [
+    "A carga não era o que o rótulo dizia, nem o que ninguém imaginava.",
+    "A segurança falhou em várias camadas, não numa só.",
+    "O compartimento onde o fogo nasceu não tinha como avisar."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve uma explosão de motor?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O avião caiu depois de um incêndio em voo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O incêndio foi no compartimento de carga?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Geradores químicos de oxigênio foram transportados como carga?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Esses geradores foram ativados por acidente?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os geradores fazem parte do sistema de oxigênio das máscaras dos passageiros?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A oficina embalou e identificou direito os geradores?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A companhia fiscalizava bem a manutenção terceirizada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O compartimento de carga tinha detecção de fumaça?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A FAA exigia detecção de fumaça nesses compartimentos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O fogo tornou o avião incontrolável?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Todos a bordo morreram?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O fogo foi alimentado por oxigênio?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os pilotos tentaram voltar?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Foi sabotagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O erro foi só de um mecânico?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da cidade de destino é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um avião que cai após fumaça sugere falha de motor ou bomba.",
+    "Peças usadas sugerem carga inofensiva.",
+    "Um relatório oficial sugere erro de um único culpado."
+  ],
+  "tags": [
+    "viagem",
+    "trabalho",
+    "tecnologia"
+  ],
+  "mecanismo": "engano_deliberado",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do voo 592 da ValuJet (Everglades, 11 de maio de 1996), descrito pelo NTSB, pela FAA e pelo relatório NTSB/AAR-97/06. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 11 de maio de 1996, um DC-9 da ValuJet caiu nos Everglades cerca de 10 minutos depois de decolar de Miami, e morreram 105 passageiros e 5 tripulantes.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: ValuJet Flight 592, página da investigação (DCA96MA054)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA96MA054.aspx"
+          },
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas DC-9-32 (ValuJet 592)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N904VJ"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A causa foi um incêndio no compartimento de carga dianteiro, iniciado pela ativação de um ou mais geradores químicos de oxigênio, componentes do sistema de oxigênio das máscaras dos passageiros, que eram transportados de forma imprópria.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: ValuJet Flight 592, página da investigação (DCA96MA054)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA96MA054.aspx"
+          },
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas DC-9-32 (ValuJet 592)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N904VJ"
+          },
+          {
+            "titulo": "NTSB: Aircraft Accident Report NTSB/AAR-97/06 (resumo)",
+            "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR9706.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A empresa de manutenção não preparou, embalou e identificou direito os geradores antes de entregá-los à ValuJet.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: ValuJet Flight 592, página da investigação (DCA96MA054)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA96MA054.aspx"
+          },
+          {
+            "titulo": "NTSB: Aircraft Accident Report NTSB/AAR-97/06 (resumo)",
+            "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR9706.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A ValuJet não fiscalizou direito a manutenção terceirizada nem a política de materiais perigosos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: ValuJet Flight 592, página da investigação (DCA96MA054)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA96MA054.aspx"
+          },
+          {
+            "titulo": "NTSB: Aircraft Accident Report NTSB/AAR-97/06 (resumo)",
+            "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AAR9706.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A FAA não exigia detectores de fumaça nem supressão de incêndio nos compartimentos de carga dessa classe.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NTSB: ValuJet Flight 592, página da investigação (DCA96MA054)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA96MA054.aspx"
+          },
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas DC-9-32 (ValuJet 592)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N904VJ"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O fogo, alimentado a oxigênio, se espalhou rápido e tornou o avião incontrolável.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: McDonnell Douglas DC-9-32 (ValuJet 592)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/N904VJ"
+          },
+          {
+            "titulo": "NTSB: ValuJet Flight 592, página da investigação (DCA96MA054)",
+            "url": "https://www.ntsb.gov/investigations/Pages/DCA96MA054.aspx"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

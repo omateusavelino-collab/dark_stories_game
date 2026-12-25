@@ -1,0 +1,177 @@
+{
+  "id": "DS-F-0017",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Só vinte minutos",
+  "enigma": "Num dia ameno de 24 graus, uma mulher parou o carro numa vaga com sombra, deixou os vidros abertos uns dedos e o cachorro lá dentro, e entrou no mercado para uma compra rápida, de vinte minutos. Quando voltou, o cachorro estava em colapso e morreu. O carro não pegou fogo, não houve batida e ninguém fez mal ao animal.",
+  "solucao": "O carro parado esquenta muito mais depressa do que se imagina. Segundo a AVMA, o interior sobe cerca de 10 °C em 10 minutos e cerca de 16 °C em 20, e o aumento é parecido seja o dia ameno ou quente. A sombra não elimina o risco e vidros entreabertos quase não mudam o ritmo do aquecimento. Em 20 minutos, a temperatura dentro do carro chegou perto de 40 °C, e o cachorro sofreu hipertermia (insolação), que pode causar colapso e morte em poucos minutos. A regra é nunca deixar animais, nem crianças, num carro parado.",
+  "solucao_resumo": "O interior do carro parado esquentou rápido demais, mesmo com sombra e vidros entreabertos, e o cão sofreu insolação.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 8
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O carro parado esquentou muito rápido, mesmo em dia ameno e na sombra."
+    },
+    {
+      "id": "f2",
+      "texto": "Os vidros entreabertos quase não ajudam."
+    },
+    {
+      "id": "f3",
+      "texto": "O corpo do cachorro superaqueceu (insolação) e entrou em colapso."
+    },
+    {
+      "id": "f4",
+      "texto": "Vinte minutos já bastam para chegar a um calor perigoso."
+    }
+  ],
+  "dicas": [
+    "O perigo estava no carro, não no dia.",
+    "Um carro parado esquenta como uma estufa.",
+    "Vidros entreabertos não impediram o calor de crescer em vinte minutos."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém fez mal ao cachorro de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O carro pegou fogo ou bateu?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O interior do carro esquentou muito rápido, mesmo num dia ameno?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A sombra eliminou o risco de calor?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Deixar os vidros entreabertos resolveu o problema?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O carro esquenta quase na mesma velocidade com ou sem os vidros entreabertos?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O corpo do cachorro superaqueceu?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Isso pode causar colapso em poucos minutos?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Vinte minutos foram suficientes para criar o perigo?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O cachorro estava doente antes?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O cachorro morreu de sede?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A raça do cachorro tem influência no risco?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A cor do carro é necessária para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A mulher sabia do risco quando foi ao mercado?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Dia ameno e sombra sugerem que não havia perigo de calor."
+  ],
+  "tags": [
+    "animais",
+    "cidade",
+    "viagem"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em orientações da AVMA, do National Weather Service e do CDC sobre animais em carros parados. Mulher, cão e cena inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O interior de um carro parado sobe cerca de 19 °F (10 °C) em 10 minutos e 29 °F (16 °C) em 20, e o aumento é parecido seja qual for a temperatura de fora, mesmo na sombra.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "AVMA: Pet safety in vehicles",
+            "url": "https://www.avma.org/resources-tools/pet-owners/petcare/pets-vehicles"
+          },
+          {
+            "titulo": "CDC: Heat and Pets",
+            "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-pets.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Deixar os vidros entreabertos não reduz de forma significativa a velocidade com que o carro esquenta.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "National Weather Service: Children, Pets and Vehicles",
+            "url": "https://www.weather.gov/safety/heat-children-pets"
+          },
+          {
+            "titulo": "AVMA: Pet safety in vehicles",
+            "url": "https://www.avma.org/resources-tools/pet-owners/petcare/pets-vehicles"
+          },
+          {
+            "titulo": "CDC: Heat and Pets",
+            "url": "https://www.cdc.gov/heat-health/risk-factors/heat-and-pets.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O calor de um carro parado pode matar animais, mesmo em dias amenos, e cães podem sofrer insolação em poucos minutos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "National Weather Service: Children, Pets and Vehicles",
+            "url": "https://www.weather.gov/safety/heat-children-pets"
+          },
+          {
+            "titulo": "American Kennel Club: Can I Leave My Dog in the Car?",
+            "url": "https://www.akc.org/expert-advice/health/dogs-in-hot-cars/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

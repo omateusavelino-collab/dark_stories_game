@@ -1,0 +1,262 @@
+{
+  "id": "DS-M-0013",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "O brilho azul",
+  "enigma": "Em setembro de 1987, numa capital brasileira, dois homens desmontaram os restos de um aparelho de uma clínica abandonada para vender como sucata. Dentro havia um pó que de dia parecia comum e de noite brilhava em azul. Um dono de ferro-velho levou o objeto para casa e mostrou aos amigos. Quase duas semanas depois, muita gente tinha coceira, vômito e diarreia. Uma mulher levou uma sacola até a Vigilância Sanitária, e uma cidade inteira foi examinada num estádio.",
+  "solucao": "O aparelho era de radioterapia e a cápsula guardava cloreto de césio-137, um material radioativo. Os catadores o venderam por causa do chumbo e ninguém sabia o que era. O pó brilhava em azul no escuro, o que atraiu a curiosidade, e foi mostrado, manuseado e distribuído a amigos e parentes, e uma criança brincou com ele e engoliu partículas. Os sintomas de coceira, vômito e diarreia eram os da radiação, e só depois de quase duas semanas uma mulher levou a cápsula à Vigilância Sanitária, onde um físico com um medidor percebeu o perigo. Mais de cem mil pessoas foram triadas num estádio, 249 estavam contaminadas e quatro morreram. Foi o maior acidente radiológico fora de uma usina nuclear.",
+  "solucao_resumo": "Uma cápsula de césio-137, vendida como sucata, brilhou em azul, foi distribuída por curiosidade e contaminou centenas de pessoas.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 18
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O aparelho abandonado era de radioterapia e guardava uma fonte radioativa."
+    },
+    {
+      "id": "f2",
+      "texto": "O pó brilhante era césio-137, que as pessoas não reconheceram como perigoso."
+    },
+    {
+      "id": "f3",
+      "texto": "O brilho azul atraiu a curiosidade e o pó foi mostrado e distribuído."
+    },
+    {
+      "id": "f4",
+      "texto": "Os sintomas só foram ligados à radiação quando um físico mediu a cápsula."
+    },
+    {
+      "id": "f5",
+      "texto": "Mais de cem mil pessoas foram triadas e quatro morreram."
+    }
+  ],
+  "dicas": [
+    "O que parecia sucata valia mais pelo que continha do que pelo metal.",
+    "O pó era tão bonito que as pessoas quiseram mostrá-lo a outras.",
+    "Foi preciso um aparelho de medição para dar nome ao que acontecia."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Foi um ataque ou sabotagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O aparelho veio de uma clínica abandonada?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O aparelho era usado em algum tratamento médico?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O pó era um material radioativo?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "As pessoas sabiam que era perigoso?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O pó brilhava no escuro?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O brilho chamou a atenção de quem o viu?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O material foi dado a outras pessoas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Foi um instrumento de medição que identificou o risco?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O problema foi descoberto no mesmo dia em que o aparelho foi aberto?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Mais de cem mil pessoas foram examinadas?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Houve mortes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Foi um acidente de usina nuclear?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O sintoma principal foi uma queimadura por fogo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A cidade onde aconteceu fica no Brasil?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A radiação é visível a olho nu?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome de quem abriu a cápsula é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Muita gente passando mal junto sugere comida estragada ou água contaminada.",
+    "Um pó brilhante sugere um produto químico comum."
+  ],
+  "tags": [
+    "cidade",
+    "casa",
+    "familia"
+  ],
+  "mecanismo": "objeto_uso_inesperado",
+  "aviso_conteudo": [
+    "morte",
+    "doenca",
+    "crianca_em_risco"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em acidente real (Goiânia, setembro de 1987), descrito pelo Governo de Goiás, pela CNEN, pelo G1, pela Radis/Fiocruz e pela Memória Globo. Não usa nomes de vítimas nem de moradores."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 13 de setembro de 1987, dois catadores retiraram um aparelho de radioterapia abandonado das ruínas de uma clínica de Goiânia e o venderam a um ferro-velho; dentro do cabeçote havia uma cápsula com um pó.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "G1: Césio-137, veja cronologia do maior acidente radiológico",
+            "url": "https://g1.globo.com/go/goias/noticia/2026/04/05/cesio-137-veja-cronologia-do-maior-acidente-radiologico.ghtml"
+          },
+          {
+            "titulo": "Radis (Fiocruz): Como aconteceu o acidente do césio-137 em Goiânia",
+            "url": "https://radis.ensp.fiocruz.br/reportagem/cesio-137/como-aconteceu-o-acidente-do-cesio-137-em-goiania/"
+          },
+          {
+            "titulo": "G1: Césio 137, maior acidente radiológico da história aconteceu em Goiás",
+            "url": "https://g1.globo.com/go/goias/noticia/2023/07/06/cesio-137-maior-acidente-radiologico-da-historia-aconteceu-em-goias-e-afetou-mais-de-mil-pessoas-relembre.ghtml"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O pó era cloreto de césio-137, material radioativo, e a cápsula foi vendida ao ferro-velho por conter chumbo.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Governo de Goiás, Saúde: Césio 137 Goiânia",
+            "url": "https://goias.gov.br/saude/cesio-137-goiania/"
+          },
+          {
+            "titulo": "G1: Césio 137, maior acidente radiológico da história aconteceu em Goiás",
+            "url": "https://g1.globo.com/go/goias/noticia/2023/07/06/cesio-137-maior-acidente-radiologico-da-historia-aconteceu-em-goias-e-afetou-mais-de-mil-pessoas-relembre.ghtml"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O pó ficava esbranquiçado de dia e brilhava em azul à noite, e o dono do ferro-velho levou a peça para casa e distribuiu o material a amigos e parentes.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "G1: Césio 137, maior acidente radiológico da história aconteceu em Goiás",
+            "url": "https://g1.globo.com/go/goias/noticia/2023/07/06/cesio-137-maior-acidente-radiologico-da-historia-aconteceu-em-goias-e-afetou-mais-de-mil-pessoas-relembre.ghtml"
+          },
+          {
+            "titulo": "Radis (Fiocruz): Como aconteceu o acidente do césio-137 em Goiânia",
+            "url": "https://radis.ensp.fiocruz.br/reportagem/cesio-137/como-aconteceu-o-acidente-do-cesio-137-em-goiania/"
+          },
+          {
+            "titulo": "Governo de Goiás, Saúde: Césio 137 Goiânia",
+            "url": "https://goias.gov.br/saude/cesio-137-goiania/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Quase duas semanas depois, as pessoas que manusearam o pó tinham coceira, vômitos e diarreia, e uma mulher levou a cápsula num ônibus, dentro de uma sacola, à Vigilância Sanitária.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Radis (Fiocruz): Como aconteceu o acidente do césio-137 em Goiânia",
+            "url": "https://radis.ensp.fiocruz.br/reportagem/cesio-137/como-aconteceu-o-acidente-do-cesio-137-em-goiania/"
+          },
+          {
+            "titulo": "Memória Globo: Acidente Radioativo em Goiânia, Césio 137",
+            "url": "https://memoriaglobo.globo.com/jornalismo/coberturas/acidente-radioativo-em-goiania-cesio-137/noticia/acidente-radioativo-em-goiania-cesio-137.ghtml"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Um físico com um medidor de radiação identificou o risco em 29 de setembro, e o acidente foi notificado à CNEN.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Radis (Fiocruz): Como aconteceu o acidente do césio-137 em Goiânia",
+            "url": "https://radis.ensp.fiocruz.br/reportagem/cesio-137/como-aconteceu-o-acidente-do-cesio-137-em-goiania/"
+          },
+          {
+            "titulo": "G1: Césio-137, veja cronologia do maior acidente radiológico",
+            "url": "https://g1.globo.com/go/goias/noticia/2026/04/05/cesio-137-veja-cronologia-do-maior-acidente-radiologico.ghtml"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Foram triadas 112.800 pessoas, das quais 249 estavam contaminadas, e 4 pessoas morreram, entre elas uma menina de 6 anos que brincou com o pó e engoliu partículas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Radis (Fiocruz): Como aconteceu o acidente do césio-137 em Goiânia",
+            "url": "https://radis.ensp.fiocruz.br/reportagem/cesio-137/como-aconteceu-o-acidente-do-cesio-137-em-goiania/"
+          },
+          {
+            "titulo": "G1: Césio-137, veja cronologia do maior acidente radiológico",
+            "url": "https://g1.globo.com/go/goias/noticia/2026/04/05/cesio-137-veja-cronologia-do-maior-acidente-radiologico.ghtml"
+          },
+          {
+            "titulo": "Memória Globo: Acidente Radioativo em Goiânia, Césio 137",
+            "url": "https://memoriaglobo.globo.com/jornalismo/coberturas/acidente-radioativo-em-goiania-cesio-137/noticia/acidente-radioativo-em-goiania-cesio-137.ghtml"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Foi o maior acidente radiológico fora de uma usina nuclear, classificado pela CNEN como nível 5 numa escala de 1 a 7.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "G1: Césio-137, veja cronologia do maior acidente radiológico",
+            "url": "https://g1.globo.com/go/goias/noticia/2026/04/05/cesio-137-veja-cronologia-do-maior-acidente-radiologico.ghtml"
+          },
+          {
+            "titulo": "G1: Césio 137, maior acidente radiológico da história aconteceu em Goiás",
+            "url": "https://g1.globo.com/go/goias/noticia/2023/07/06/cesio-137-maior-acidente-radiologico-da-historia-aconteceu-em-goias-e-afetou-mais-de-mil-pessoas-relembre.ghtml"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

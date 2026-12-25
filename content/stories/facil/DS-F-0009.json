@@ -1,0 +1,173 @@
+{
+  "id": "DS-F-0009",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Um depois do outro",
+  "enigma": "Numa fazenda, um peão desceu num tanque fechado para desentupir um cano e não voltou. O irmão dele desceu para ajudar e também não voltou. Um terceiro, depois um quarto e um quinto fizeram o mesmo. Quando os bombeiros chegaram, os cinco estavam mortos. Não houve desabamento, afogamento nem briga.",
+  "solucao": "O tanque guardava dejetos de animais, que fermentam e produzem gases como o sulfídrico, o metano, o gás carbônico e a amônia, deixando o ar impróprio para respirar. O primeiro homem desmaiou ao entrar. O irmão desceu para socorrê-lo e os outros foram descendo em seguida, sem medir o ar, sem ventilar o tanque e sem corda de resgate presa do lado de fora, e todos foram vencidos pelo mesmo ar. A regra é tratar o tanque como espaço confinado: ventilar, testar o ar antes, ter alguém do lado de fora e usar corda de resgate.",
+  "solucao_resumo": "O ar do tanque era mortal, e um depois do outro foi descendo para ajudar, sem proteção.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 11
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O ar dentro do tanque era impróprio para respirar, por causa de gases de fermentação."
+    },
+    {
+      "id": "f2",
+      "texto": "O primeiro homem desmaiou ao entrar."
+    },
+    {
+      "id": "f3",
+      "texto": "Os outros foram descendo em seguida, tentando ajudar quem já estava lá."
+    },
+    {
+      "id": "f4",
+      "texto": "Ninguém mediu o ar nem usou corda de resgate antes de entrar."
+    }
+  ],
+  "dicas": [
+    "Ninguém atacou ninguém: o perigo estava dentro do tanque.",
+    "O impulso de ajudar levou um a um para o mesmo lugar.",
+    "O ar do tanque era impróprio, e ninguém o mediu antes de descer."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve briga ou ataque entre os homens?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve desabamento ou afogamento?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O ar dentro do tanque era perigoso?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O ar ruim vinha de dejetos fermentando?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O primeiro homem passou mal logo ao entrar?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Os outros entraram para tentar salvar o anterior?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Foi uma sequência de socorros bem-intencionados?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Alguém mediu o ar antes de descer?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Havia corda de resgate presa do lado de fora?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Um raio atingiu o tanque?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O cano entupido foi a causa direta das mortes?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O nome da fazenda importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Eles eram parentes ou colegas faz diferença na solução?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Um incêndio provocou as mortes?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Cinco mortos num mesmo lugar sugerem crime ou desabamento."
+  ],
+  "tags": [
+    "trabalho",
+    "casa",
+    "tecnologia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Inspirada em dois acidentes relatados no alerta do NIOSH (1990) sobre tanques de esterco, reunidos e dramatizados. Fazenda e pessoas inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Dejetos de animais em tanques e fossas, ao fermentar, geram gases como o sulfídrico, o metano, o gás carbônico e a amônia, e deixam o ar sem oxigênio, o que mata quem entra.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIOSH (1990): Preventing Deaths of Farm Workers in Manure Pits",
+            "url": "https://stacks.cdc.gov/view/cdc/111477"
+          },
+          {
+            "titulo": "HazComFast: Confined Space Deaths, 1,030 Workers and the Rescuer Risk",
+            "url": "https://hazcomfast.com/blog/confined-space-deaths-bls-data-rescuer-fatalities-osha"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Há registros de mortes em sequência no mesmo tanque, inclusive de quem entrou para socorrer o anterior, e a análise de dados da OSHA mostra um socorrista morto em 45% dos acidentes com mais de uma morte.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIOSH (1990): Preventing Deaths of Farm Workers in Manure Pits",
+            "url": "https://stacks.cdc.gov/view/cdc/111477"
+          },
+          {
+            "titulo": "Settlement Insight: How many workers killed in confined spaces were trying to rescue someone (análise de dados da OSHA)",
+            "url": "https://settlementinsight.com/data/studien/confined-space-deaths-would-be-rescuers-share/confined-space-deaths-would-be-rescuers-share-summary.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A orientação oficial é tratar o tanque como espaço confinado: ventilar, medir o ar antes de entrar, ter alguém do lado de fora e usar corda de resgate presa a um guincho ou roldana.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIOSH (1990): Preventing Deaths of Farm Workers in Manure Pits",
+            "url": "https://stacks.cdc.gov/view/cdc/111477"
+          },
+          {
+            "titulo": "HazComFast: Confined Space Deaths, 1,030 Workers and the Rescuer Risk",
+            "url": "https://hazcomfast.com/blog/confined-space-deaths-bls-data-rescuer-fatalities-osha"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "id": "DS-D-0015",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Um interruptor de 28 volts",
+  "enigma": "No terceiro dia de uma viagem à Lua, logo depois de uma transmissão de televisão, a tripulação ouviu um estrondo. Duas das três fontes de energia da nave se apagaram, e um dos tripulantes avisou que havia um problema. A causa não foi a queda de um meteoro nem um ataque. Os investigadores a descreveram como uma combinação de erros somada a um projeto pouco tolerante. A origem estava cinco anos antes, em solo, num número que não foi atualizado.",
+  "solucao": "O tanque de oxigênio número 2 explodiu. Em 1965, a tensão dos aquecedores dos tanques subiu de 28 para 65 volts, para combinar com a energia de solo, mas os interruptores termostáticos, feitos para 28 volts, foram esquecidos. O tanque foi construído para a Apollo 10, caiu cerca de 5 cm na remoção e foi reinstalado na Apollo 13. Em testes no solo, ele não esvaziou direito e foi aquecido por cerca de oito horas a 65 volts, o que soldou o interruptor fechado e danificou o isolamento de teflon dos fios. Cerca de 56 horas depois da decolagem, os ventiladores foram acionados e o curto-circuito nos fios danificados incendiou o oxigênio. A tripulação usou o módulo lunar como bote salva-vidas e voltou, e a comissão apontou uma combinação de erros e um projeto pouco tolerante.",
+  "solucao_resumo": "Um interruptor de 28 volts, esquecido numa atualização para 65, soldou-se fechado em testes no solo, e o fio danificado explodiu o tanque no espaço.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Uma explosão no tanque de oxigênio número 2 danificou o tanque 1 e tirou as células de combustível."
+    },
+    {
+      "id": "f2",
+      "texto": "A comissão concluiu que foi uma combinação de erros e um projeto pouco tolerante, e não um acaso."
+    },
+    {
+      "id": "f3",
+      "texto": "Em 1965, a tensão subiu de 28 para 65 volts, mas os interruptores de 28 volts não foram atualizados."
+    },
+    {
+      "id": "f4",
+      "texto": "O tanque caiu na remoção e, em testes, foi aquecido por oito horas a 65 volts, o que soldou o interruptor e danificou o isolamento."
+    },
+    {
+      "id": "f5",
+      "texto": "Os ventiladores foram acionados no voo, causaram um curto-circuito e o tanque explodiu."
+    },
+    {
+      "id": "f6",
+      "texto": "A tripulação voltou usando o módulo lunar como bote salva-vidas."
+    }
+  ],
+  "dicas": [
+    "A causa estava no chão, anos antes.",
+    "Um componente barato ficou para trás numa atualização.",
+    "O que protegia o aquecedor deixou de proteger, sem ninguém saber."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Um meteoro atingiu a nave?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A explosão aconteceu num tanque de oxigênio?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O tanque 1 também foi danificado?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A comissão concluiu que foi uma pane puramente por acaso?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Houve uma combinação de erros e um projeto pouco tolerante?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A tensão dos aquecedores foi aumentada em 1965?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os interruptores foram atualizados para a nova tensão?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O tanque tinha caído durante a remoção, em solo?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O tanque foi aquecido por horas a uma tensão alta, em testes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O isolamento dos fios foi danificado?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os ventiladores do tanque foram acionados no voo?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Houve um curto-circuito?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A tripulação usou o módulo lunar como bote salva-vidas?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "Todos os tripulantes voltaram vivos?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A nave pousou na Lua?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve sabotagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O problema foi só um defeito de um único componente?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do comandante é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma explosão no espaço sugere um meteoro ou ataque.",
+    "Um tanque que explode sugere defeito de fabricação.",
+    "Os pilotos que voltam vivos sugerem que o acidente foi leve."
+  ],
+  "tags": [
+    "tecnologia",
+    "historia",
+    "viagem"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real da Apollo 13 (abril de 1970), descrito pela NASA (artigo sobre o relatório da comissão e página do SMA), pelo NTRS e pelo Space Group. Sem números de mortos, pois não houve mortes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 13 de abril de 1970, a cerca de 205.000 milhas da Terra, uma explosão atingiu a espaçonave Apollo 13 por volta de 55 horas e 55 minutos de voo, e a tripulação ouviu um estrondo e viu luzes de alerta.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: 50 Years Ago, Apollo 13 Review Board Report",
+            "url": "https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report/"
+          },
+          {
+            "titulo": "NASA SMA: Apollo 13",
+            "url": "https://sma.nasa.gov/sma-disciplines/accllp/apollo-13"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A explosão foi no tanque de oxigênio número 2 e danificou também o tanque 1, o que impediu o uso das células de combustível e ameaçou a energia e a água.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA SMA: Apollo 13",
+            "url": "https://sma.nasa.gov/sma-disciplines/accllp/apollo-13"
+          },
+          {
+            "titulo": "NASA: 50 Years Ago, Apollo 13 Review Board Report",
+            "url": "https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A comissão de revisão concluiu que o acidente não foi uma pane por acaso, e sim uma combinação incomum de erros somada a um projeto de algum modo deficiente e pouco tolerante.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: 50 Years Ago, Apollo 13 Review Board Report",
+            "url": "https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report/"
+          },
+          {
+            "titulo": "NASA NTRS: A Case Study of the Failure on Apollo 13",
+            "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20110015690.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em 1965, a tensão permitida nos aquecedores dos tanques de oxigênio subiu de 28 para 65 volts para combinar com a energia de solo, mas os interruptores termostáticos, feitos para 28 volts, não foram atualizados.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Space Group: 28V Switch, Ground-Powered at 65V, Caused Apollo 13 Explosion",
+            "url": "https://www.spacegroup.no/28v-switch-ground-powered-at-65v-caused-apollo-13-fuel-tank-explosion-300000-km-from-earth/"
+          },
+          {
+            "titulo": "NASA NTRS: Report of Apollo 13 Review Board, Appendix F (testes e análises)",
+            "url": "https://ntrs.nasa.gov/api/citations/19700078913/downloads/19700078913.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O tanque 2 foi originalmente construído para a Apollo 10 e caiu cerca de 5 centímetros durante a remoção, possivelmente danificando uma linha interna, e foi depois instalado na Apollo 13.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Space Group: 28V Switch, Ground-Powered at 65V, Caused Apollo 13 Explosion",
+            "url": "https://www.spacegroup.no/28v-switch-ground-powered-at-65v-caused-apollo-13-fuel-tank-explosion-300000-km-from-earth/"
+          },
+          {
+            "titulo": "NASA NTRS: A Case Study of the Failure on Apollo 13",
+            "url": "https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/20110015690.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em testes no solo, o tanque não esvaziou direito, e o aquecimento foi mantido por cerca de oito horas a 65 volts, o que soldou o interruptor fechado e degradou o isolamento de teflon dos fios.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Space Group: 28V Switch, Ground-Powered at 65V, Caused Apollo 13 Explosion",
+            "url": "https://www.spacegroup.no/28v-switch-ground-powered-at-65v-caused-apollo-13-fuel-tank-explosion-300000-km-from-earth/"
+          },
+          {
+            "titulo": "NASA NTRS: Report of Apollo 13 Review Board, Appendix F (testes e análises)",
+            "url": "https://ntrs.nasa.gov/api/citations/19700078913/downloads/19700078913.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O acionamento dos ventiladores do tanque, cerca de 56 horas depois da decolagem, causou um curto-circuito nos fios danificados e o tanque explodiu.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Space Group: 28V Switch, Ground-Powered at 65V, Caused Apollo 13 Explosion",
+            "url": "https://www.spacegroup.no/28v-switch-ground-powered-at-65v-caused-apollo-13-fuel-tank-explosion-300000-km-from-earth/"
+          },
+          {
+            "titulo": "NASA: 50 Years Ago, Apollo 13 Review Board Report",
+            "url": "https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Usando o módulo lunar como bote salva-vidas, a tripulação voltou e amerrissou no Pacífico em 17 de abril.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NASA: 50 Years Ago, Apollo 13 Review Board Report",
+            "url": "https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report/"
+          },
+          {
+            "titulo": "NASA SMA: Apollo 13",
+            "url": "https://sma.nasa.gov/sma-disciplines/accllp/apollo-13"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

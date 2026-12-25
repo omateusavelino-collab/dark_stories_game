@@ -1,0 +1,321 @@
+{
+  "id": "DS-D-0027",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Sábado ao meio-dia",
+  "enigma": "Num sábado de julho de 1976, perto do meio-dia, o pessoal de manutenção de uma fábrica de produtos químicos no norte da Itália ouviu um assobio e viu uma nuvem branca subir do teto. A fábrica estava parada para o fim de semana. A nuvem durou cerca de vinte minutos e foi para uma cidade vizinha. Nos dias seguintes, pessoas apareceram com lesões na pele, milhares de animais morreram e as autoridades não sabiam o que tinha saído, porque a empresa não tinha essa informação à mão. Nenhuma morte humana foi atribuída logo à nuvem.",
+  "solucao": "A fábrica fazia triclorofenol (TCP) num reator em lotes. O lote foi interrompido antes do fim, por causa do fim de semana, e o reator ficou cheio de material quente, sem agitação nem resfriamento, e sem um sistema automático de controle ou de resfriamento. Uma reação descontrolada superaqueceu o conteúdo, a pressão subiu e o disco de ruptura abriu. Em temperaturas altas, forma-se um subproduto indesejado, a dioxina (TCDD), que normalmente não aparece nesse processo e que saiu na nuvem. A empresa não tinha informações sobre o que escapara, e a comunicação com as autoridades falhou, então a população demorou a ser protegida. Muitos adoeceram, com cloracne, mulheres grávidas fizeram abortos, milhares de animais morreram e outros foram sacrificados. O caso deu nome à diretiva europeia de controle de grandes acidentes.",
+  "solucao_resumo": "Um lote interrompido sem resfriamento superaqueceu e formou dioxina, que saiu pelo disco de ruptura, e a falta de informação atrasou a proteção da população.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 32
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O vazamento saiu pelo disco de ruptura de um reator, num sábado, com a fábrica parada para o fim de semana."
+    },
+    {
+      "id": "f2",
+      "texto": "O lote tinha sido interrompido, e o reator ficou cheio de material quente, sem agitação, sem resfriamento e sem controle automático."
+    },
+    {
+      "id": "f3",
+      "texto": "Uma reação descontrolada superaqueceu o conteúdo."
+    },
+    {
+      "id": "f4",
+      "texto": "No superaquecimento se formou a dioxina (TCDD), subproduto que normalmente não aparece."
+    },
+    {
+      "id": "f5",
+      "texto": "A empresa não tinha informações sobre o que saiu, a comunicação com as autoridades falhou, e a proteção da população demorou."
+    },
+    {
+      "id": "f6",
+      "texto": "Muitos adoeceram com lesões de pele, milhares de animais morreram, e o caso levou à diretiva europeia Seveso."
+    }
+  ],
+  "dicas": [
+    "O perigo se formou enquanto ninguém olhava.",
+    "O que saiu pela chaminé não era o produto da fábrica.",
+    "O pior atraso foi o da informação."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém causou o vazamento de propósito?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O vazamento saiu de um reator por um disco de ruptura?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A fábrica estava parada no momento?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Havia muita gente trabalhando na fábrica?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O lote do reator foi interrompido antes do fim?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O reator tinha resfriamento automático?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O reator ficou cheio de material quente?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Uma reação descontrolada esquentou demais o conteúdo?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O reator ficou numa temperatura normal de operação?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma substância muito tóxica foi formada no superaquecimento?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A substância é a dioxina?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Essa substância é um subproduto normal do processo?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A empresa tinha à mão informações sobre o que saiu?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A comunicação com as autoridades funcionou bem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Milhares de animais morreram?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "Muitas pessoas adoeceram?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Algumas pessoas tiveram lesões de pele?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O caso levou a uma lei europeia?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve mortes humanas atribuídas diretamente à nuvem logo no início?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome da cidade é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A nuvem era de fumaça de incêndio?",
+      "resposta": "nao"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma nuvem branca sugere vapor de água ou fumaça de incêndio.",
+    "Pessoas doentes sem explosão sugerem um ataque químico.",
+    "Uma fábrica parada sugere que não havia risco."
+  ],
+  "tags": [
+    "cidade",
+    "trabalho",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real de Seveso (Itália, 10 de julho de 1976), descrito pelo HSE do Reino Unido, pela Universidade de Bristol, pela FABIG, pela Gexcon, pelo boletim da Comissão Europeia e pela ficha ARIA (França). Sem nomes de pessoas. As fontes divergem sobre a quantidade de dioxina e sobre mortes de longo prazo, e a história não cita essas quantidades."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Num sábado, 10 de julho de 1976, um disco de ruptura de um reator da fábrica ICMESA, perto de Seveso, no norte da Itália, se rompeu, e uma nuvem de vapor com dioxina (TCDD) saiu por cerca de vinte minutos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Icmesa chemical company, Seveso, Italy, 10th July 1976",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseseveso76.htm"
+          },
+          {
+            "titulo": "Univ. de Bristol (Molecule of the Month): Seveso",
+            "url": "https://www.chm.bris.ac.uk/motm/245t/245th/seveso.htm"
+          },
+          {
+            "titulo": "FABIG: Seveso, Italy",
+            "url": "https://www.fabig.com/industrial-accidents/seveso-italy/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O reator fazia triclorofenol (TCP) em lotes.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Univ. de Bristol (Molecule of the Month): Seveso",
+            "url": "https://www.chm.bris.ac.uk/motm/245t/245th/seveso.htm"
+          },
+          {
+            "titulo": "BARPI (França), ficha ARIA 5620: Seveso accident, release of dioxins",
+            "url": "https://www.aria.developpement-durable.gouv.fr/wp-content/files_mf/FD_5620_meda_Seveso_1976_ang.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "No fim de semana havia só pessoal de manutenção na fábrica, que ouviu um assobio e viu uma nuvem subir do teto.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Icmesa chemical company, Seveso, Italy, 10th July 1976",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseseveso76.htm"
+          },
+          {
+            "titulo": "Univ. de Bristol (Molecule of the Month): Seveso",
+            "url": "https://www.chm.bris.ac.uk/motm/245t/245th/seveso.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O lote foi interrompido, e o reator ficou cheio de material quente, sem agitação nem resfriamento, e sem sistema automático de controle ou de resfriamento.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Icmesa chemical company, Seveso, Italy, 10th July 1976",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseseveso76.htm"
+          },
+          {
+            "titulo": "Univ. de Bristol (Molecule of the Month): Seveso",
+            "url": "https://www.chm.bris.ac.uk/motm/245t/245th/seveso.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A dioxina não costuma se formar nesse processo, mas o reator superaqueceu numa reação descontrolada, e em temperaturas altas o subproduto TCDD pode se formar em quantidade importante.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FABIG: Seveso, Italy",
+            "url": "https://www.fabig.com/industrial-accidents/seveso-italy/"
+          },
+          {
+            "titulo": "BARPI (França), ficha ARIA 5620: Seveso accident, release of dioxins",
+            "url": "https://www.aria.developpement-durable.gouv.fr/wp-content/files_mf/FD_5620_meda_Seveso_1976_ang.pdf"
+          },
+          {
+            "titulo": "Univ. de Bristol (Molecule of the Month): Seveso",
+            "url": "https://www.chm.bris.ac.uk/motm/245t/245th/seveso.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A empresa não tinha à mão informações sobre o que tinha saído, a comunicação com as autoridades falhou, e a população demorou a ser protegida.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Icmesa chemical company, Seveso, Italy, 10th July 1976",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseseveso76.htm"
+          },
+          {
+            "titulo": "FABIG: Seveso, Italy",
+            "url": "https://www.fabig.com/industrial-accidents/seveso-italy/"
+          },
+          {
+            "titulo": "Gexcon: Lessons learnt from Seveso Disaster 1976",
+            "url": "https://knowledge.gexcon.com/docs/lessons-learnt-from-seveso-disaster-1976"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Muitas pessoas adoeceram, com a doença de pele cloracne, e milhares de animais morreram, e muitos milhares foram sacrificados para que a dioxina não entrasse na cadeia alimentar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Icmesa chemical company, Seveso, Italy, 10th July 1976",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseseveso76.htm"
+          },
+          {
+            "titulo": "Univ. de Bristol (Molecule of the Month): Seveso",
+            "url": "https://www.chm.bris.ac.uk/motm/245t/245th/seveso.htm"
+          },
+          {
+            "titulo": "Gexcon: Lessons learnt from Seveso Disaster 1976",
+            "url": "https://knowledge.gexcon.com/docs/lessons-learnt-from-seveso-disaster-1976"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Mulheres grávidas expostas fizeram abortos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "HSE (Reino Unido): Icmesa chemical company, Seveso, Italy, 10th July 1976",
+            "url": "https://www.hse.gov.uk/comah/sragtech/caseseveso76.htm"
+          },
+          {
+            "titulo": "Univ. de Bristol (Molecule of the Month): Seveso",
+            "url": "https://www.chm.bris.ac.uk/motm/245t/245th/seveso.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O acidente levou à criação, em 1982, da diretiva europeia de controle de grandes acidentes, conhecida como diretiva Seveso.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FABIG: Seveso, Italy",
+            "url": "https://www.fabig.com/industrial-accidents/seveso-italy/"
+          },
+          {
+            "titulo": "Gexcon: Lessons learnt from Seveso Disaster 1976",
+            "url": "https://knowledge.gexcon.com/docs/lessons-learnt-from-seveso-disaster-1976"
+          },
+          {
+            "titulo": "Comissão Europeia (MINERVA): Lessons Learned Bulletin No. 9, runaway reactions",
+            "url": "https://minerva.jrc.ec.europa.eu/en/shorturl/minerva/9_mahb_bulletin_no9_fortheweb_a4"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

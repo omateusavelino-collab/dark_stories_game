@@ -1,0 +1,287 @@
+{
+  "id": "DS-D-0007",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "O turno da noite",
+  "enigma": "Numa noite de 1988, uma plataforma de petróleo no Mar do Norte explodiu e queimou até desabar, e 167 homens morreram. A plataforma não sofreu uma falha de máquina isolada: uma bomba estava em manutenção, a outra parou, e à noite alguém religou a que estava parada, sem saber de um detalhe que os homens do dia sabiam. Os sistemas de combate a incêndio existiam, mas não funcionaram como se esperava. O inquérito mostrou que a tragédia nasceu de pequenas falhas encadeadas.",
+  "solucao": "De dia, uma bomba de condensado foi desmontada para manutenção e sua válvula de segurança foi retirada, no lugar da qual ficou um flange cego, que não estava bem vedado. À noite, a bomba em uso parou, e os operadores religaram a bomba reserva sem saber que ela estava incompleta, porque a informação da manutenção não chegou ao turno da noite. O flange vazou condensado, que formou uma nuvem e explodiu. As bombas de água de incêndio estavam em modo manual, para proteger mergulhadores, então o incêndio não foi contido, e a ruptura de tubulações de gás alimentou o fogo. O inquérito (Cullen) mostrou que a causa foi uma cadeia de falhas: permissão de trabalho, passagem de turno, gestão de mudanças e cultura de segurança.",
+  "solucao_resumo": "Uma bomba incompleta foi religada porque a informação da manutenção não chegou ao turno da noite, e as defesas contra incêndio não funcionaram.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 6,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 30
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Uma bomba estava em manutenção, com a válvula de segurança removida e um flange cego no lugar."
+    },
+    {
+      "id": "f2",
+      "texto": "À noite, outra bomba parou e a bomba reserva foi religada."
+    },
+    {
+      "id": "f3",
+      "texto": "A informação da manutenção não chegou ao turno da noite."
+    },
+    {
+      "id": "f4",
+      "texto": "O flange vazou condensado, que explodiu."
+    },
+    {
+      "id": "f5",
+      "texto": "As bombas de água de incêndio estavam em modo manual, e linhas de gás alimentaram o fogo."
+    },
+    {
+      "id": "f6",
+      "texto": "O inquérito mostrou falhas em permissão de trabalho, passagem de turno e cultura de segurança."
+    }
+  ],
+  "dicas": [
+    "A tragédia não nasceu de um único erro técnico.",
+    "A informação existia, mas estava no lugar errado e na hora errada.",
+    "As defesas contra o fogo estavam prontas, mas desligadas de propósito por outra razão."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Foi um ataque ou sabotagem?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O acidente começou com uma manutenção?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Uma peça de segurança tinha sido retirada de uma bomba?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Havia algo no lugar da peça, mas não vedado direito?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Uma outra bomba falhou à noite?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A bomba parada foi religada?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Quem religou a bomba sabia que ela estava incompleta?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A informação da manutenção chegou ao turno da noite?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O vazamento formou uma nuvem que explodiu?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O líquido que vazou era um tipo de condensado de gás?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "As bombas de água de incêndio funcionaram sozinhas?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Isso foi feito para proteger mergulhadores?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "A ruptura de tubulações de gás piorou o fogo?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O inquérito apontou falhas de comunicação e gestão?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "Foi um erro de uma única pessoa?",
+      "resposta": "nao",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "A plataforma era nova e sem manutenção?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O mau tempo contribuiu para a explosão?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O nome da empresa é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Todas as pessoas a bordo morreram?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A plataforma ficava no Mar do Norte?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Morreram mais de cem pessoas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A plataforma foi totalmente destruída?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve sobreviventes?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um inquérito público investigou o acidente?",
+      "resposta": "sim"
+    }
+  ],
+  "pistas_falsas": [
+    "Uma explosão sugere um defeito da própria máquina.",
+    "A papelada estar em ordem sugere que tudo foi feito certo.",
+    "Mau tempo no Mar do Norte sugere causa natural."
+  ],
+  "tags": [
+    "trabalho",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "tempo_e_ordem",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no desastre real da plataforma Piper Alpha (1988), descrito pela revista The Chemical Engineer, pela IChemE, pela Wikipedia e por outras fontes. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 6 de julho de 1988, explosões e incêndios destruíram a plataforma Piper Alpha, no Mar do Norte, e 167 pessoas morreram.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Piper Alpha",
+            "url": "https://en.wikipedia.org/wiki/Piper_Alpha"
+          },
+          {
+            "titulo": "The Chemical Engineer: Piper Alpha, The Disaster in Detail",
+            "url": "https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/"
+          },
+          {
+            "titulo": "IChemE Loss Prevention Bulletin 261: Piper Alpha, What have we learned?",
+            "url": "https://www.icheme.org/media/1237/lpb261_pg03.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A explosão inicial foi provavelmente causada por vazamento de condensado por um flange cego não vedado, no lugar de uma válvula de segurança removida para manutenção de uma bomba.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Chemical Engineer: Piper Alpha, The Disaster in Detail",
+            "url": "https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/"
+          },
+          {
+            "titulo": "Wikipedia: Piper Alpha",
+            "url": "https://en.wikipedia.org/wiki/Piper_Alpha"
+          },
+          {
+            "titulo": "LinkedIn (Rahman): Case study 27, Piper Alpha",
+            "url": "https://www.linkedin.com/pulse/case-study-27-piper-alpha-when-work-permit-failure-became-rahman-nb8pc"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Uma bomba de condensado parou à noite e a bomba reserva foi religada, e os operadores do turno da noite não sabiam que a manutenção dela tinha avançado até a válvula.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "LinkedIn (Rahman): Case study 27, Piper Alpha",
+            "url": "https://www.linkedin.com/pulse/case-study-27-piper-alpha-when-work-permit-failure-became-rahman-nb8pc"
+          },
+          {
+            "titulo": "The Chemical Engineer: Piper Alpha, The Disaster in Detail",
+            "url": "https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O inquérito apontou falhas de permissão de trabalho, de passagem de turno, de gestão de mudanças e de cultura de segurança.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Chemical Engineer: Piper Alpha, The Disaster in Detail",
+            "url": "https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/"
+          },
+          {
+            "titulo": "IChemE Loss Prevention Bulletin 261: Piper Alpha, What have we learned?",
+            "url": "https://www.icheme.org/media/1237/lpb261_pg03.pdf"
+          },
+          {
+            "titulo": "Wikipedia: Piper Alpha",
+            "url": "https://en.wikipedia.org/wiki/Piper_Alpha"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As bombas de água de incêndio estavam em modo manual para proteger mergulhadores.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "The Chemical Engineer: Piper Alpha, The Disaster in Detail",
+            "url": "https://www.thechemicalengineer.com/features/piper-alpha-the-disaster-in-detail/"
+          },
+          {
+            "titulo": "IChemE Loss Prevention Bulletin 261: Piper Alpha, What have we learned?",
+            "url": "https://www.icheme.org/media/1237/lpb261_pg03.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A falta de proteção das tubulações de gás e a ruptura de linhas de gás agravaram muito o incêndio.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Piper Alpha",
+            "url": "https://en.wikipedia.org/wiki/Piper_Alpha"
+          },
+          {
+            "titulo": "LinkedIn (Rahman): Case study 27, Piper Alpha",
+            "url": "https://www.linkedin.com/pulse/case-study-27-piper-alpha-when-work-permit-failure-became-rahman-nb8pc"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

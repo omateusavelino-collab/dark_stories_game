@@ -1,0 +1,192 @@
+{
+  "id": "DS-F-0021",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Duas caixinhas",
+  "enigma": "Com uma gripe forte, uma mulher tomou, durante o dia, um xarope para sintomas de gripe e, à noite, comprimidos para dor de cabeça, sempre seguindo a dose escrita em cada caixa. Três dias depois, ficou com pele e olhos amarelados, enjoo e confusão mental, e foi internada com o fígado em falência. Ela não bebia, não tinha doença prévia e só tomava remédios comuns de farmácia.",
+  "solucao": "O xarope para gripe e os comprimidos para dor de cabeça tinham o mesmo princípio ativo, o paracetamol (acetaminofeno), que está em mais de 600 medicamentos. Cada caixa, sozinha, estava dentro da dose, mas somadas passaram do limite de 4.000 mg por dia (e muitos profissionais recomendam ficar abaixo de 3.000 mg). O excesso faz o fígado produzir uma substância tóxica em quantidade maior do que consegue eliminar, e essa substância destrói as células do fígado. Os sinais parecem os da própria gripe e podem demorar dias, por isso ela só percebeu quando o dano já era grave. A regra é ler o rótulo, somar os miligramas e não usar dois produtos com o mesmo princípio ativo.",
+  "solucao_resumo": "Dois remédios com paracetamol somaram uma dose acima do limite, e a substância tóxica gerada destruiu o fígado.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Os dois remédios continham o mesmo princípio ativo, o paracetamol."
+    },
+    {
+      "id": "f2",
+      "texto": "As doses somadas passaram do limite diário."
+    },
+    {
+      "id": "f3",
+      "texto": "O excesso faz o fígado produzir uma substância tóxica que o danifica."
+    },
+    {
+      "id": "f4",
+      "texto": "Os primeiros sinais parecem gripe e demoram dias."
+    }
+  ],
+  "dicas": [
+    "Cada remédio estava certo; o problema estava na soma.",
+    "Os dois remédios tinham um ingrediente em comum.",
+    "O fígado não deu conta do que foi tomado, e os sinais pareciam gripe."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Ela tomou algum remédio proibido ou de tarja preta?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela bebeu álcool em excesso?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Os dois remédios tinham algum ingrediente em comum?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Esse ingrediente é o paracetamol?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Cada remédio, isolado, seguiu a dose escrita na caixa?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Somando os dois, ela passou do limite diário?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O fígado foi o órgão atingido?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O excesso produz uma substância tóxica para o fígado?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Os primeiros sinais podem ser confundidos com os da gripe?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Os sinais apareceram em poucos minutos?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O xarope estava estragado ou contaminado?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela tinha alergia ao remédio?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ler o rótulo e somar os miligramas teria evitado o problema?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A gripe teve alguma participação na história?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A marca do xarope importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Pele amarelada e confusão sugerem hepatite ou excesso de bebida."
+  ],
+  "tags": [
+    "casa",
+    "tecnologia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em alertas da FDA e da Harvard Health sobre acetaminofeno (paracetamol) em remédios de gripe. Pessoa e cena inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Mais de 600 medicamentos, receitados e de venda livre, contêm acetaminofeno (paracetamol), inclusive muitos remédios para gripe e resfriado, e o limite máximo para adultos saudáveis é de 4.000 mg por dia somando todos os produtos.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FDA: Don't Overuse Acetaminophen",
+            "url": "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen"
+          },
+          {
+            "titulo": "Harvard Health: Acetaminophen safety, be cautious but not afraid",
+            "url": "https://www.health.harvard.edu/pain/acetaminophen-safety-be-cautious-but-not-afraid"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Muitos profissionais de saúde recomendam ficar abaixo de 3.000 mg por dia, e somar dois produtos com o mesmo princípio ativo pode causar overdose acidental.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Healthline: Mixing Cold and Flu Meds, Hidden Risks and Dangers",
+            "url": "https://www.healthline.com/health/drugs/combining-flu-and-cold-medications-risks"
+          },
+          {
+            "titulo": "Harvard Health: Acetaminophen safety, be cautious but not afraid",
+            "url": "https://www.health.harvard.edu/pain/acetaminophen-safety-be-cautious-but-not-afraid"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Em excesso, parte do acetaminofeno vira uma substância tóxica ao fígado, que pode levar a transplante ou morte.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Harvard Health: Acetaminophen safety, be cautious but not afraid",
+            "url": "https://www.health.harvard.edu/pain/acetaminophen-safety-be-cautious-but-not-afraid"
+          },
+          {
+            "titulo": "FDA: Health Bulletin, Use Caution with Pain Relievers (acetaminophen)",
+            "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/health-bulletin-use-caution-pain-relievers-acetaminophen"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os sinais de dano ao fígado podem ser parecidos com os da gripe e demorar dias para aparecer.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FDA: Don't Overuse Acetaminophen",
+            "url": "https://www.fda.gov/consumers/consumer-updates/dont-overuse-acetaminophen"
+          },
+          {
+            "titulo": "FDA: Health Bulletin, Use Caution with Pain Relievers (acetaminophen)",
+            "url": "https://www.fda.gov/drugs/safe-use-over-counter-pain-relievers-and-fever-reducers/health-bulletin-use-caution-pain-relievers-acetaminophen"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

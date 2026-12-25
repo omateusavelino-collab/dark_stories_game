@@ -1,0 +1,192 @@
+{
+  "id": "DS-F-0030",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Deixa ele dormir",
+  "enigma": "Numa festa, um rapaz bebeu muito e muito rápido e apagou no sofá. Os amigos riram, o deixaram deitado de barriga para cima e foram dormir, dizendo que 'passa com o sono'. De manhã, ele estava com a pele pálida e fria e não acordou. Ninguém o agrediu, ele não tinha nenhuma doença e não tomou nada além de bebida.",
+  "solucao": "Ele teve uma intoxicação alcoólica, a overdose de álcool. Com tanto álcool no sangue, as áreas do cérebro que controlam a respiração, os batimentos e a temperatura do corpo começam a falhar, e daí vêm a respiração lenta, a pele pálida e a temperatura muito baixa. A overdose também apaga o reflexo de vômito, que normalmente evita o engasgo, então quem apaga pode vomitar e se asfixiar. 'Dormir para passar' é um mito perigoso. O certo era chamar a emergência, não o deixar sozinho e mantê-lo sentado ou deitado de lado, com a cabeça virada.",
+  "solucao_resumo": "Foi uma overdose de álcool: respirar e engasgar ficaram sem proteção, e 'dormir para passar' não adianta.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Foi uma intoxicação alcoólica, a overdose de álcool."
+    },
+    {
+      "id": "f2",
+      "texto": "O excesso de álcool desliga funções do cérebro, como respiração, batimentos e temperatura."
+    },
+    {
+      "id": "f3",
+      "texto": "O reflexo de vômito falha e a pessoa pode se asfixiar."
+    },
+    {
+      "id": "f4",
+      "texto": "Dormir para passar não funciona: era preciso pedir ajuda médica e não deixá-lo sozinho."
+    }
+  ],
+  "dicas": [
+    "O que parecia um sono comum escondia algo grave.",
+    "O corpo dele perdeu proteções que funcionam sem a gente pensar.",
+    "Ninguém chamou ajuda, achando que o sono resolveria."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Alguém o agrediu?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ele tinha uma doença prévia que explicaria a morte?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A causa da morte foi o excesso de álcool?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Foi uma intoxicação alcoólica, também chamada de overdose de álcool?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O excesso de álcool afeta partes do cérebro que controlam funções vitais?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A respiração dele ficou mais lenta?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O reflexo que protege contra o engasgo ficou prejudicado?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Ele podia ter se asfixiado com o próprio vômito?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Dormir resolveria o problema?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Chamar a emergência seria a atitude certa?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Um banho frio teria ajudado?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Um café forte teria ajudado?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A rapidez com que ele bebeu importa para o risco?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "A quantidade foi o único fator que decide o risco?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O tipo de bebida importa para o enigma?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Pele fria e pálida pela manhã sugere frio da noite ou doença cardíaca."
+  ],
+  "tags": [
+    "cidade",
+    "casa"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em informações do NIAAA e da Mayo Clinic sobre intoxicação alcoólica. Rapaz e festa inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A overdose de álcool ocorre quando há tanto álcool no sangue que áreas do cérebro que controlam respiração, batimentos e temperatura começam a falhar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIAAA: Understanding the Dangers of Alcohol Overdose",
+            "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+          },
+          {
+            "titulo": "Mayo Clinic: Alcohol poisoning, symptoms and causes",
+            "url": "https://www.mayoclinic.org/diseases-conditions/alcohol-poisoning/symptoms-causes/syc-20354386"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os sinais incluem respiração lenta ou irregular, pele pálida, azulada ou fria, temperatura corporal muito baixa e dificuldade para ficar consciente.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIAAA: Understanding the Dangers of Alcohol Overdose",
+            "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+          },
+          {
+            "titulo": "Mayo Clinic: Alcohol poisoning, symptoms and causes",
+            "url": "https://www.mayoclinic.org/diseases-conditions/alcohol-poisoning/symptoms-causes/syc-20354386"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A overdose pode apagar o reflexo de vômito, que impede o engasgo, e a pessoa pode vomitar e se asfixiar.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NIAAA: Understanding the Dangers of Alcohol Overdose",
+            "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+          },
+          {
+            "titulo": "Mayo Clinic: Alcohol poisoning, symptoms and causes",
+            "url": "https://www.mayoclinic.org/diseases-conditions/alcohol-poisoning/symptoms-causes/syc-20354386"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Dormir para passar não funciona: quem apagou ou não acorda pode morrer, e a orientação é chamar a emergência, não deixar a pessoa sozinha e, se ela precisar deitar, virar a cabeça de lado.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Mayo Clinic: Alcohol poisoning, symptoms and causes",
+            "url": "https://www.mayoclinic.org/diseases-conditions/alcohol-poisoning/symptoms-causes/syc-20354386"
+          },
+          {
+            "titulo": "Mayo Clinic: Alcohol poisoning, diagnosis and treatment",
+            "url": "https://www.mayoclinic.org/diseases-conditions/alcohol-poisoning/diagnosis-treatment/drc-20354392"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

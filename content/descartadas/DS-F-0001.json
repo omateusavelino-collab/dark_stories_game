@@ -1,0 +1,103 @@
+{
+  "id": "DS-F-0001",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "A lanterna no penhasco",
+  "enigma": "Numa noite de tempestade, um homem pendurou uma lanterna acesa na beira de um penhasco. Horas depois, dezenas de pessoas morreram por causa dessa luz. Na manhã seguinte, ele acordou satisfeito e tomou café com calma.",
+  "solucao": "O homem era um saqueador de naufrágios. A costa abaixo do penhasco é cheia de rochas, e ele pendurava a lanterna onde um navio confundiria a luz com a de um porto seguro. O navio, guiado pela luz falsa, bateu nas rochas e afundou. Na manhã seguinte ele recolheu a carga que a maré trouxe para a praia, e era isso que o deixava satisfeito.",
+  "solucao_resumo": "Ele usou a lanterna como luz falsa para atrair um navio às rochas e saquear a carga.",
+  "dificuldade": {
+    "nota": 3,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 0,
+    "tempo_estimado_min": 8
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "As pessoas que morreram estavam em um navio."
+    },
+    {
+      "id": "f2",
+      "texto": "A luz foi colocada de propósito para enganar a tripulação."
+    },
+    {
+      "id": "f3",
+      "texto": "O homem lucrava com o naufrágio, saqueando a carga."
+    }
+  ],
+  "dicas": [
+    "Pense em quem precisa de luz numa noite de tempestade.",
+    "A lanterna estava no lugar errado de propósito.",
+    "A luz fingia ser algo que ela não era, e o homem lucrou com o que o mar trouxe."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O homem queria matar alguém em particular?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "As vítimas estavam em algum veículo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A lanterna estava ali por acaso?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Ele ganhou dinheiro com isso?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A tempestade ajudou o plano dele?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O homem era um policial?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "A tempestade parece ser a causa das mortes, mas só tornou o engano possível."
+  ],
+  "tags": [
+    "mar",
+    "historia",
+    "crime"
+  ],
+  "mecanismo": "engano_deliberado",
+  "aviso_conteudo": [
+    "morte",
+    "crime"
+  ],
+  "origem": {
+    "tipo": "folclore_reescrito",
+    "nota": "Prática histórica conhecida de saqueadores de naufrágios; texto escrito do zero para este projeto."
+  },
+  "status": "reprovado",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": "A premissa (luz falsa atrai navio) é lenda: a historiadora Cathryn Pearce não encontra caso provado; ninguém foi condenado pela lei de 1735/1753 sobre luzes falsas. O real era saquear a carga de navios que encalharam sozinhos.",
+    "afirmacoes": [
+      {
+        "texto": "Saqueadores atraíam navios com luz falsa.",
+        "resultado": "mito",
+        "fontes": [
+          {
+            "titulo": "Cornish Wrecking, 1700-1860: Reality and Popular Myth (Pearce, 2010)",
+            "url": "https://researchportal.port.ac.uk/en/publications/cornish-wrecking-1700-1860-reality-and-popular-myth/"
+          },
+          {
+            "titulo": "The Cornish wreckers: what's myth and what really happened",
+            "url": "https://cornishstuff.com/cornish-history/the-cornish-wreckers-whats-myth-and-what-really-happened/"
+          }
+        ]
+      }
+    ]
+  }
+}

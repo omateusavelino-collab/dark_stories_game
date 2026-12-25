@@ -1,0 +1,176 @@
+{
+  "id": "DS-F-0020",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Arroz de domingo",
+  "enigma": "Uma família fez uma panela grande de arroz no almoço de domingo, bem cozido e ainda fervendo. A panela ficou tampada sobre o fogão até a noite, quando esquentaram o arroz no micro-ondas até sair vapor e jantaram. Uma hora depois, todos tinham vômito forte. O arroz tinha cheiro e gosto normais, e o resto da refeição era de comida fresca.",
+  "solucao": "O arroz tem naturalmente esporos da bactéria Bacillus cereus, que sobrevivem ao cozimento. Quando o arroz esfria devagar e fica horas em temperatura ambiente, os esporos germinam, a bactéria se multiplica e produz uma toxina. Essa toxina, a cereulida, resiste ao calor: esquentar o arroz no micro-ondas matou as bactérias vivas, mas não a toxina já formada. Ela não muda cheiro nem gosto. O vômito vem em poucas horas. Para evitar, o arroz deve ser servido logo ou resfriado rápido, em porções pequenas, e guardado na geladeira em até cerca de uma hora.",
+  "solucao_resumo": "O arroz ficou horas fora da geladeira, a bactéria produziu uma toxina que resiste ao calor, e reaquecer não adiantou.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Os esporos de uma bactéria sobreviveram ao cozimento do arroz."
+    },
+    {
+      "id": "f2",
+      "texto": "O arroz ficou horas em temperatura ambiente."
+    },
+    {
+      "id": "f3",
+      "texto": "Nesse tempo a bactéria cresceu e produziu uma toxina."
+    },
+    {
+      "id": "f4",
+      "texto": "A toxina resiste ao calor, e reaquecer não a eliminou."
+    }
+  ],
+  "dicas": [
+    "O problema começou depois do cozimento, e não durante.",
+    "O arroz esperou o dia inteiro fora da geladeira.",
+    "A toxina que se formou nas horas de espera aguenta o micro-ondas."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O arroz estava cru ou mal cozido?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve contaminação por algum outro alimento da refeição?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Uma bactéria comum no solo, que forma esporos resistentes, teve papel?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Os esporos sobreviveram à fervura inicial?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O tempo em que o arroz ficou fora da geladeira foi importante?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O arroz ficou numa faixa de temperatura em que a bactéria cresce?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A bactéria produziu uma toxina enquanto o arroz esfriava?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Reaquecer até sair vapor destruiu a toxina?",
+      "resposta": "nao",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O cheiro do arroz denunciava o problema?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Guardar o arroz na geladeira logo depois de cozido teria evitado o problema?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O vômito foi causado por uma infecção que demora dias para aparecer?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A água usada no cozimento estava contaminada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O problema só acontece com arroz?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A marca do arroz importa para a história?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Vômito depois de um jantar sugere comida estragada ou mal cozida, mas o arroz estava bem cozido e quente."
+  ],
+  "tags": [
+    "comida",
+    "familia",
+    "casa"
+  ],
+  "mecanismo": "tempo_e_ordem",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em intoxicação por Bacillus cereus em arroz, descrita pela UW Medicine e por materiais de segurança de alimentos. Família e cena inventadas para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Os esporos de Bacillus cereus sobrevivem ao cozimento do arroz, e se o arroz fica em temperatura ambiente eles germinam, se multiplicam e produzem toxina.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "UW Medicine Right as Rain: How Bacillus cereus Can Make You Sick from Reheated Rice",
+            "url": "https://rightasrain.uwmedicine.org/body/food/leftover-rice-bacillus-cereus-food-poisoning"
+          },
+          {
+            "titulo": "123 Food Science: The Rice Reheating Problem, Bacillus cereus Explained",
+            "url": "https://www.123foodscience.com/food-safety/reheating-rice/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A toxina emética (cereulida) é termoestável, e esquentar o arroz mata as bactérias vivas, mas não a toxina já formada.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "UW Medicine Right as Rain: How Bacillus cereus Can Make You Sick from Reheated Rice",
+            "url": "https://rightasrain.uwmedicine.org/body/food/leftover-rice-bacillus-cereus-food-poisoning"
+          },
+          {
+            "titulo": "ASC Food Safety: Reheating Rice and Bacillus cereus, Why Cereulide Survives",
+            "url": "https://ascfoodsafety.com/bacillus-cereus-cereulide-reheating-rice/"
+          },
+          {
+            "titulo": "123 Food Science: The Rice Reheating Problem, Bacillus cereus Explained",
+            "url": "https://www.123foodscience.com/food-safety/reheating-rice/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os sintomas, principalmente vômito, aparecem em poucas horas, e a toxina não muda o cheiro nem o gosto do arroz.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ASC Food Safety: Reheating Rice and Bacillus cereus, Why Cereulide Survives",
+            "url": "https://ascfoodsafety.com/bacillus-cereus-cereulide-reheating-rice/"
+          },
+          {
+            "titulo": "123 Food Science: The Rice Reheating Problem, Bacillus cereus Explained",
+            "url": "https://www.123foodscience.com/food-safety/reheating-rice/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

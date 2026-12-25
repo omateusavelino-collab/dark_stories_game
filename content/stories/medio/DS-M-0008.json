@@ -1,0 +1,222 @@
+{
+  "id": "DS-M-0008",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "As pintoras do relógio",
+  "enigma": "Nos anos 1920, jovens operárias de uma fábrica de relógios, orgulhosas do trabalho que parecia limpo e prestigioso, começaram a perder dentes e a sofrer dores no maxilar, anemia e fraturas. Algumas morreram. Elas diziam que o material que usavam era inofensivo e que só faziam uma coisa para melhorar o acabamento da pintura. Os processos que moveram mudaram as leis do trabalho.",
+  "solucao": "As operárias pintavam mostradores de relógio com uma tinta que brilhava no escuro, feita de rádio. Para dar um traço fino, passavam a ponta do pincel pelos lábios, e assim engoliam um pouco de rádio a cada pincelada. Tinham ouvido que a tinta era inofensiva. O rádio se comporta como o cálcio e se acumula nos ossos, onde a radiação destrói o tecido: daí a necrose da mandíbula, a perda dos dentes, a anemia, as fraturas e os cânceres. Muitas adoeceram e morreram. Os processos que elas moveram contra a empresa mudaram as leis de segurança do trabalho e o manuseio de substâncias radioativas.",
+  "solucao_resumo": "Elas afinavam pincéis com tinta de rádio nos lábios; o rádio foi para os ossos, e os processos mudaram as leis do trabalho.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 16
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Elas pintavam mostradores com tinta luminosa feita de rádio."
+    },
+    {
+      "id": "f2",
+      "texto": "Elas afinavam o pincel com os lábios."
+    },
+    {
+      "id": "f3",
+      "texto": "O rádio se acumula nos ossos como o cálcio e os destrói."
+    },
+    {
+      "id": "f4",
+      "texto": "Disseram a elas que era inofensivo, e os processos mudaram as leis."
+    }
+  ],
+  "dicas": [
+    "O que elas faziam para o acabamento levava um material à boca.",
+    "O material que brilhava no escuro era muito mais perigoso do que parecia.",
+    "O corpo trata esse material como se fosse um mineral dos ossos."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Elas se contagiaram umas das outras?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O material usado no trabalho brilhava no escuro?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Era uma tinta feita com um elemento radioativo?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O contato direto com a pele foi o principal modo de intoxicação?",
+      "resposta": "nao",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Elas colocavam o pincel na boca?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Esse hábito levava o material para dentro do corpo?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O material se acumulou nos ossos delas?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O corpo confundiu o material com cálcio?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A empresa disse a elas que o material era seguro?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Os processos das operárias mudaram leis do trabalho?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A doença foi causada por um vírus?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Era um trabalho mal pago e desprestigiado?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A necrose da mandíbula faz parte do quadro?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Só as operárias que pintavam correram risco?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O ano exato do primeiro caso é necessário para resolver?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Dentes caindo e dores no maxilar sugerem doença contagiosa ou má higiene.",
+    "Um trabalho limpo e bem visto sugere que não havia risco."
+  ],
+  "tags": [
+    "historia",
+    "trabalho"
+  ],
+  "mecanismo": "engano_deliberado",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no caso real das 'Radium Girls' (EUA, década de 1920), documentado por Wikipedia, ORAU, HowStuffWorks, EBSCO e outros. Não usa nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Operárias pintavam mostradores de relógio com tinta luminosa feita de rádio e eram instruídas a afinar os pincéis com os lábios.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Radium Girls",
+            "url": "https://en.wikipedia.org/wiki/Radium_Girls"
+          },
+          {
+            "titulo": "ORAU: Radium Girls, the health scandal of radium dial painters in the 1920s and 1930s",
+            "url": "https://orau.org/blog/history/radium-girls-the-health-scandal-of-radium-dial-painters-in-the-1920s-and-1930s.html"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Radium Girls",
+            "url": "https://www.ebsco.com/research-starters/womens-studies-and-feminism/radium-girls/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Elas ouviram que a tinta era inofensiva.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Radium Girls",
+            "url": "https://en.wikipedia.org/wiki/Radium_Girls"
+          },
+          {
+            "titulo": "ORAU: Radium Girls, the health scandal of radium dial painters in the 1920s and 1930s",
+            "url": "https://orau.org/blog/history/radium-girls-the-health-scandal-of-radium-dial-painters-in-the-1920s-and-1930s.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O rádio se comporta como o cálcio e se acumula nos ossos, e a radiação destrói o osso, causando necrose da mandíbula ('radium jaw'), anemia e câncer.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Radium jaw",
+            "url": "https://en.wikipedia.org/wiki/Radium_jaw"
+          },
+          {
+            "titulo": "HowStuffWorks: The Radium Girls' Dark Story",
+            "url": "https://history.howstuffworks.com/historical-events/radium-girls.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Muitas operárias ficaram gravemente doentes ou morreram, perderam os dentes e sofreram fraturas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "ORAU: Radium Girls, the health scandal of radium dial painters in the 1920s and 1930s",
+            "url": "https://orau.org/blog/history/radium-girls-the-health-scandal-of-radium-dial-painters-in-the-1920s-and-1930s.html"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Radium Girls",
+            "url": "https://www.ebsco.com/research-starters/womens-studies-and-feminism/radium-girls/"
+          },
+          {
+            "titulo": "HowStuffWorks: The Radium Girls' Dark Story",
+            "url": "https://history.howstuffworks.com/historical-events/radium-girls.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Processos judiciais das operárias levaram a mudanças nas leis de segurança do trabalho e no manuseio de substâncias radioativas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia: Radium Girls",
+            "url": "https://en.wikipedia.org/wiki/Radium_Girls"
+          },
+          {
+            "titulo": "EBSCO Research Starters: Radium Girls",
+            "url": "https://www.ebsco.com/research-starters/womens-studies-and-feminism/radium-girls/"
+          },
+          {
+            "titulo": "HowStuffWorks: The Radium Girls' Dark Story",
+            "url": "https://history.howstuffworks.com/historical-events/radium-girls.htm"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

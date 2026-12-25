@@ -1,0 +1,171 @@
+{
+  "id": "DS-F-0001",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Noite sem luz",
+  "enigma": "Numa noite de tempestade, a energia de um bairro inteiro acabou. Uma família jantou à luz de lanterna, conversou um pouco e foi dormir tranquila. De manhã, nenhum deles acordou. Não houve incêndio, arrombamento nem briga, e a casa não tinha nenhum cheiro estranho.",
+  "solucao": "A tempestade derrubou a energia do bairro. Para manter luzes e geladeira funcionando, a família ligou um gerador portátil a gasolina dentro da garagem, que era colada à casa, com a porta entreaberta. O motor do gerador produz monóxido de carbono, um gás sem cor e sem cheiro que atravessou a casa durante a noite. Como todos dormiam, ninguém percebeu o perigo a tempo, porque o gás age sem aviso. Por isso não havia fogo, invasão nem cheiro suspeito.",
+  "solucao_resumo": "Um gerador ligado na garagem encheu a casa de monóxido de carbono enquanto a família dormia.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Sem energia, a família passou a usar um aparelho que queima combustível."
+    },
+    {
+      "id": "f2",
+      "texto": "O aparelho estava na garagem colada à casa, e não ao ar livre, longe dela."
+    },
+    {
+      "id": "f3",
+      "texto": "Ele soltava um gás sem cor e sem cheiro que é mortal."
+    },
+    {
+      "id": "f4",
+      "texto": "A família dormia e não percebeu o gás chegando."
+    }
+  ],
+  "dicas": [
+    "Pense no que a falta de luz levou a família a fazer.",
+    "O aparelho que ajudou a família durante a noite estava no lugar errado.",
+    "O que saiu do escapamento dele entrou na casa sem cheiro e sem cor."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Houve incêndio na casa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Alguém invadiu a casa durante a noite?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A família usou algum aparelho para substituir a energia que faltou?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Esse aparelho queimava algum tipo de combustível?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O aparelho estava dentro de casa ou na garagem ligada à casa?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O aparelho soltava um gás que ninguém consegue ver nem cheirar?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Eles estavam dormindo quando o gás chegou até eles?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Eles perceberam o perigo e tentaram sair da casa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A tempestade matou a família diretamente, com raio, árvore caída ou enchente?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Alguma vela acesa causou as mortes?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A comida do jantar fez mal a eles?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A tempestade teve alguma participação nas mortes?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "A marca do aparelho importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "Os vizinhos de outras casas sofreram a mesma tragédia?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Tempestade, velas e escuridão sugerem raio, enchente ou incêndio, mas a causa foi outra."
+  ],
+  "tags": [
+    "casa",
+    "familia",
+    "tecnologia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em um risco real e muito documentado de segurança doméstica (geradores e monóxido de carbono). Texto, personagens e cena escritos do zero para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Geradores portáteis usados em garagem ou perto de portas e janelas produzem monóxido de carbono que pode matar em minutos, mesmo com portas e janelas abertas.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CPSC: Generators and Engine-Driven Tools",
+            "url": "https://www.cpsc.gov/Safety-Education/Safety-Guides/Carbon-Monoxide-Home/Generators-and-Engine-Driven-Tools"
+          },
+          {
+            "titulo": "CDC: When the power goes out, keep your generator outside (PDF)",
+            "url": "https://www.cdc.gov/carbon-monoxide/media/pdfs/Generators_1.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O monóxido de carbono é um gás incolor e inodoro que pode matar sem aviso.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CDC: Carbon Monoxide (CO) Poisoning Basics",
+            "url": "https://www.cdc.gov/carbon-monoxide/about/index.html"
+          },
+          {
+            "titulo": "CPSC: Carbon Monoxide Information Center",
+            "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Quedas de energia em tempestades levam ao uso de geradores, e o acúmulo de monóxido de carbono dentro de casa envenena quem está lá.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "CDC: Prevent Carbon Monoxide Poisoning (desastres naturais)",
+            "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/prevent-carbon-monoxide-poisoning.html"
+          },
+          {
+            "titulo": "CPSC: Carbon Monoxide Information Center",
+            "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

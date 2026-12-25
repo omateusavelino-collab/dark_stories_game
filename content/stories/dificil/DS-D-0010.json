@@ -1,0 +1,277 @@
+{
+  "id": "DS-D-0010",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "A primeira refeição",
+  "enigma": "Depois de muitos dias presa sem comida em um lugar fechado, uma mulher foi resgatada magra e fraca, mas consciente e lúcida. Foi levada ao hospital, onde recebeu uma alimentação intensa, e todos celebraram. Dois dias depois, o coração dela começou a falhar e ela teve convulsões. Os exames não mostraram infecção, ferimento nem veneno. Quem a tratou disse que o que a ameaçou foi justamente a ajuda que recebeu.",
+  "solucao": "Ela teve a síndrome de realimentação. Depois de muitos dias de fome, o corpo dela tinha mudado o metabolismo, passando a queimar gordura e músculo, e os estoques de fosfato, potássio, magnésio e tiamina estavam esgotados, embora os exames de sangue pudessem parecer normais. Quando ela recebeu comida em quantidade, principalmente carboidrato, o corpo liberou insulina, que fez as células puxarem o pouco de fosfato, potássio e magnésio que restava. Com isso, o coração, a respiração e o cérebro passaram a falhar, e vieram arritmia e convulsões, que podem levar à morte. A prevenção é realimentar devagar, com suplementação de vitaminas e minerais e monitoramento atento.",
+  "solucao_resumo": "Depois de dias sem comer, a comida abundante fez a insulina puxar minerais que já faltavam, e o coração e o cérebro falharam.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 3,
+    "tempo_estimado_min": 28
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Ela tinha ficado muitos dias sem comer."
+    },
+    {
+      "id": "f2",
+      "texto": "O corpo dela tinha se adaptado à fome, e os estoques de minerais e tiamina estavam esgotados."
+    },
+    {
+      "id": "f3",
+      "texto": "A comida, sobretudo carboidrato, liberou insulina, que puxou fosfato, potássio e magnésio para dentro das células."
+    },
+    {
+      "id": "f4",
+      "texto": "A falta desses minerais atingiu coração, respiração e cérebro."
+    },
+    {
+      "id": "f5",
+      "texto": "Era evitável: realimentar devagar, com suplementos e monitoramento."
+    }
+  ],
+  "dicas": [
+    "O que a ameaçou não foi a fome em si.",
+    "A ajuda foi dada de forma rápida demais para um corpo adaptado à falta.",
+    "O que faltava no sangue eram minerais, e não calorias."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Ela foi envenenada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela tinha uma infecção?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Ela ficou muitos dias sem comer?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O corpo dela se adaptou à fome?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Os estoques de alguns minerais estavam esgotados?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A comida que recebeu foi a causa do problema?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A comida liberou um hormônio que mudou o equilíbrio dos minerais nas células?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O hormônio era a insulina?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "O coração foi afetado?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O cérebro também foi afetado?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Comer devagar, com suplementos, teria evitado o problema?",
+      "resposta": "sim",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Os exames de sangue sempre mostram o risco antes da refeição?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O problema apareceu poucos dias depois de ela voltar a comer?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Esse risco existe para qualquer pessoa que comeu demais num almoço?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A comida servida estava estragada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Esse quadro pode acontecer com quem tem anorexia ou alcoolismo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O hospital cometeu um erro de medicação comum?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O local onde ela ficou presa importa?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um resgatado lúcido que piora sugere infecção ou ferimento escondido.",
+    "Convulsões sugerem veneno ou intoxicação por algo que ela comeu.",
+    "A comida ser a causa soa ao contrário do que se espera."
+  ],
+  "tags": [
+    "comida",
+    "viagem"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "morte",
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada na síndrome de realimentação, descrita pela Cleveland Clinic, pela Wikipedia, pela EMCrit e por artigos em PMC. Caso e pessoa inventados para este projeto."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "A síndrome de realimentação é um distúrbio metabólico que ocorre quando uma pessoa desnutrida volta a ser alimentada, e pode afetar músculos, pulmões, coração e cérebro.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Cleveland Clinic: Refeeding Syndrome",
+            "url": "https://my.clevelandclinic.org/health/diseases/23228-refeeding-syndrome"
+          },
+          {
+            "titulo": "Wikipedia: Refeeding syndrome",
+            "url": "https://en.wikipedia.org/wiki/Refeeding_syndrome"
+          },
+          {
+            "titulo": "De Silva e Nightingale (2020, PMC): Refeeding syndrome, physiological background and practical management",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7447285/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Na fome, o corpo muda o metabolismo e passa a queimar gordura e músculo, e os estoques de fosfato, potássio, magnésio e tiamina se esgotam.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Cleveland Clinic: Refeeding Syndrome",
+            "url": "https://my.clevelandclinic.org/health/diseases/23228-refeeding-syndrome"
+          },
+          {
+            "titulo": "Wikipedia: Refeeding syndrome",
+            "url": "https://en.wikipedia.org/wiki/Refeeding_syndrome"
+          },
+          {
+            "titulo": "EMCrit: Refeeding Syndrome",
+            "url": "https://emcrit.org/ibcc/refeeding/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Ao voltar a comer, o carboidrato libera insulina, que faz as células puxarem fosfato, potássio e magnésio, que já estão em falta.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "NHS (Bristol): Clinical Guideline, Refeeding Syndrome",
+            "url": "https://www.uhbw.nhs.uk/assets/1/23-639_refeedingsyndromeguideline-4_redacted.pdf"
+          },
+          {
+            "titulo": "EMCrit: Refeeding Syndrome",
+            "url": "https://emcrit.org/ibcc/refeeding/"
+          },
+          {
+            "titulo": "De Silva e Nightingale (2020, PMC): Refeeding syndrome, physiological background and practical management",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7447285/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O resultado pode ser arritmia cardíaca, fraqueza respiratória, convulsões, coma e morte.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Cleveland Clinic: Refeeding Syndrome",
+            "url": "https://my.clevelandclinic.org/health/diseases/23228-refeeding-syndrome"
+          },
+          {
+            "titulo": "Wikipedia: Refeeding syndrome",
+            "url": "https://en.wikipedia.org/wiki/Refeeding_syndrome"
+          },
+          {
+            "titulo": "NHS (Bristol): Clinical Guideline, Refeeding Syndrome",
+            "url": "https://www.uhbw.nhs.uk/assets/1/23-639_refeedingsyndromeguideline-4_redacted.pdf"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os sintomas costumam aparecer em poucos dias após reiniciar a alimentação (em geral até cerca de 4 dias).",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "EMCrit: Refeeding Syndrome",
+            "url": "https://emcrit.org/ibcc/refeeding/"
+          },
+          {
+            "titulo": "Wikipedia: Refeeding syndrome",
+            "url": "https://en.wikipedia.org/wiki/Refeeding_syndrome"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Entre os fatores de risco estão jejum de mais de 5 a 7 dias, perda de peso importante, anorexia, alcoolismo e má absorção.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Cleveland Clinic: Refeeding Syndrome",
+            "url": "https://my.clevelandclinic.org/health/diseases/23228-refeeding-syndrome"
+          },
+          {
+            "titulo": "EMCrit: Refeeding Syndrome",
+            "url": "https://emcrit.org/ibcc/refeeding/"
+          },
+          {
+            "titulo": "Wikipedia: Refeeding syndrome",
+            "url": "https://en.wikipedia.org/wiki/Refeeding_syndrome"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A prevenção é realimentar devagar, com suplementação de vitaminas e eletrólitos e monitoramento.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "De Silva e Nightingale (2020, PMC): Refeeding syndrome, physiological background and practical management",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7447285/"
+          },
+          {
+            "titulo": "EMCrit: Refeeding Syndrome",
+            "url": "https://emcrit.org/ibcc/refeeding/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

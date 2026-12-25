@@ -1,0 +1,274 @@
+{
+  "id": "DS-D-0019",
+  "idioma": "pt-BR",
+  "nivel": "dificil",
+  "titulo": "Uma tira de metal",
+  "enigma": "Numa tarde de verão, em 2000, o avião de passageiros mais rápido do mundo decolou de Paris com tudo normal. Poucos segundos depois da velocidade de decisão, depois de o avião já não poder parar, algo pequeno ficou no caminho de um pneu. Um minuto e meio depois do início da corrida, o avião estava no chão, sobre um hotel. Tudo começou com algo que nem era dele.",
+  "solucao": "Uma pequena tira de metal que caíra de um DC-10 que decolara cinco minutos antes estava na pista. O pneu esquerdo do Concorde a atingiu depois da velocidade de decisão e estourou, lançando destroços contra a parte de baixo do avião. O maior pedaço de borracha provocou um surto de pressão no tanque de combustível número 5, que se rompeu, e o combustível vazou e se incendiou quase de imediato. O avião decolou, subiu a cerca de 200 pés, mas não conseguiu acelerar nem subir, o motor 2 foi desligado e o 1 falhou depois. O avião estolou e caiu sobre um hotel cerca de 90 segundos depois do início da corrida, matando 109 a bordo e 4 em terra. A sequência foi apontada pelo BEA, e o mecanismo exato foi objeto de comentários do Reino Unido.",
+  "solucao_resumo": "Uma tira de metal perdida por outro avião estourou um pneu, a pressão rompeu o tanque, o combustível pegou fogo e o Concorde não conseguiu subir.",
+  "dificuldade": {
+    "nota": 9,
+    "saltos": 5,
+    "pistas_falsas": 3,
+    "conhecimento_externo": 2,
+    "tempo_estimado_min": 28
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O avião decolava de Paris, e o acidente ocorreu pouco depois da velocidade de decisão."
+    },
+    {
+      "id": "f2",
+      "texto": "Um pneu atingiu uma peça de metal caída de outro avião."
+    },
+    {
+      "id": "f3",
+      "texto": "Os destroços do pneu geraram um surto de pressão no tanque de combustível."
+    },
+    {
+      "id": "f4",
+      "texto": "O tanque se rompeu, e o combustível vazou e pegou fogo."
+    },
+    {
+      "id": "f5",
+      "texto": "O avião não conseguiu subir nem acelerar, os motores falharam e ele caiu sobre um hotel."
+    },
+    {
+      "id": "f6",
+      "texto": "O BEA apontou a sequência pneu, tanque e fogo, e o mecanismo exato foi debatido."
+    }
+  ],
+  "dicas": [
+    "O que estava no caminho não pertencia ao avião.",
+    "O dano não veio do pneu em si, mas da pressão que ele provocou.",
+    "Quando o avião já não podia parar, nada mais podia ser feito."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "O avião tinha um problema técnico antes de decolar?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O acidente ocorreu depois da velocidade de decisão?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O avião decolou de Paris?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um pneu atingiu um objeto na pista?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "O objeto veio de outro avião?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Destroços do pneu atingiram a parte de baixo do avião?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Isso gerou um surto de pressão num tanque de combustível?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O tanque se rompeu?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "O combustível pegou fogo?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O avião conseguiu subir e acelerar normalmente?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "O avião caiu sobre um hotel?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O BEA identificou a sequência pneu, tanque e fogo?",
+      "resposta": "sim",
+      "revela": "f6"
+    },
+    {
+      "pergunta": "O mecanismo exato da ruptura foi debatido?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve um ataque ou uma bomba?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Houve mortes em terra?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Os pilotos desligaram um motor em chamas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O avião foi o único a ter pneus estourados?",
+      "resposta": "parcial"
+    },
+    {
+      "pergunta": "O nome do aeroporto de destino é necessário para resolver?",
+      "resposta": "irrelevante"
+    }
+  ],
+  "pistas_falsas": [
+    "Um avião que cai logo após decolar sugere erro de pilotagem.",
+    "Fogo numa asa sugere falha de motor.",
+    "Uma peça no chão sugere que a pista foi mal inspecionada, mas ela tinha caído minutos antes."
+  ],
+  "tags": [
+    "viagem",
+    "tecnologia",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no acidente real do Concorde da Air France (voo 4590, 25 de julho de 2000), descrito pelo BEA, pela FAA, pelo AirlineIncidents.com e pelo Aviation Risk Lab. Sem nomes."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 25 de julho de 2000, um Concorde da Air France caiu em Gonesse, perto de Paris, pouco depois de decolar, e morreram 100 passageiros, 9 tripulantes e 4 pessoas em terra.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "BEA: Acidente do Concorde F-BTSC em Gonesse",
+            "url": "https://bea.aero/en/investigation-reports/notified-events/detail/accident-to-the-concorde-registered-f-btsc-operated-by-air-france-occured-on-07-25-00-at-gonesse"
+          },
+          {
+            "titulo": "FAA Lessons Learned: Concorde (Air France 4590)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/F-BTSC"
+          },
+          {
+            "titulo": "AirlineIncidents.com: Air France Concorde Flight 4590 crash, final report",
+            "url": "https://airlineincidents.com/incidents/air-france-4590-2000/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Depois da velocidade de decisão, um pneu do trem de pouso esquerdo atingiu uma pequena peça de chapa metálica que tinha caído de um DC-10 que decolara cinco minutos antes.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Concorde (Air France 4590)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/F-BTSC"
+          },
+          {
+            "titulo": "Aviation Risk Lab: Concorde AF Flight 4590",
+            "url": "https://aviationrisklab.com/concorde-4590/"
+          },
+          {
+            "titulo": "AirlineIncidents.com: Air France Concorde Flight 4590 crash, final report",
+            "url": "https://airlineincidents.com/incidents/air-france-4590-2000/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O pneu estourou e lançou destroços contra a parte de baixo do avião, e o maior pedaço de borracha gerou um surto de pressão no tanque de combustível número 5.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Concorde (Air France 4590)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/F-BTSC"
+          },
+          {
+            "titulo": "Aviation Risk Lab: Concorde AF Flight 4590",
+            "url": "https://aviationrisklab.com/concorde-4590/"
+          },
+          {
+            "titulo": "AirlineIncidents.com: Air France Concorde Flight 4590 crash, final report",
+            "url": "https://airlineincidents.com/incidents/air-france-4590-2000/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "As superfícies do tanque se romperam, houve um grande vazamento de combustível, e ele se incendiou quase de imediato.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Concorde (Air France 4590)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/F-BTSC"
+          },
+          {
+            "titulo": "AirlineIncidents.com: Air France Concorde Flight 4590 crash, final report",
+            "url": "https://airlineincidents.com/incidents/air-france-4590-2000/"
+          },
+          {
+            "titulo": "Aviation Risk Lab: Concorde AF Flight 4590",
+            "url": "https://aviationrisklab.com/concorde-4590/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O avião continuou a decolagem, subiu a cerca de 200 pés, mas não conseguiu acelerar nem subir, o motor 2 foi desligado, e o motor 1 também falhou em seguida.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Concorde (Air France 4590)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/F-BTSC"
+          },
+          {
+            "titulo": "Aviation Risk Lab: Concorde AF Flight 4590",
+            "url": "https://aviationrisklab.com/concorde-4590/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O avião estolou e caiu sobre um hotel cerca de 90 segundos depois do início da corrida de decolagem.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "FAA Lessons Learned: Concorde (Air France 4590)",
+            "url": "https://www.faa.gov/lessons_learned/transport_airplane/accidents/F-BTSC"
+          },
+          {
+            "titulo": "Aviation Risk Lab: Concorde AF Flight 4590",
+            "url": "https://aviationrisklab.com/concorde-4590/"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O BEA identificou a destruição do pneu, a ruptura do tanque e a ignição como a sequência das causas, e o mecanismo exato da ruptura foi objeto de comentários formais do Reino Unido.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "AirlineIncidents.com: Air France Concorde Flight 4590 crash, final report",
+            "url": "https://airlineincidents.com/incidents/air-france-4590-2000/"
+          },
+          {
+            "titulo": "BEA: Acidente do Concorde F-BTSC em Gonesse",
+            "url": "https://bea.aero/en/investigation-reports/notified-events/detail/accident-to-the-concorde-registered-f-btsc-operated-by-air-france-occured-on-07-25-00-at-gonesse"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

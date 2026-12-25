@@ -1,0 +1,188 @@
+{
+  "id": "DS-F-0014",
+  "idioma": "pt-BR",
+  "nivel": "facil",
+  "titulo": "Panela lenta",
+  "enigma": "Oito amigos comeram um chili que cozinhou o dia inteiro numa panela elétrica de cozimento lento, em temperatura baixa e com tampa. A carne e o arroz estavam ótimos. Poucas horas depois, todos tinham vômito forte e diarreia. Nada mais tinha sido servido, e em poucas horas todos melhoraram.",
+  "solucao": "O chili levava feijão vermelho seco que foi direto para a panela, sem ferver antes. O feijão vermelho cru contém fito-hemaglutinina, uma toxina que só é destruída fervendo a 100 °C por pelo menos 10 minutos. A panela de cozimento lento em baixa chega a cerca de 75 °C (167 °F), e por isso o feijão ficou macio, mas a toxina continuou lá. Bastam poucos grãos para causar vômito e diarreia, e o mal-estar costuma passar em 3 a 4 horas.",
+  "solucao_resumo": "O feijão vermelho foi cru para a panela lenta, que não chega à temperatura que destrói a toxina.",
+  "dificuldade": {
+    "nota": 4,
+    "saltos": 2,
+    "pistas_falsas": 1,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 10
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "O feijão vermelho foi para a panela sem ser fervido antes."
+    },
+    {
+      "id": "f2",
+      "texto": "O feijão cru tem uma toxina, a fito-hemaglutinina."
+    },
+    {
+      "id": "f3",
+      "texto": "A panela lenta não chega à temperatura que a destrói."
+    },
+    {
+      "id": "f4",
+      "texto": "Poucos grãos bastam, e a recuperação costuma ser rápida."
+    }
+  ],
+  "dicas": [
+    "O problema estava num ingrediente, e a carne e o arroz estavam bons.",
+    "A panela mantinha o prato morno, mas não quente o bastante.",
+    "Um feijão cru tem uma toxina que só uma fervura forte destrói."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "A carne do chili estava estragada?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O feijão do chili era vermelho e seco?",
+      "resposta": "sim",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "Ele foi fervido antes de ir para a panela?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "O feijão cru contém uma toxina própria?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "A panela de cozimento lento atingiu a temperatura necessária para destruí-la?",
+      "resposta": "nao",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "A toxina só é destruída numa fervura forte?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "Poucos grãos mal cozidos bastam para causar o mal-estar?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Todos melhoraram em poucas horas?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "Uma bactéria contaminou o chili?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Alguém colocou algo de propósito no prato?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O arroz foi servido estragado?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A marca da panela importa para a história?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "O feijão de lata teria causado o mesmo problema?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A quantidade de feijão influenciou na intensidade dos sintomas?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Muitas pessoas passando mal ao mesmo tempo sugerem bactéria na carne ou comida estragada."
+  ],
+  "tags": [
+    "comida",
+    "casa",
+    "familia"
+  ],
+  "mecanismo": "suposicao_falsa",
+  "aviso_conteudo": [
+    "doenca"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada em alertas das extensões universitárias de Illinois e Kansas State sobre feijão vermelho e panela de cozimento lento. Grupo e cena inventados."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "O feijão vermelho cru contém fito-hemaglutinina (PHA), lectina tóxica, e poucos grãos mal cozidos bastam para provocar náusea, dor abdominal, vômito e diarreia.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Illinois Extension: Kidney Beans and Slow Cookers",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2024-02-29-kidney-beans-and-slow-cookers"
+          },
+          {
+            "titulo": "K-State Extension: Do Not Cook Dry Beans in Your Slow Cooker",
+            "url": "https://www.johnson.k-state.edu/programs/health-food-safety/newsletter-articles/agents-articles/do-not-cook-dry-beans-in-slow-cooker.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A toxina só é destruída fervendo a 100 °C (212 °F) por pelo menos 10 minutos, depois de deixar de molho e descartar a água.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Illinois Extension: Kidney Beans and Slow Cookers",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2024-02-29-kidney-beans-and-slow-cookers"
+          },
+          {
+            "titulo": "K-State Extension: Do Not Cook Dry Beans in Your Slow Cooker",
+            "url": "https://www.johnson.k-state.edu/programs/health-food-safety/newsletter-articles/agents-articles/do-not-cook-dry-beans-in-slow-cooker.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Panelas de cozimento lento costumam atingir apenas cerca de 75 °C (167 °F) e não destroem a toxina, podendo até aumentar a toxicidade.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Illinois Extension: Kidney Beans and Slow Cookers",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2024-02-29-kidney-beans-and-slow-cookers"
+          },
+          {
+            "titulo": "K-State Extension: Do Not Cook Dry Beans in Your Slow Cooker",
+            "url": "https://www.johnson.k-state.edu/programs/health-food-safety/newsletter-articles/agents-articles/do-not-cook-dry-beans-in-slow-cooker.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Os sintomas começam em poucas horas e, em geral, passam em 3 a 4 horas, embora haja casos de internação.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Illinois Extension: Kidney Beans and Slow Cookers",
+            "url": "https://extension.illinois.edu/blogs/live-well-eat-well/2024-02-29-kidney-beans-and-slow-cookers"
+          },
+          {
+            "titulo": "K-State Extension: Do Not Cook Dry Beans in Your Slow Cooker",
+            "url": "https://www.johnson.k-state.edu/programs/health-food-safety/newsletter-articles/agents-articles/do-not-cook-dry-beans-in-slow-cooker.html"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}

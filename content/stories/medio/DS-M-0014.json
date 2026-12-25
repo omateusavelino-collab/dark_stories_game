@@ -1,0 +1,241 @@
+{
+  "id": "DS-M-0014",
+  "idioma": "pt-BR",
+  "nivel": "medio",
+  "titulo": "Duas milhas por hora",
+  "enigma": "Numa manhã de dezembro de 1917, dois navios se tocaram devagar, quase parados, num estreito de um porto movimentado. Pelo choque, nenhum casco se abriu. Um deles começou a queimar, e a fumaça atraiu uma multidão de curiosos, de crianças a soldados, que subiu em pontes e cais para ver o espetáculo. Cerca de vinte minutos depois, uma parte da cidade deixou de existir, e quase duas mil pessoas morreram. Quase ninguém no porto sabia o que o navio em chamas levava.",
+  "solucao": "O Mont-Blanc era um navio francês levando explosivos para a Primeira Guerra, além de barris de benzol no convés. Na colisão, a quase um nó, barris de benzol no convés se danificaram e os vapores se acenderam com faíscas. O navio não exibia a bandeira vermelha de carga perigosa e poucos sabiam o que havia dentro, então os curiosos se aproximaram para olhar o incêndio em vez de fugir. Cerca de vinte minutos depois, o navio explodiu e o tsunami e a onda de choque derrubaram mais de 1.600 prédios. Pelo menos 1.782 pessoas morreram e cerca de 9.000 ficaram feridas. Foi a maior explosão provocada pelo homem até então.",
+  "solucao_resumo": "Uma colisão lenta incendiou barris de benzol num navio de explosivos sem bandeira de aviso, e os curiosos que olhavam morreram na explosão.",
+  "dificuldade": {
+    "nota": 6,
+    "saltos": 3,
+    "pistas_falsas": 2,
+    "conhecimento_externo": 1,
+    "tempo_estimado_min": 17
+  },
+  "fatos_chave": [
+    {
+      "id": "f1",
+      "texto": "Os navios colidiram em baixa velocidade num estreito do porto."
+    },
+    {
+      "id": "f2",
+      "texto": "O choque danificou barris de combustível no convés, e as faíscas iniciaram um incêndio."
+    },
+    {
+      "id": "f3",
+      "texto": "O navio em chamas levava explosivos, e poucos sabiam disso."
+    },
+    {
+      "id": "f4",
+      "texto": "Multidões se aproximaram para ver o incêndio em vez de fugir."
+    },
+    {
+      "id": "f5",
+      "texto": "A explosão veio cerca de 20 minutos depois e matou quase duas mil pessoas."
+    }
+  ],
+  "dicas": [
+    "O choque em si foi pequeno, e o perigo só vinha depois.",
+    "A carga do navio era um segredo que quase ninguém conhecia.",
+    "Quem foi olhar o que ardia não sabia o que arderia."
+  ],
+  "perguntas_canonicas": [
+    {
+      "pergunta": "Os navios colidiram em alta velocidade?",
+      "resposta": "nao",
+      "revela": "f1"
+    },
+    {
+      "pergunta": "A colisão aconteceu num porto?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Algo no convés foi danificado pelo choque?",
+      "resposta": "sim",
+      "revela": "f2"
+    },
+    {
+      "pergunta": "Faíscas iniciaram um incêndio?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O navio em chamas levava explosivos?",
+      "resposta": "sim",
+      "revela": "f3"
+    },
+    {
+      "pergunta": "As pessoas no porto sabiam o que ele levava?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "O navio exibia um aviso de carga perigosa?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "Muita gente foi olhar o incêndio de perto?",
+      "resposta": "sim",
+      "revela": "f4"
+    },
+    {
+      "pergunta": "A explosão aconteceu logo, em poucos segundos?",
+      "resposta": "nao",
+      "revela": "f5"
+    },
+    {
+      "pergunta": "Morreram mais de mil pessoas?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Houve um tsunami depois da explosão?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Foi um ataque de inimigos?",
+      "resposta": "nao"
+    },
+    {
+      "pergunta": "A cidade ficava num país em guerra?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "Um dos navios era norueguês?",
+      "resposta": "sim"
+    },
+    {
+      "pergunta": "O nome do comandante é necessário para resolver o enigma?",
+      "resposta": "irrelevante"
+    },
+    {
+      "pergunta": "A culpa foi só de um dos navios?",
+      "resposta": "parcial"
+    }
+  ],
+  "pistas_falsas": [
+    "Dois navios que se tocam sugerem um casco rompido e naufrágio.",
+    "Uma multidão num cais sugere um evento festivo."
+  ],
+  "tags": [
+    "mar",
+    "cidade",
+    "historia"
+  ],
+  "mecanismo": "cadeia_causal",
+  "aviso_conteudo": [
+    "morte"
+  ],
+  "origem": {
+    "tipo": "inspirado",
+    "nota": "Baseada no desastre real de Halifax (6 de dezembro de 1917), descrito pela Britannica, pelo Nova Scotia Museum, pela Naval History Magazine e pela Wikipedia. Sem nomes de vítimas."
+  },
+  "status": "em_revisao",
+  "versao": 1,
+  "verificacao": {
+    "base": "fato_real",
+    "motivo_reprovacao": null,
+    "afirmacoes": [
+      {
+        "texto": "Em 6 de dezembro de 1917, o Mont-Blanc, navio francês carregado de explosivos, colidiu com o Imo, navio norueguês, no estreito do porto de Halifax, no Canadá.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Halifax explosion of 1917",
+            "url": "https://www.britannica.com/event/Halifax-explosion"
+          },
+          {
+            "titulo": "Wikipedia (via Wikiwand): Halifax Explosion",
+            "url": "https://www.wikiwand.com/en/articles/Halifax%20Explosion"
+          },
+          {
+            "titulo": "Nova Scotia Museum: Explosion in The Narrows, the 1917 Halifax Harbour Explosion",
+            "url": "https://museum.novascotia.ca/stories/explosion-narrows-1917-halifax-harbour-explosion"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "A colisão foi de baixa velocidade, cerca de 1 nó, mas danificou barris de benzol no convés, cujos vapores se acenderam com faíscas e iniciaram um incêndio.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia (via Wikiwand): Halifax Explosion",
+            "url": "https://www.wikiwand.com/en/articles/Halifax%20Explosion"
+          },
+          {
+            "titulo": "Britannica: Halifax explosion of 1917",
+            "url": "https://www.britannica.com/event/Halifax-explosion"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "O Mont-Blanc levava explosivos, mas poucos no porto sabiam, e ele não exibia a bandeira vermelha que costuma indicar carga perigosa.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Britannica: Halifax explosion of 1917",
+            "url": "https://www.britannica.com/event/Halifax-explosion"
+          },
+          {
+            "titulo": "Naval History Magazine: Havoc in Halifax (2024)",
+            "url": "https://www.usni.org/magazines/naval-history-magazine/2024/february/havoc-halifax"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Multidões se aproximaram para olhar o incêndio, e cerca de 20 minutos depois da colisão o navio explodiu, às 9h04.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Naval History Magazine: Havoc in Halifax (2024)",
+            "url": "https://www.usni.org/magazines/naval-history-magazine/2024/february/havoc-halifax"
+          },
+          {
+            "titulo": "Wikipedia (via Wikiwand): Halifax Explosion",
+            "url": "https://www.wikiwand.com/en/articles/Halifax%20Explosion"
+          },
+          {
+            "titulo": "Britannica: Halifax explosion of 1917",
+            "url": "https://www.britannica.com/event/Halifax-explosion"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Pelo menos 1.782 pessoas morreram e cerca de 9.000 ficaram feridas, e a explosão e o tsunami derrubaram mais de 1.600 prédios.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia (via Wikiwand): Halifax Explosion",
+            "url": "https://www.wikiwand.com/en/articles/Halifax%20Explosion"
+          },
+          {
+            "titulo": "Britannica: Halifax explosion of 1917",
+            "url": "https://www.britannica.com/event/Halifax-explosion"
+          },
+          {
+            "titulo": "Nova Scotia Museum: Explosion in The Narrows, the 1917 Halifax Harbour Explosion",
+            "url": "https://museum.novascotia.ca/stories/explosion-narrows-1917-halifax-harbour-explosion"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      },
+      {
+        "texto": "Era a maior explosão provocada pelo homem até então, equivalente a cerca de 2,9 quilotons de TNT.",
+        "resultado": "confirmado",
+        "fontes": [
+          {
+            "titulo": "Wikipedia (via Wikiwand): Halifax Explosion",
+            "url": "https://www.wikiwand.com/en/articles/Halifax%20Explosion"
+          },
+          {
+            "titulo": "Naval History Magazine: Havoc in Halifax (2024)",
+            "url": "https://www.usni.org/magazines/naval-history-magazine/2024/february/havoc-halifax"
+          }
+        ],
+        "verificado_em": "2026-12-24"
+      }
+    ]
+  }
+}
