@@ -1,0 +1,43 @@
+[
+  {
+    "date": "2026-12-24",
+    "scope": "app",
+    "shape": "app screen",
+    "theme": "manifesto",
+    "genre": "editorial",
+    "axes": {
+      "deal": "manual",
+      "posture": "committed"
+    },
+    "hero": "none (app screen)",
+    "nav": "wordmark over one heavy ink bar, one text action",
+    "footer": "none",
+    "imagery": "none, type only",
+    "photos": [],
+    "entry": "title screen, then level rows",
+    "fingerprint": "app-screen|manifesto|record-rows|verdict-stamp|tabs-mesa-mestre|no-photos",
+    "sections": [
+      "title with creed and record",
+      "level rows",
+      "solo play with ledger of questions",
+      "group play with Mesa and Mestre tabs",
+      "result with figures",
+      "settings with content filters"
+    ],
+    "signature": "the verdict stamp",
+    "waived": [
+      "38iii",
+      "55b"
+    ],
+    "prompt": "dark stories game, solo and groups of friends, adults, pick level then play, black with red or white, designer's choice"
+  },
+  {
+    "date": "2026-12-24",
+    "scope": "app",
+    "shape": "app screen",
+    "theme": "manifesto",
+    "genre": "editorial",
+    "note": "Stage 3: prototype promoted to the real app under app/ (ES modules, strict CSP, self-hosted fonts, PWA). Screens unchanged except: score figure, resume strip on home, per-level played count. Governed by design.md.",
+    "fingerprint": "app-screen|manifesto|record-rows|verdict-stamp|tabs-mesa-mestre|no-photos"
+  }
+]
