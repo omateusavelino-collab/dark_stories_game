@@ -30,7 +30,13 @@ jobs:
           distribution: temurin
           java-version: 21
 
-      - uses: android-actions/setup-android@v3
+      # O servidor do GitHub já traz o Android SDK. Só aceitamos as licenças
+      # e garantimos a plataforma 36 (o passo setup-android quebrou com o instalador novo).
+      - name: Preparar o Android SDK
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" "platforms;android-36" "build-tools;36.0.0" || true
 
       - name: Instalar dependências
         run: npm ci
