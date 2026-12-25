@@ -40,9 +40,9 @@
     }
   ],
   "dicas": [
-    "A causa não estava nos motores nem no combustível.",
-    "Um programa que funcionava foi levado para uma máquina diferente.",
-    "A reserva era uma cópia, e não uma alternativa."
+    "Um programa que funcionava foi levado para uma máquina diferente, onde as regras eram outras.",
+    "Um número grande demais foi guardado num espaço pequeno, e o computador parou de calcular.",
+    "A conversão de 64 para 16 bits, herdada do foguete anterior, estourou, e a unidade reserva, com o mesmo programa, falhou ao mesmo tempo."
   ],
   "perguntas_canonicas": [
     {

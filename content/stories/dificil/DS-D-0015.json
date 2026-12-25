@@ -40,9 +40,9 @@
     }
   ],
   "dicas": [
-    "A causa estava no chão, anos antes.",
-    "Um componente barato ficou para trás numa atualização.",
-    "O que protegia o aquecedor deixou de proteger, sem ninguém saber."
+    "Uma mudança de tensão numa parte do sistema não chegou a outra.",
+    "O interruptor termostático foi feito para uma tensão e acabou ligado a uma maior; os testes em solo o soldaram fechado.",
+    "Fios sem isolamento e o ventilador do tanque de oxigênio geraram um curto-circuito, o tanque explodiu, e a tripulação usou o módulo lunar como bote salva-vidas."
   ],
   "perguntas_canonicas": [
     {

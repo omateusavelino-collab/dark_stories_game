@@ -40,9 +40,9 @@
     }
   ],
   "dicas": [
-    "Uma solução provisória fez o trabalho de uma peça definitiva.",
-    "Faltava, na fábrica, alguém com a competência para questionar o remendo.",
-    "O lugar mais protegido da fábrica ficava perto demais do perigo."
+    "Quem desenhou o conserto não tinha a formação para isso.",
+    "Um tubo improvisado ligou dois reatores, e ninguém o calculou nem o testou como se fosse uma peça permanente.",
+    "O tubo rompeu, soltou ciclo-hexano que formou uma mistura inflamável e explodiu, e a sala de controle, perto demais, desabou sobre quem estava nela."
   ],
   "perguntas_canonicas": [
     {
@@ -86,7 +86,7 @@
       "revela": "f4"
     },
     {
-      "pergunta": "O que escapou formou uma mistura inflamável?",
+      "pergunta": "O material que escapou formou uma mistura inflamável?",
       "resposta": "sim"
     },
     {

@@ -36,9 +36,9 @@
     }
   ],
   "dicas": [
-    "O problema não estava num cabo nem numa peça: estava na lógica.",
-    "A máquina de antes era mais simples, e mais segura.",
-    "O erro dependia de como as pessoas digitavam, e testes lentos não o achavam."
+    "Um erro que só aparece no ritmo certo passa por todos os testes lentos.",
+    "A máquina antiga tinha travas físicas contra dose alta, e a nova confiava no programa.",
+    "Um erro de concorrência no software, ativado por edição rápida, liberava doses muitas vezes maiores que a normal, e o fabricante atribuiu o problema a hardware."
   ],
   "perguntas_canonicas": [
     {

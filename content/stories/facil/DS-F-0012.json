@@ -32,9 +32,9 @@
     }
   ],
   "dicas": [
-    "O que matou ela quase nunca é como a TV mostra.",
-    "Ela precisou do pouco fôlego que tinha para respirar.",
-    "Quem se afoga não grita nem acena, e parece estar brincando."
+    "A cena de afogamento que vemos em filmes e a que acontece de verdade são bem diferentes.",
+    "Quem está se afogando gasta todo o fôlego tentando respirar, e por isso não sobra voz para pedir ajuda.",
+    "O afogamento real é rápido e silencioso, e a pessoa parece estar só brincando, com os braços empurrando a água para baixo."
   ],
   "perguntas_canonicas": [
     {
@@ -52,7 +52,7 @@
       "revela": "f2"
     },
     {
-      "pergunta": "Quem se afoga costuma gritar por ajuda?",
+      "pergunta": "Uma pessoa que se afoga costuma gritar por ajuda?",
       "resposta": "nao",
       "revela": "f3"
     },

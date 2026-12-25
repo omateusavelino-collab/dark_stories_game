@@ -66,6 +66,9 @@ Cada lote de 10 (por nível) passa pelo funil de 6 portões: âncora factual com
 | L4 | 30 | 120 (atualização) |
 Plano revisado: primeiro um piloto de 6 histórias (2 por nível), depois o banco completo, nível por nível, até 30 por nível. Você revisa ao fim de cada nível. A Etapa 5 (APK) passa para depois do conteúdo.
 
+## Atualização de 25/12/2026: jogabilidade
+Feedback do primeiro teste no ar: (1) faltava dizer que alguém resolveu, (2) as perguntas prontas deixavam o solo "quadrado", (3) o grupo não tinha como confirmar o acerto, (4) as dicas repetiam o enigma. Feito: perguntas livres com oráculo offline, teoria conferida com os fatos, botão Resolvi com autoavaliação, conferência do grupo (Correta, Quase, Errada) com o nome de quem acertou, e as 90 dicas reescritas. 14 perguntas do banco foram reescritas para sim ou não. Testes: 425 automáticos.
+
 ## Etapa 7: Playtest e calibragem
 3 pessoas por história: registrar tempo, dificuldade percebida e soluções que pareceram injustas. Ajustar nota ou reprovar.
 

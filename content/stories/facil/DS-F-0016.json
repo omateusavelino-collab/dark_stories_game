@@ -32,9 +32,9 @@
     }
   ],
   "dicas": [
-    "Pense em algo muito grande que estava guardado perto da rua.",
-    "O que escorreu era doce e espesso.",
-    "Um tanque cheio de melaço se rompeu."
+    "Um acidente industrial pode atingir quem passa na rua sem ter nada a ver com a fábrica.",
+    "O que estava guardado num reservatório gigante era doce, grosso e pesado, e escapou de uma vez.",
+    "Um tanque com milhões de litros de melaço se rompeu, e a onda grudenta correu mais rápido que uma pessoa, prendendo e sufocando."
   ],
   "perguntas_canonicas": [
     {
@@ -76,7 +76,7 @@
       "revela": "f3"
     },
     {
-      "pergunta": "Quem ficava preso tinha dificuldade para se mover?",
+      "pergunta": "A pessoa que ficava presa tinha dificuldade para se mover?",
       "resposta": "sim",
       "revela": "f4"
     },

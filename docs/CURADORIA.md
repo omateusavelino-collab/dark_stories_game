@@ -35,6 +35,11 @@ Listar uma fonte numa busca não é verificar. Cada fonte só entra depois de ab
 ## Verificação do texto (além do validador)
 O validador confere estrutura. Duas checagens extras rodam em `tests/content.test.mjs`: toda história pode ser vencida só com suas perguntas, pelo menos 40% do banco de perguntas é isca, pergunta que revela fato só responde sim ou não, e o enigma não repete trechos da solução. Respostas de perguntas contra a física ou a biologia (por exemplo, vidro plano que não incendeia sozinho) só são pegas por releitura, então fazem parte da revisão humana.
 
+## Perguntas e dicas
+- **Perguntas do banco** precisam ser de sim ou não e não podem começar com "O que", "Quem", "Qual", "Como", "Por que", "Quando", "Onde" ou "Quanto". O jogo recusa perguntas abertas, e o validador barra o padrão. Escreva "A pessoa que...", "Aquilo que...", "Foi...?" ou "Houve...?".
+- **Dicas** seguem uma escada: a dica 1 muda o ângulo sem reciclar o enigma, a dica 2 entrega um fato-chave com outras palavras, e a dica 3 dá quase tudo e deixa a última ligação para o jogador. `tests/dicas.test.mjs` vigia a repetição do enigma, a variedade das aberturas e a dica 1 que entrega demais. Antes e depois em `content/DICAS-ANTES-DEPOIS.md`.
+- Como o oráculo responde pelo banco, **quanto mais perguntas o banco tiver, mais o jogo entende**. As iscas valem para o solo livre também: um jogador testa hipóteses que a história não cita.
+
 ## Ciclo de status
 `rascunho` → `em_revisao` → `publicado`. Reprovadas vão para `content/descartadas/` com o motivo, para não voltarem por engano.
 

@@ -34,6 +34,11 @@ The spacing scale, the type scale, the easings and the durations live in `tokens
 - No inline styles, inline scripts or external resources: the page runs under a strict CSP. Spacing comes from the utility classes in `app.css`.
 - Score and records are numbers in Anton figures, never badges or confetti; a new record is one sentence of meta text.
 
+## Entradas e conferência
+- Campo de texto (`.field`): fundo paper-2, filete de 1px em ink-2, raio 0, 16px de texto para o teclado do celular não dar zoom, foco com anel de 2px no vermelho. Nunca um campo sem rótulo visível ou `.sr`.
+- Resposta do oráculo: o mesmo carimbo do veredito. Aviso de "não entendi" é uma linha de texto de apoio abaixo do campo, nunca um alerta vermelho.
+- Conferência do Mestre e autoavaliação do solo: três botões de resposta (Correta/Acertei = ink, Quase = contorno, Errada/Errei = vermelho), um por linha de decisão. A pergunta da autoavaliação usa a fonte de display.
+
 ## Controls
 - Primary: accent fill, accent-ink text · radius 0 · 48px high; hover accent-deep; one per screen.
 - Secondary: 1px ink-2 outline, ink text, inverts to accent on hover · same radius and height.

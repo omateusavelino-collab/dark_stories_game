@@ -32,9 +32,9 @@
     }
   ],
   "dicas": [
-    "O problema não era a fruta que ele comia havia anos.",
-    "Algo escondido dentro do caroço é perigoso em quantidade.",
-    "A semente do damasco, mastigada, libera cianeto."
+    "Natural não quer dizer sem risco, e a parte que se come faz toda a diferença.",
+    "O que ele comeu fica escondido no centro do caroço e, quando mastigado, libera uma substância que vira cianeto.",
+    "As autoridades de saúde dizem que bastam poucas sementes por vez para passar do limite seguro, e ele comeu uma tigela."
   ],
   "perguntas_canonicas": [
     {
@@ -43,12 +43,12 @@
       "revela": "f4"
     },
     {
-      "pergunta": "O que ele comeu estava dentro do caroço?",
+      "pergunta": "A parte que ele comeu estava dentro do caroço?",
       "resposta": "sim",
       "revela": "f1"
     },
     {
-      "pergunta": "O que ele comeu eram sementes do damasco?",
+      "pergunta": "Ele comeu sementes de damasco?",
       "resposta": "sim",
       "revela": "f1"
     },

@@ -32,9 +32,9 @@
     }
   ],
   "dicas": [
-    "A causa entrou em casa naquela tarde, junto com a visita.",
-    "Um doce que não engorda e não faz mal a nós.",
-    "O adoçante do chiclete é perigoso só para cães."
+    "Algo que é seguro para nós pode ser um veneno para quem anda de quatro patas.",
+    "Em muitos produtos sem açúcar existe um adoçante que, nos cães, faz a insulina disparar.",
+    "O adoçante xilitol, de chicletes e balas, derruba o açúcar do sangue do cão em poucas horas e pode destruir o fígado."
   ],
   "perguntas_canonicas": [
     {
@@ -47,7 +47,7 @@
       "revela": "f1"
     },
     {
-      "pergunta": "O que ela comeu estava numa bolsa?",
+      "pergunta": "Ela comeu algo que estava numa bolsa?",
       "resposta": "sim",
       "revela": "f1"
     },

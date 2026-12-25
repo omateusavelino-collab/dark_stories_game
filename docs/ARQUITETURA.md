@@ -23,15 +23,26 @@ Sem iOS, Windows nativo ou lojas.
 `content/stories/*.json` → `validate-content.mjs` (schema, rubrica, anti-mito) → `build-site.mjs` → `dist/data/stories.js` → app.
 O build só inclui histórias `publicado`. O flag `--rascunhos` inclui as demais e marca o site como versão de teste.
 
+## Perguntas livres (oráculo offline)
+`app/src/domain/oraculo.js` responde a perguntas digitadas, sem IA e sem internet.
+- Compara a pergunta com o banco `perguntas_canonicas` da história por palavras-chave (radical, sinônimos e peso por raridade).
+- Só responde quando uma pergunta do banco cobre bem o que foi perguntado. Em dúvida devolve "não entendi" (pergunta aberta, curta, sem correspondência ou ambígua) e isso **não conta como pergunta** nem desconta pontos.
+- Negação explícita ("Não foi um acidente?") inverte sim e não; negação ambígua recusa em vez de chutar.
+- Hipóteses dramáticas que a história nunca cita (tubarão, bomba, sequestro, raio, alienígena, entre outras) recebem "não". A lista é curta de propósito.
+- `conferirTeoria` compara o texto da teoria com os fatos-chave e marca os cobertos.
+- Medido: 100% das 1.448 perguntas do banco são reconhecidas ao pé da letra (todos os fatos são descobríveis); em 53 perguntas escritas à mão por mim, 75% respondidas certo, 25% recusadas e 0 erradas; perguntas de outras histórias quase nunca recebem resposta.
+- Troca por IA: basta uma função com a mesma assinatura (`responder(historia, texto)`), sem mudar o banco.
+
 ## Modos de jogo
 | Modo | Como funciona | Internet |
 |---|---|---|
-| Solo guiado | O jogador escolhe entre 12 ou mais perguntas do banco, com iscas; cada uma responde sim, não, irrelevante ou parcial e pode revelar um fato | Não |
-| Grupo | Um aparelho com abas Mesa (o grupo vê o enigma) e Mestre (solução trancada, respostas, dicas, fatos marcados à mão) | Não |
+| Solo livre | O jogador digita perguntas de sim ou não e o oráculo responde sim, não, irrelevante ou parcial; pode escrever uma teoria, que é conferida com os fatos, ou apertar Resolvi, ver a solução e se autoavaliar | Não |
+| Grupo | Um aparelho com abas Mesa (o grupo vê o enigma e o veredito) e Mestre (solução trancada, respostas, dicas, fatos marcados à mão e a conferência da teoria do grupo: Correta, Quase ou Errada, com o nome de quem falou) | Não |
 | Mestre IA | Pergunta livre respondida por IA, comparando com `solucao` e `fatos_chave` | Sim. Fase futura, sem mudar o banco |
 
 ## Regras implementadas
-- Vitória no solo: todos os fatos-chave cobertos. Desistir ou o Mestre encerrar mostra a solução sem pontos.
+- Vitória no solo: todos os fatos cobertos (por perguntas ou pela teoria), ou **Resolvi**: o jogador vê a solução e se avalia. Acertei vale pontos cheios, Quase vale metade, Errei vale zero. Desistir também vale zero.
+- No grupo, o Mestre confere a teoria de alguém: Errada e Quase ficam registradas e aparecem na Mesa; **Correta encerra a partida** e guarda o nome de quem acertou. "Ninguém acertou: revelar" encerra sem acerto. O grupo não pontua.
 - 3 dicas por história, cada uma desconta pontos.
 - Pontos (só solo): `(1000 - 25 por pergunta - 100 por dica)`, mínimo 100, vezes 1 (fácil), 1,5 (médio) ou 2 (difícil). Recorde por história.
 - Sorteio sem repetir; ao esgotar o nível, o ciclo reinicia sem repetir a última.

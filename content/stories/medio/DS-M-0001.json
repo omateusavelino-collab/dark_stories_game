@@ -32,17 +32,17 @@
     }
   ],
   "dicas": [
-    "O problema não estava em quem posava para a foto.",
-    "Alguém aparecia na foto sem ter sido convidado a estar nela.",
-    "Alguém dentro da casa, justamente quando todos estavam fora dela."
+    "A parte mais importante de uma foto nem sempre está em quem posa para ela.",
+    "No instante do clique, todos os moradores estavam no jardim, e mesmo assim havia alguém dentro da casa.",
+    "Um desconhecido morava escondido no sótão e foi flagrado na janela de cima, ao fundo, olhando para o quintal."
   ],
   "perguntas_canonicas": [
     {
-      "pergunta": "O que assustou a mulher era um convidado da festa?",
+      "pergunta": "Aquilo que assustou a mulher era um convidado da festa?",
       "resposta": "nao"
     },
     {
-      "pergunta": "O que assustou a mulher estava no fundo da foto, longe das pessoas posando?",
+      "pergunta": "Aquilo que assustou a mulher estava no fundo da foto, longe das pessoas posando?",
       "resposta": "sim",
       "revela": "f1"
     },

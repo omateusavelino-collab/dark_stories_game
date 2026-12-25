@@ -40,9 +40,9 @@
     }
   ],
   "dicas": [
-    "A tragédia não nasceu de um único erro técnico.",
-    "A informação existia, mas estava no lugar errado e na hora errada.",
-    "As defesas contra o fogo estavam prontas, mas desligadas de propósito por outra razão."
+    "A informação mais importante daquela noite estava no lugar errado e na hora errada.",
+    "Uma bomba estava incompleta, com um flange cego no lugar de uma válvula, e foi religada por quem não sabia disso.",
+    "O flange vazou condensado que explodiu; a bomba de água de incêndio estava em modo manual, e a passagem de turno e a permissão de trabalho falharam."
   ],
   "perguntas_canonicas": [
     {
@@ -75,7 +75,7 @@
       "revela": "f2"
     },
     {
-      "pergunta": "Quem religou a bomba sabia que ela estava incompleta?",
+      "pergunta": "A pessoa que religou a bomba sabia que ela estava incompleta?",
       "resposta": "nao",
       "revela": "f3"
     },

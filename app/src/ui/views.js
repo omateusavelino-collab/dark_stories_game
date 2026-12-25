@@ -1,8 +1,10 @@
 // Telas. Cada função recebe o estado e devolve HTML. Todo texto vindo dos dados passa por esc().
 import { NIVEIS } from '../domain/historias.js';
 import { filtrar, jogadas } from '../domain/historias.js';
-import { MAX_DICAS, fatosCobertos, totalFatos, completa, contagem, jaPerguntada, ultimaResposta, tempoMs } from '../domain/session.js';
+import { MAX_DICAS, MAX_NOME, MAX_TEXTO, fatosCobertos, totalFatos, completa, contagem, ultimaResposta, ultimoPalpite, tempoMs } from '../domain/session.js';
 import { NIVEL_NOME, RESP, AVISO, esc, intervalo, mmss, pontos, avisoLinha, ehRascunho } from './format.js';
+
+const VEREDITO_PALPITE = { correta: ['v-sim', 'Correta'], quase: ['v-parcial', 'Quase'], errada: ['v-nao', 'Errada'] };
 
 const totalHistorias = (dados) => NIVEIS.reduce((n, k) => n + dados.niveis[k].length, 0);
 
@@ -10,24 +12,32 @@ const totalHistorias = (dados) => NIVEIS.reduce((n, k) => n + dados.niveis[k].le
 export const regioes = {
   veredito(s) {
     const e = s.log[s.log.length - 1];
-    if (!e) return `<p class="verdict__empty">${s.modo === 'solo' ? 'Escolha uma pergunta abaixo.' : 'Esperando a primeira pergunta do grupo.'}</p>`;
-    const q = e.tipo === 'pergunta' ? s.historia.perguntas_canonicas[e.i].pergunta : '';
+    if (!e) return `<p class="verdict__empty">${s.modo === 'solo' ? 'Faça sua primeira pergunta.' : 'Esperando a primeira pergunta do grupo.'}</p>`;
+    if (e.tipo === 'palpite') {
+      const [cls, rot] = VEREDITO_PALPITE[e.resultado];
+      return `<p class="verdict__q">${e.quem ? `${esc(e.quem)}: palpite` : 'Palpite do grupo'}</p><p class="verdict__word ${cls}">${rot}</p>`;
+    }
+    const q = e.tipo === 'pergunta' ? s.historia.perguntas_canonicas[e.i].pergunta : e.tipo === 'livre' ? e.texto : '';
     return `${q ? `<p class="verdict__q">${esc(q)}</p>` : ''}<p class="verdict__word v-${e.resposta}">${RESP[e.resposta]}</p>`;
+  },
+  aviso(ui) { return ui.msg ? esc(ui.msg) : ''; },
+  avisoTeoria(ui) { return ui.msgTeoria ? esc(ui.msgTeoria) : ''; },
+  avisoPalpite(ui) { return ui.msgPalpite ? esc(ui.msgPalpite) : ''; },
+  historico(s) {
+    const itens = s.log.filter((e) => e.tipo === 'livre' || e.tipo === 'pergunta').slice().reverse();
+    if (!itens.length) return '<p class="meta">As perguntas que você fizer aparecem aqui.</p>';
+    return `<ul class="history">${itens.map((e) => {
+      const q = e.tipo === 'livre' ? e.texto : s.historia.perguntas_canonicas[e.i].pergunta;
+      return `<li><span>${esc(q)}</span><span class="tag v-${e.resposta}">${RESP[e.resposta]}</span></li>`;
+    }).join('')}</ul>`;
   },
   contadores(s) {
     const c = contagem(s);
     const r = ultimaResposta(s);
     const ult = s.modo === 'grupo'
       ? `<div><dt>Última resposta</dt><dd>${r ? `<span class="tag v-${r}">${RESP[r]}</span>` : '<span class="meta">Nenhuma</span>'}</dd></div>` : '';
-    return `<dl class="counters"><div><dt>Perguntas</dt><dd>${c.perguntas}</dd></div><div><dt>Dicas</dt><dd>${c.dicas} de ${MAX_DICAS}</dd></div>${ult}</dl>`;
-  },
-  perguntas(s) {
-    const lista = s.historia.perguntas_canonicas;
-    return `<ul class="ask">${s.ordem.map((i) => {
-      const feita = s.log.find((e) => e.tipo === 'pergunta' && e.i === i);
-      return `<li><button type="button" class="ask__row" data-action="ask" data-i="${i}" data-key="ask-${i}" ${feita ? 'aria-disabled="true"' : ''}>
-        <span>${esc(lista[i].pergunta)}</span>${feita ? `<span class="tag v-${feita.resposta}">${RESP[feita.resposta]}</span>` : ''}</button></li>`;
-    }).join('')}</ul>`;
+    const pal = s.modo === 'grupo' ? `<div><dt>Palpites</dt><dd>${c.palpites}</dd></div>` : '';
+    return `<dl class="counters"><div><dt>Perguntas</dt><dd>${c.perguntas}</dd></div><div><dt>Dicas</dt><dd>${c.dicas} de ${MAX_DICAS}</dd></div>${pal}${ult}</dl>`;
   },
   fatos(s) {
     const ok = fatosCobertos(s);
@@ -53,6 +63,7 @@ export const regioes = {
     const [texto, rotulo, acao] = {
       sair: ['Sair descarta esta partida.', 'Sair da partida', 'exit-do'],
       desistir: ['Desistir encerra a partida e mostra a solução.', 'Desistir e ver solução', 'giveup-do'],
+      resolvi: ['Ver a solução encerra a partida. Depois você diz se acertou.', 'Ver a solução', 'resolvi-do'],
       encerrar: ['Encerrar mostra a solução para todos.', 'Encerrar e revelar', 'end-do']
     }[ui.confirmar];
     return `<div class="well strip" role="alert"><p>${texto}</p>
@@ -143,7 +154,27 @@ export const telas = {
         ${regiao('vitoria', s)}
         <h2 class="section">Pergunte</h2>
         <p class="progress" data-factcount>${regioes.contagemFatos(s)}</p>
-        ${regiao('perguntas', s)}
+        <form class="ask-form" id="form-pergunta" autocomplete="off" novalidate>
+          <label class="ask-form__l" for="pergunta">Sua pergunta, de sim ou não</label>
+          <div class="ask-form__row">
+            <input class="field" id="pergunta" name="pergunta" type="text" maxlength="${MAX_TEXTO}" enterkeyhint="send" autocapitalize="sentences" placeholder="Ex.: Foi um acidente?" data-key="pergunta">
+            <button type="submit" class="btn btn--primary" data-key="enviar">Perguntar</button>
+          </div>
+        </form>
+        <p class="ask-note" id="r-aviso" role="status" aria-live="polite">${regioes.aviso(ui)}</p>
+        <h3 class="subsection">Suas perguntas</h3>
+        ${regiao('historico', s)}
+        <h2 class="section">Sua teoria</h2>
+        <p class="meta">Escreva o que você acha que aconteceu. O jogo confere com os fatos e marca os que você acertou.</p>
+        <form class="ask-form" id="form-teoria" autocomplete="off" novalidate>
+          <label class="ask-form__l sr" for="teoria">Sua teoria</label>
+          <textarea class="field field--area" id="teoria" name="teoria" rows="3" maxlength="600" placeholder="Eu acho que..." data-key="teoria"></textarea>
+          <div class="actions">
+            <button type="submit" class="btn btn--secondary" data-key="conferir">Conferir teoria</button>
+            <button type="button" class="btn btn--primary" data-action="resolvi" data-key="resolvi">Resolvi</button>
+          </div>
+        </form>
+        <p class="ask-note" id="r-avisoTeoria" role="status" aria-live="polite">${regioes.avisoTeoria(ui)}</p>
       </section>
       <aside class="play__side" aria-label="Seu progresso">
         <h2 class="section first">Fatos</h2>
@@ -193,7 +224,17 @@ export const telas = {
     const ok = fatosCobertos(s);
     return `<div class="master">
       <div class="master__side">
-        <h2 class="section first">Responda</h2>
+        <h2 class="section first">Alguém chegou lá?</h2>
+        <p class="meta">Ouça a teoria do grupo e diga se está certa. Correta encerra a partida.</p>
+        <label class="ask-form__l" for="quem">Quem falou? (opcional)</label>
+        <input class="field" id="quem" name="quem" type="text" maxlength="${MAX_NOME}" autocomplete="off" placeholder="Nome" data-key="quem">
+        <div class="answers answers--3" role="group" aria-label="Conferir a teoria">
+          <button type="button" class="answer answer--sim" data-action="palpite" data-r="correta" data-key="palpite-correta">Correta</button>
+          <button type="button" class="answer answer--parcial" data-action="palpite" data-r="quase" data-key="palpite-quase">Quase</button>
+          <button type="button" class="answer answer--nao" data-action="palpite" data-r="errada" data-key="palpite-errada">Errada</button>
+        </div>
+        <p class="ask-note" id="r-avisoPalpite" role="status" aria-live="polite">${regioes.avisoPalpite(ui)}</p>
+        <h2 class="section">Responda</h2>
         <div class="answers" role="group" aria-label="Respostas">
           ${Object.keys(RESP).map((r) => `<button type="button" class="answer answer--${r}" data-action="answer" data-r="${r}" data-key="answer-${r}">${RESP[r]}</button>`).join('')}
         </div>
@@ -203,7 +244,7 @@ export const telas = {
         <p class="meta">Leia a dica em voz alta. Cada uma conta no resultado.</p>
         ${regiao('dicas', s, 'aria-live="polite"')}
         <div class="actions mt-2xl">
-          <button type="button" class="btn btn--primary" data-action="end" data-key="end">Encerrar e revelar</button>
+          <button type="button" class="btn btn--secondary" data-action="end" data-key="end">Ninguém acertou: revelar</button>
           <button type="button" class="btn btn--quiet" data-action="hide" data-key="hide">Esconder solução</button>
         </div>
       </div>
@@ -223,26 +264,47 @@ export const telas = {
   resultado({ game: s }) {
     const h = s.historia;
     const solo = s.modo === 'solo';
-    const venceu = s.desfecho === 'venceu';
+    const d = s.desfecho;
+    const julgado = s.julgamento;
+    const pendente = solo && d === 'revelou' && !julgado;
+    const acertou = d === 'venceu' || d === 'acertaram' || (d === 'revelou' && julgado === 'acertei');
     const ok = fatosCobertos(s);
     const c = contagem(s);
-    const titulo = venceu ? 'Você descobriu.' : 'A solução.';
-    const sub = s.desfecho === 'desistiu' ? 'Você desistiu antes de cobrir todos os fatos.' : s.desfecho === 'mestre' ? 'Encerrado pelo Mestre.' : 'Todos os fatos cobertos.';
+    const titulo = pendente ? 'A solução.' : acertou ? (solo ? 'Você descobriu.' : 'Acertaram.') : julgado === 'quase' ? 'Quase.' : 'A solução.';
+    const sub = pendente ? 'Compare com o que você pensou e diga se acertou.'
+      : d === 'desistiu' ? 'Você desistiu antes de cobrir todos os fatos.'
+      : d === 'mestre' ? 'Ninguém acertou. O Mestre revelou a solução.'
+      : d === 'acertaram' ? (s.vencedor ? `Resolvido por ${esc(s.vencedor)}.` : 'Resolvido pelo grupo.')
+      : d === 'revelou' ? (julgado === 'acertei' ? 'Você disse que acertou.' : julgado === 'quase' ? 'Você disse que chegou perto.' : 'Você disse que errou.')
+      : 'Todos os fatos cobertos.';
     const v = h.verificacao || { base: '', afirmacoes: [] };
     const base = v.base === 'ficcao_plausivel'
       ? 'Situação inventada para o jogo. Nenhum fato do mundo real sustenta a solução.'
       : 'A solução usa fatos do mundo real, verificados em mais de uma fonte.';
     const fontes = [...new Map((v.afirmacoes || []).flatMap((a) => a.fontes || []).filter((f) => /^https?:\/\//.test(f.url)).map((f) => [f.url, f])).values()];
     const r = s.resultado;
-    const recorde = venceu && r
+    const comPontos = solo && r && !pendente && (d === 'venceu' || julgado === 'acertei' || julgado === 'quase');
+    const recorde = comPontos && (d === 'venceu' || julgado === 'acertei')
       ? `<p class="meta mt-sm">${r.recorde ? 'Novo recorde nesta história.' : `Recorde anterior: ${pontos(r.anterior)} pontos.`}</p>` : '';
     const figuras = [
-      venceu && r ? ['Pontos', pontos(r.pontos)] : null,
-      ['Perguntas', c.perguntas], ['Dicas', c.dicas], ['Tempo', mmss(tempoMs(s))]
+      comPontos ? ['Pontos', pontos(r.pontos)] : null,
+      ['Perguntas', c.perguntas], ['Dicas', c.dicas],
+      !solo ? ['Palpites', c.palpites] : null,
+      ['Tempo', mmss(tempoMs(s))]
     ].filter(Boolean);
+    const julgar = pendente ? `<div class="well judge" role="group" aria-label="Você acertou?">
+        <p class="judge__q">Você acertou?</p>
+        <div class="answers answers--3">
+          <button type="button" class="answer answer--sim" data-action="julgar" data-j="acertei" data-key="j-acertei">Acertei</button>
+          <button type="button" class="answer answer--parcial" data-action="julgar" data-j="quase" data-key="j-quase">Quase</button>
+          <button type="button" class="answer answer--nao" data-action="julgar" data-j="errei" data-key="j-errei">Errei</button>
+        </div>
+        <p class="meta mt-sm">Acertei vale os pontos cheios, Quase vale metade e Errei não pontua.</p>
+      </div>` : '';
     return `<section class="result" aria-labelledby="t">
       <h1 class="title" id="t" tabindex="-1">${titulo}</h1>
       <p class="meta mt-sm">${esc(h.titulo)}. ${sub}</p>
+      ${julgar}
       <dl class="figures figures--${figuras.length}">${figuras.map(([k, val]) => `<div><dt>${k}</dt><dd>${val}</dd></div>`).join('')}</dl>
       ${recorde}
       <div class="result__grid mt-2xl">

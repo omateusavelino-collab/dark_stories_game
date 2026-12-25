@@ -40,9 +40,9 @@
     }
   ],
   "dicas": [
-    "O botão feito para salvar teve um defeito de projeto.",
-    "O teste era visto como elétrico, e a parte nuclear ficou de fora.",
-    "O reator estava num estado que poucos entendiam, e quem o operava não foi avisado."
+    "O dispositivo de segurança tinha um defeito que só aparecia em condições muito específicas.",
+    "O reator tinha uma característica perigosa: em certas condições, mais vapor significava mais potência.",
+    "As barras de controle tinham um defeito de projeto: ao serem inseridas, aumentaram a reatividade no início, e o botão de emergência acelerou a destruição."
   ],
   "perguntas_canonicas": [
     {

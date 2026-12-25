@@ -40,9 +40,9 @@
     }
   ],
   "dicas": [
-    "A causa não veio do ar nem do solo, e sim da água.",
-    "Algo estava guardado no fundo do lago havia muito tempo.",
-    "O gás era mais pesado do que o ar e seguiu o caminho dos vales."
+    "Parte do perigo estava escondida debaixo da superfície, acumulando-se por anos.",
+    "O gás vinha de dentro da terra e ficava dissolvido na água funda, como o de um refrigerante fechado.",
+    "Algo agitou a água, o gás saiu de uma vez, e por ser mais pesado que o ar desceu pelos vales e deslocou o oxigênio dos vilarejos."
   ],
   "perguntas_canonicas": [
     {
@@ -54,7 +54,7 @@
       "resposta": "nao"
     },
     {
-      "pergunta": "O que matou foi um gás?",
+      "pergunta": "Foi um gás que matou as pessoas?",
       "resposta": "sim",
       "revela": "f1"
     },

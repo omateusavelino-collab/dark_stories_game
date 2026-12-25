@@ -32,9 +32,9 @@
     }
   ],
   "dicas": [
-    "O que mantinha a sobremesa gelada era o problema.",
-    "Algo que 'some' ao esquentar saía do isopor.",
-    "O gás do gelo-seco ficou preso no carro fechado."
+    "Aquilo que conservava o doce frio também alterava o que eles inspiravam.",
+    "Uma forma especial de gelo, que não vira água, vira gás quando esquenta.",
+    "O gelo-seco é dióxido de carbono sólido: no carro fechado o gás se acumulou, deslocou o oxigênio e não tem cor nem cheiro."
   ],
   "perguntas_canonicas": [
     {
@@ -46,7 +46,7 @@
       "resposta": "nao"
     },
     {
-      "pergunta": "O que estava no isopor era uma forma especial de gelo?",
+      "pergunta": "Havia no isopor uma forma especial de gelo?",
       "resposta": "sim",
       "revela": "f1"
     },

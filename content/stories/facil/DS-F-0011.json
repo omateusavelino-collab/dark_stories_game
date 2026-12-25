@@ -32,9 +32,9 @@
     }
   ],
   "dicas": [
-    "O que a matou é algo que o corpo precisa todos os dias.",
-    "Ela exagerou na quantidade, em pouco tempo.",
-    "Água em excesso diluiu o sódio do sangue e o cérebro inchou."
+    "Quase tudo que mata em excesso é algo que o corpo, em pequena dose, precisa.",
+    "Ela bebeu litros de água em poucas horas, bem mais do que os rins conseguem eliminar.",
+    "O excesso de água diluiu o sal do sangue, as células incharam, e o inchaço do cérebro causou as convulsões."
   ],
   "perguntas_canonicas": [
     {
@@ -51,7 +51,7 @@
       "revela": "f1"
     },
     {
-      "pergunta": "O que ela bebeu foi água?",
+      "pergunta": "O líquido que ela bebeu foi água?",
       "resposta": "sim",
       "revela": "f1"
     },

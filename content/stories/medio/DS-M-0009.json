@@ -32,9 +32,9 @@
     }
   ],
   "dicas": [
-    "O perigo veio das flores que as abelhas visitaram.",
-    "A quantidade comida decidiu quão mal cada soldado ficou.",
-    "Era um veneno natural, e ninguém morreu."
+    "A natureza também fabrica venenos, e as abelhas só repassam o que encontram.",
+    "As abelhas colheram néctar de uma planta de flores vistosas, comum na região, e o mel carregou uma toxina dela.",
+    "A grayanotoxina do néctar de rododendros deixa o mel perigoso: um pouco dá embriaguez, muito dá delírio, e ninguém morre."
   ],
   "perguntas_canonicas": [
     {
@@ -66,12 +66,12 @@
       "revela": "f2"
     },
     {
-      "pergunta": "Quem comeu mais ficou pior?",
+      "pergunta": "Os soldados que comeram mais ficaram pior?",
       "resposta": "sim",
       "revela": "f3"
     },
     {
-      "pergunta": "Quem comeu pouco ficou parecendo embriagado?",
+      "pergunta": "Os soldados que comeram pouco ficaram parecendo embriagados?",
       "resposta": "sim",
       "revela": "f3"
     },

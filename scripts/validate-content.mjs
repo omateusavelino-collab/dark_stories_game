@@ -61,6 +61,11 @@ for (const nivel of Object.keys(rubric)) {
     const iscas = s.perguntas_canonicas.filter(q => !q.revela).length;
     if (iscas < 4) err(id, `precisa de ao menos 4 iscas (perguntas sem "revela"); tem ${iscas}`);
     if (new Set(s.perguntas_canonicas.map(q => q.resposta)).size < 3) err(id, 'perguntas_canonicas precisa usar ao menos 3 tipos de resposta');
+    // O jogo trata "O que...", "Quem...", "Qual..." etc. como pergunta aberta e recusa. Toda pergunta do banco precisa ser de sim ou não.
+    for (const q of s.perguntas_canonicas) {
+      if (/^\s*(o que|oque|que |qual|quais|quem|como|por ?que|porque|quando|onde|quanto|quantos|quantas)\b/i.test(q.pergunta)) err(id, `pergunta do banco começa como pergunta aberta (reescreva para sim ou não): "${q.pergunta}"`);
+      if (!/\?\s*$/.test(q.pergunta)) err(id, `pergunta sem interrogação: "${q.pergunta}"`);
+    }
     const textos = s.perguntas_canonicas.map(q => q.pergunta.trim().toLowerCase());
     if (new Set(textos).size !== textos.length) err(id, 'perguntas_canonicas repetidas');
     for (const q of s.perguntas_canonicas) {

@@ -3,7 +3,8 @@ import { NIVEIS, filtrar, sortear, acharPorId } from '../domain/historias.js';
 import * as S from '../domain/session.js';
 import { pontuar } from '../domain/scoring.js';
 import * as P from '../domain/progresso.js';
-import { AVISO } from './format.js';
+import { responder as oraculo, conferirTeoria, MENSAGENS } from '../domain/oraculo.js';
+import { AVISO, RESP } from './format.js';
 import { telas, regioes } from './views.js';
 
 const CHAVE_PARTIDA = 'darkstories.partida.v1';
@@ -11,7 +12,7 @@ const CHAVE_PARTIDA = 'darkstories.partida.v1';
 export function iniciar({ dados, storage, raiz, nav, aleatorio = Math.random, agora = () => Date.now() }) {
   let progresso = P.carregar(storage, Object.keys(AVISO));
   let game = null;
-  let ui = { aba: 'mesa', revelado: false, confirmar: null };
+  let ui = { aba: 'mesa', revelado: false, confirmar: null, msg: '', msgTeoria: '', msgPalpite: '' };
 
   if (dados && dados.niveis) {
     try { game = S.restaurar(JSON.parse(storage.get(CHAVE_PARTIDA) || 'null'), (id) => acharPorId(dados, id)); } catch (e) { game = null; }
@@ -22,7 +23,7 @@ export function iniciar({ dados, storage, raiz, nav, aleatorio = Math.random, ag
     if (game) storage.set(CHAVE_PARTIDA, JSON.stringify(S.serializar(game)));
     else storage.remove(CHAVE_PARTIDA);
   };
-  const novaUI = () => { ui = { aba: 'mesa', revelado: false, confirmar: null }; };
+  const novaUI = () => { ui = { aba: 'mesa', revelado: false, confirmar: null, msg: '', msgTeoria: '', msgPalpite: '' }; };
   const ctx = () => ({ dados, progresso, game, ui });
 
   /* ---------- partida ---------- */
@@ -43,17 +44,59 @@ export function iniciar({ dados, storage, raiz, nav, aleatorio = Math.random, ag
     const fim = S.encerrar(game, desfecho, agora());
     if (fim === game) return;
     game = fim;
+    fecharPartida(desfecho, null);
+  }
+
+  /** Calcula pontos e recorde quando a partida termina (ou quando o jogador se autoavalia). */
+  function fecharPartida(desfecho, julgamento) {
     const c = S.contagem(game);
-    const pts = pontuar({ modo: game.modo, desfecho, perguntas: c.perguntas, dicas: c.dicas, nivel: game.nivel });
+    const pts = pontuar({ modo: game.modo, desfecho, julgamento, perguntas: c.perguntas, dicas: c.dicas, nivel: game.nivel });
     let recorde = false; let anterior = null;
-    if (desfecho === 'venceu') {
+    if (desfecho === 'venceu' || julgamento === 'acertei') {
       const r = P.registrarVitoria(progresso, { historiaId: game.historia.id, pontos: pts, perguntas: c.perguntas, dicas: c.dicas, tempoMs: S.tempoMs(game) });
       progresso = r.estado; recorde = r.recorde; anterior = r.anterior;
       salvarProgresso();
     }
     game = { ...game, resultado: { pontos: pts, recorde, anterior } };
     salvarPartida();
-    location.hash = '#/resultado';
+    if (location.hash === '#/resultado') route(); else location.hash = '#/resultado';
+  }
+
+  function autoavaliar(j) {
+    const novo = S.julgar(game, j);
+    if (novo === game) return;
+    game = novo;
+    fecharPartida('revelou', j);
+  }
+
+  /* ---------- perguntas livres e teoria (solo) ---------- */
+  function perguntarTexto(texto) {
+    const t = String(texto || '').trim();
+    if (!t) { ui.msg = MENSAGENS.vazia; atualizar(['aviso']); return false; }
+    const r = oraculo(game.historia, t);
+    if (r.tipo !== 'resposta') { ui.msg = MENSAGENS[r.motivo] || MENSAGENS.sem_match; atualizar(['aviso']); return false; }
+    const ant = S.respostaAnterior(game, r.i, t);
+    if (ant) { ui.msg = `Você já fez uma pergunta equivalente. A resposta foi ${RESP[ant.resposta]}.`; atualizar(['aviso']); return false; }
+    game = S.perguntarLivre(game, t, r); salvarPartida();
+    ui.msg = '';
+    atualizar(['veredito', 'historico', 'fatos', 'contadores', 'vitoria', 'aviso']);
+    return true;
+  }
+
+  function conferirTexto(texto) {
+    const t = String(texto || '').trim();
+    if (t.length < 8) { ui.msgTeoria = 'Escreva um pouco mais sobre o que você acha que aconteceu.'; atualizar(['avisoTeoria']); return false; }
+    const r = conferirTeoria(game.historia, t);
+    const antes = S.fatosCobertos(game);
+    game = S.registrarTeoria(game, r.cobertos); salvarPartida();
+    const novos = r.cobertos.filter((id) => !antes.includes(id)).length;
+    ui.msgTeoria = r.cobertos.length === 0
+      ? 'Nada da sua teoria bateu com os fatos ainda. Continue perguntando ou peça uma dica.'
+      : novos > 0
+        ? `Sua teoria bate com ${r.cobertos.length} de ${r.total} fatos. ${novos === 1 ? '1 fato novo marcado.' : `${novos} fatos novos marcados.`}`
+        : `Sua teoria bate com ${r.cobertos.length} de ${r.total} fatos, mas nenhum é novo.`;
+    atualizar(['avisoTeoria', 'fatos', 'vitoria']);
+    return true;
   }
 
   /* ---------- roteador ---------- */
@@ -93,7 +136,7 @@ export function iniciar({ dados, storage, raiz, nav, aleatorio = Math.random, ag
   function atualizar(ids) {
     for (const id of ids) {
       const alvo = el('r-' + id);
-      if (alvo) alvo.innerHTML = id === 'confirmacao' ? regioes.confirmacao(ui) : regioes[id](game);
+      if (alvo) alvo.innerHTML = (id === 'confirmacao' || id.startsWith('aviso')) ? regioes[id](ui) : regioes[id](game);
     }
     const m = el('r-contadores-m'); if (m) m.innerHTML = regioes.contadores(game);
     const d = el('r-desfazer'); if (d) d.innerHTML = regioes.desfazer(game);
@@ -118,34 +161,29 @@ export function iniciar({ dados, storage, raiz, nav, aleatorio = Math.random, ag
     const acao = alvo.dataset.action;
     if (acao === 'reload') { location.reload(); return; }
     if (acao === 'descartar') { game = null; salvarPartida(); route(); return; }
+    if (acao === 'julgar' && game) { autoavaliar(alvo.dataset.j); return; }
     if (!game || game.desfecho) return;
     if (alvo.getAttribute('aria-disabled') === 'true') return;
 
     switch (acao) {
-      case 'ask': {
-        const i = Number(alvo.dataset.i);
-        game = S.perguntar(game, i); salvarPartida();
-        atualizar(['veredito', 'perguntas', 'fatos', 'contadores', 'vitoria']);
-        const prox = S.proximaPergunta(game, i);
-        foco(prox !== null ? 'ask-' + prox : 'win');
-        break;
-      }
       case 'hint':
         game = S.pedirDica(game); salvarPartida();
         atualizar(['dicas', 'contadores']);
         foco('hint');
         break;
       case 'giveup': ui.confirmar = 'desistir'; atualizar(['confirmacao']); foco('confirm-do'); break;
+      case 'resolvi': ui.confirmar = 'resolvi'; atualizar(['confirmacao']); foco('confirm-do'); break;
       case 'exit': ui.confirmar = 'sair'; if (grupo()) redesenharGrupo('confirm-do'); else { atualizar(['confirmacao']); foco('confirm-do'); } break;
       case 'end': ui.confirmar = 'encerrar'; redesenharGrupo('confirm-do'); break;
       case 'confirm-cancel': {
         const era = ui.confirmar; ui.confirmar = null;
-        const volta = era === 'sair' ? 'exit' : era === 'encerrar' ? 'end' : 'giveup';
+        const volta = era === 'sair' ? 'exit' : era === 'encerrar' ? 'end' : era === 'resolvi' ? 'resolvi' : 'giveup';
         if (grupo()) redesenharGrupo(volta); else { atualizar(['confirmacao']); foco(volta); }
         break;
       }
       case 'exit-do': game = null; salvarPartida(); location.hash = '#/'; break;
       case 'giveup-do': terminar('desistiu'); break;
+      case 'resolvi-do': terminar('revelou'); break;
       case 'end-do': terminar('mestre'); break;
       case 'win': terminar('venceu'); break;
       case 'tab':
@@ -154,6 +192,17 @@ export function iniciar({ dados, storage, raiz, nav, aleatorio = Math.random, ag
         break;
       case 'reveal': ui.revelado = true; redesenharGrupo('answer-sim'); break;
       case 'hide': ui.revelado = false; redesenharGrupo('reveal'); el('tab-mestre').focus(); break;
+      case 'palpite': {
+        const quem = (el('quem') ? el('quem').value : '').trim();
+        const r = alvo.dataset.r;
+        game = S.palpite(game, r, quem, agora()); salvarPartida();
+        if (game.desfecho) { fecharPartida('acertaram', null); break; }
+        ui.msgPalpite = `Registrado: ${r === 'quase' ? 'Quase' : 'Errada'}${quem ? `, de ${quem}` : ''}. A Mesa mostra o resultado.`;
+        if (el('quem')) el('quem').value = '';
+        atualizar(['avisoPalpite', 'contadores']);
+        alvo.focus();
+        break;
+      }
       case 'answer':
         game = S.responder(game, alvo.dataset.r); salvarPartida();
         atualizar(['contadores']); alvo.focus();
@@ -163,6 +212,19 @@ export function iniciar({ dados, storage, raiz, nav, aleatorio = Math.random, ag
         atualizar(['contadores']); foco(game.log.length ? 'undo' : 'answer-sim');
         break;
       default: break;
+    }
+  });
+
+  raiz.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!game || game.desfecho || game.modo !== 'solo') return;
+    const f = e.target;
+    if (f.id === 'form-pergunta') {
+      const campo = el('pergunta');
+      if (perguntarTexto(campo.value)) campo.value = '';
+      campo.focus();
+    } else if (f.id === 'form-teoria') {
+      conferirTexto(el('teoria').value);
     }
   });
 
