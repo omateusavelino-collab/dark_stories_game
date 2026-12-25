@@ -1,0 +1,17 @@
+{
+  "scanned": "2026-12-24",
+  "findings": {
+    "fonts": "none (new project)",
+    "palette": "none",
+    "motion": "none",
+    "spacing": "none",
+    "framework": "none (vanilla HTML/JS, package.json type module)"
+  },
+  "preserve": [],
+  "introduce": [
+    "theme Manifesto",
+    "app screen scope",
+    "tokens.css, base.css, app.css",
+    "verdict stamp"
+  ]
+}
